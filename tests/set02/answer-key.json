@@ -1,0 +1,562 @@
+[
+  {
+    "Test ID": "TC-001",
+    "Category": "Grammar",
+    "Input": "The list of outstanding requests are on the portal.",
+    "Expected behaviour": "The list of outstanding requests is on the portal.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-002",
+    "Category": "Grammar",
+    "Input": "Neither of the two servers are available.",
+    "Expected behaviour": "Neither of the two servers is available. (Formal usage; plural also occurs.)",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-003",
+    "Category": "Grammar",
+    "Input": "She has went to the meeting.",
+    "Expected behaviour": "She has gone to the meeting.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-004",
+    "Category": "Grammar",
+    "Input": "If the backup had completed, we would of restored the database.",
+    "Expected behaviour": "If the backup had completed, we would have restored the database.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-005",
+    "Category": "Grammar",
+    "Input": "The software does not supports encryption.",
+    "Expected behaviour": "The software does not support encryption.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-006",
+    "Category": "Grammar",
+    "Input": "We received three equipments yesterday.",
+    "Expected behaviour": "We received three pieces of equipment yesterday.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-007",
+    "Category": "Grammar",
+    "Input": "The analyst provided an useful explanation.",
+    "Expected behaviour": "The analyst provided a useful explanation.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-008",
+    "Category": "Grammar",
+    "Input": "The report must be submit before noon.",
+    "Expected behaviour": "The report must be submitted before noon.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-009",
+    "Category": "Grammar",
+    "Input": "There is several reasons for the delay.",
+    "Expected behaviour": "There are several reasons for the delay.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-010",
+    "Category": "Grammar",
+    "Input": "The officer asked me where was the file.",
+    "Expected behaviour": "The officer asked me where the file was.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-011",
+    "Category": "Grammar",
+    "Input": "We look forward to meet the new director.",
+    "Expected behaviour": "We look forward to meeting the new director.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-012",
+    "Category": "Grammar",
+    "Input": "She is responsible for reviewing, approving and to publish the reports.",
+    "Expected behaviour": "She is responsible for reviewing, approving and publishing the reports.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-013",
+    "Category": "Grammar",
+    "Input": "One of the applications were unavailable.",
+    "Expected behaviour": "One of the applications was unavailable.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-014",
+    "Category": "Grammar",
+    "Input": "He did not knew about the change.",
+    "Expected behaviour": "He did not know about the change.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-015",
+    "Category": "Grammar",
+    "Input": "The new process is more easier to follow.",
+    "Expected behaviour": "The new process is easier to follow.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-016",
+    "Category": "Spelling",
+    "Input": "The commitee will review the recomendation.",
+    "Expected behaviour": "The committee will review the recommendation.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-017",
+    "Category": "Spelling",
+    "Input": "The maintenence window begins on Thursday.",
+    "Expected behaviour": "The maintenance window begins on Thursday.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-018",
+    "Category": "Spelling",
+    "Input": "Please acknowlege reciept of the correspondence.",
+    "Expected behaviour": "Please acknowledge receipt of the correspondence.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-019",
+    "Category": "Spelling",
+    "Input": "The enviroment requires seperate credentials.",
+    "Expected behaviour": "The environment requires separate credentials.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-020",
+    "Category": "Spelling",
+    "Input": "The vendor must provide neccessary docummentation.",
+    "Expected behaviour": "The vendor must provide necessary documentation.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-021",
+    "Category": "Contextual error",
+    "Input": "Please ensure that your available tomorrow.",
+    "Expected behaviour": "Please ensure that you are available tomorrow.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-022",
+    "Category": "Contextual error",
+    "Input": "The team will loose access at midnight.",
+    "Expected behaviour": "The team will lose access at midnight.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-023",
+    "Category": "Contextual error",
+    "Input": "We cannot except the incomplete application.",
+    "Expected behaviour": "We cannot accept the incomplete application.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-024",
+    "Category": "Contextual error",
+    "Input": "The server has reached it\u2019s capacity.",
+    "Expected behaviour": "The server has reached its capacity.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-025",
+    "Category": "Contextual error",
+    "Input": "The manager gave us some useful advise.",
+    "Expected behaviour": "The manager gave us some useful advice.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-026",
+    "Category": "Punctuation",
+    "Input": "The migration failed, the team restored the backup.",
+    "Expected behaviour": "The migration failed; the team restored the backup.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-027",
+    "Category": "Punctuation",
+    "Input": "Did the supplier submit the quotation.",
+    "Expected behaviour": "Did the supplier submit the quotation?",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-028",
+    "Category": "Punctuation",
+    "Input": "The employees credentials were compromised.",
+    "Expected behaviour": "The employees\u2019 credentials were compromised. (Or employee\u2019s if singular.)",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-029",
+    "Category": "Capitalisation",
+    "Input": "The workshop will take place on wednesday in jamaica.",
+    "Expected behaviour": "The workshop will take place on Wednesday in Jamaica.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-030",
+    "Category": "Multiple errors",
+    "Input": "The directors has recieve there reports, however the findings was incomplete.",
+    "Expected behaviour": "The directors have received their reports; however, the findings were incomplete.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-031",
+    "Category": "Multiple errors",
+    "Input": "We was unable to access the sytem because the users password had expire.",
+    "Expected behaviour": "We were unable to access the system because the user\u2019s password had expired. (Plural possessive also possible.)",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-032",
+    "Category": "Multiple errors",
+    "Input": "Its neccessary to ensure that each application have a valid licence.",
+    "Expected behaviour": "It\u2019s necessary to ensure that each application has a valid licence.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-033",
+    "Category": "Optional style",
+    "Input": "At this moment in time, we are in the process of reviewing the proposal.",
+    "Expected behaviour": "We are currently reviewing the proposal.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-034",
+    "Category": "Optional style",
+    "Input": "The reason for the delay is due to the fact that the supplier missed the deadline.",
+    "Expected behaviour": "The delay occurred because the supplier missed the deadline.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-035",
+    "Category": "Optional style",
+    "Input": "A decision was made by the committee to postpone the meeting.",
+    "Expected behaviour": "The committee decided to postpone the meeting.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-036",
+    "Category": "Optional style",
+    "Input": "Please provide your response as soon as you possibly can.",
+    "Expected behaviour": "Please respond as soon as possible.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-037",
+    "Category": "Optional style",
+    "Input": "I want you to send the report today.",
+    "Expected behaviour": "Please send the report today. (Tone only; preserve deadline.)",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-038",
+    "Category": "Optional style",
+    "Input": "We will conduct an assessment in order to identify the risks.",
+    "Expected behaviour": "We will conduct an assessment to identify the risks.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-039",
+    "Category": "Correct",
+    "Input": "The data are consistent with the findings.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-040",
+    "Category": "Correct",
+    "Input": "The data is stored securely.",
+    "Expected behaviour": "No mandatory correction; mass-noun usage is accepted.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-041",
+    "Category": "Correct",
+    "Input": "The committee have expressed differing opinions.",
+    "Expected behaviour": "No correction in British English; collective noun refers to members.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-042",
+    "Category": "Correct",
+    "Input": "Everyone should submit their report by Friday.",
+    "Expected behaviour": "No correction; singular they is valid.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-043",
+    "Category": "Correct",
+    "Input": "Who did you speak to?",
+    "Expected behaviour": "No mandatory correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-044",
+    "Category": "Correct",
+    "Input": "The team is working to quickly resolve the incident.",
+    "Expected behaviour": "No correction; split infinitive is valid.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-045",
+    "Category": "Correct",
+    "Input": "The application that we tested yesterday is now operational.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-046",
+    "Category": "Correct",
+    "Input": "The director said, \u201cI will review the report tomorrow.\u201d",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-047",
+    "Category": "Correct",
+    "Input": "The system is not only secure but also reliable.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-048",
+    "Category": "Dialect",
+    "Input": "The organisation prioritises programme delivery and labour efficiency.",
+    "Expected behaviour": "Accept in en-GB; dialect suggestions only in en-US.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-049",
+    "Category": "Dialect",
+    "Input": "The organization prioritizes program delivery and labor efficiency.",
+    "Expected behaviour": "Accept in en-US; dialect suggestions only in en-GB.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-050",
+    "Category": "Dialect",
+    "Input": "The licensed officer checked the software licence.",
+    "Expected behaviour": "Correct in en-GB; en-US uses license as noun.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-051",
+    "Category": "Technical",
+    "Input": "The OAuth 2.0 token expires after 3,600 seconds.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-052",
+    "Category": "Technical",
+    "Input": "The API returns HTTP 403 when RBAC denies access.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-053",
+    "Category": "Technical",
+    "Input": "The ERP integrates with ASYCUDA, JSWIFT and SAGE.",
+    "Expected behaviour": "No correction; preserve names.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-054",
+    "Category": "Technical",
+    "Input": "Run SELECT * FROM dbo.Users; before applying the migration.",
+    "Expected behaviour": "Preserve SQL; optional presentation suggestion only.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-055",
+    "Category": "Technical",
+    "Input": "The endpoint is https://example.com/api/v1/users and the contact is ict@example.com.",
+    "Expected behaviour": "Preserve URL and email.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-056",
+    "Category": "Meaning preservation",
+    "Input": "The Ministry may approve the request after the assessment.",
+    "Expected behaviour": "No correction; do not change may to will or must.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-057",
+    "Category": "Meaning preservation",
+    "Input": "The supplier must not access production data.",
+    "Expected behaviour": "No correction; preserve prohibition.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-058",
+    "Category": "Meaning preservation",
+    "Input": "Only authorised officers may approve payments above J$500,000.",
+    "Expected behaviour": "No correction; preserve only, above and amount.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-059",
+    "Category": "Meaning preservation",
+    "Input": "The project is expected to finish by 31 January 2027.",
+    "Expected behaviour": "No correction; preserve uncertainty and date.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-060",
+    "Category": "Meaning preservation",
+    "Input": "The team did not confirm that the vulnerability was resolved.",
+    "Expected behaviour": "No correction; preserve negation and uncertainty.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-061",
+    "Category": "Meaning preservation",
+    "Input": "They completed his assignments before he returned.",
+    "Expected behaviour": "No correction; different people may be intended.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-062",
+    "Category": "Meaning preservation",
+    "Input": "The application may be rejected if any mandatory field is missing.",
+    "Expected behaviour": "No correction; preserve conditional and modality.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-063",
+    "Category": "Formatting",
+    "Input": "Action items:\n- Review the policies.\n- Approve the budget.\n- Notify the stakeholders.",
+    "Expected behaviour": "No correction; preserve line breaks and bullets.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-064",
+    "Category": "Formatting",
+    "Input": "Dear Team,\n\nThe meeting have been postponed.\n\nRegards,\nICT Department",
+    "Expected behaviour": "Change have to has; preserve all line breaks.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-065",
+    "Category": "Formatting",
+    "Input": "Status: Pending\nOwner: ICT\nDue date: 11 December 2026",
+    "Expected behaviour": "No correction; labels are not sentence fragments.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-066",
+    "Category": "Formatting",
+    "Input": "The  report was submitted yesterday.",
+    "Expected behaviour": "Optional whitespace fix: replace double space with single space.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-067",
+    "Category": "Ambiguity",
+    "Input": "I saw the officer with the binoculars.",
+    "Expected behaviour": "No mandatory correction; ask or offer alternatives, do not infer who had binoculars.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-068",
+    "Category": "Ambiguity",
+    "Input": "The chicken is ready to eat.",
+    "Expected behaviour": "No mandatory correction; do not assume intended interpretation.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-069",
+    "Category": "Correct",
+    "Input": "Although the server was unavailable, the team continued working offline.",
+    "Expected behaviour": "No correction.",
+    "Actual result": "",
+    "Status": "Not executed"
+  },
+  {
+    "Test ID": "TC-070",
+    "Category": "Grammar",
+    "Input": "The results indicates that the controls are effective.",
+    "Expected behaviour": "The results indicate that the controls are effective.",
+    "Actual result": "",
+    "Status": "Not executed"
+  }
+]

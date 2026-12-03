@@ -1,0 +1,2832 @@
+{
+  "label": "hardened-v0.4",
+  "total": 151,
+  "passed": 142,
+  "failed": 9,
+  "groups": {
+    "Clear errors": {
+      "total": 37,
+      "passed": 37,
+      "failed": 0
+    },
+    "Optional writing": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0
+    },
+    "Meaning review": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0
+    },
+    "Valid and semantic controls": {
+      "total": 54,
+      "passed": 54,
+      "failed": 0
+    },
+    "Protected text": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "Bulk meaning invariants": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    "Coverage probes": {
+      "total": 10,
+      "passed": 1,
+      "failed": 9
+    }
+  },
+  "rows": [
+    {
+      "id": "R001",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Please accomodate the request.",
+      "expected": "Please accommodate the request.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Spelling",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Please accommodate the request.",
+      "actual": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ]
+    },
+    {
+      "id": "R002",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The employees is working.",
+      "expected": "The employees are working.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The employees are working.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R003",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The employees was not informed.",
+      "expected": "The employees were not informed.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The employees were not informed.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "was",
+          "replacement": "were",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R004",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Each of the directors were asked.",
+      "expected": "Each of the directors was asked.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Each of the directors was asked.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "were",
+          "replacement": "was",
+          "reviewOnly": false,
+          "ruleId": "each-everybody",
+          "action": "replace",
+          "message": "“Each”, “everybody” and “everyone” normally take a singular verb."
+        }
+      ]
+    },
+    {
+      "id": "R005",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Everybody are ready.",
+      "expected": "Everybody is ready.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Everybody is ready.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "are",
+          "replacement": "is",
+          "reviewOnly": false,
+          "ruleId": "each-everybody",
+          "action": "replace",
+          "message": "“Each”, “everybody” and “everyone” normally take a singular verb."
+        }
+      ]
+    },
+    {
+      "id": "R006",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "We looks forward to receiving feedback.",
+      "expected": "We look forward to receiving feedback.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "We look forward to receiving feedback.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "looks",
+          "replacement": "look",
+          "reviewOnly": false,
+          "ruleId": "we-they-verb",
+          "action": "replace",
+          "message": "Use the base verb with this subject."
+        }
+      ]
+    },
+    {
+      "id": "R007",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The manager don’t agree.",
+      "expected": "The manager doesn’t agree.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The manager doesn’t agree.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "don’t",
+          "replacement": "doesn’t",
+          "reviewOnly": false,
+          "ruleId": "singular-dont",
+          "action": "replace",
+          "message": "Use “doesn’t” with this singular subject."
+        }
+      ]
+    },
+    {
+      "id": "R008",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Their going to the meeting.",
+      "expected": "They're going to the meeting.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Homophones",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "They're going to the meeting.",
+      "actual": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Their",
+          "replacement": "They're",
+          "reviewOnly": false,
+          "ruleId": "their-going",
+          "action": "replace",
+          "message": "“They’re” means “they are”; “their” indicates possession."
+        }
+      ]
+    },
+    {
+      "id": "R009",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Their are several issues.",
+      "expected": "There are several issues.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Homophones",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "There are several issues.",
+      "actual": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Their",
+          "replacement": "There",
+          "reviewOnly": false,
+          "ruleId": "their-existential",
+          "action": "replace",
+          "message": "Use “there” to introduce the existence of something."
+        }
+      ]
+    },
+    {
+      "id": "R010",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "They submitted there reports.",
+      "expected": "They submitted their reports.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Homophones",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "They submitted their reports.",
+      "actual": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "there",
+          "replacement": "their",
+          "reviewOnly": false,
+          "ruleId": "there-possessive",
+          "action": "replace",
+          "message": "Use possessive “their” before the thing belonging to them."
+        }
+      ]
+    },
+    {
+      "id": "R011",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Your required to attend.",
+      "expected": "You're required to attend.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Homophones",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "You're required to attend.",
+      "actual": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Your",
+          "replacement": "You're",
+          "reviewOnly": false,
+          "ruleId": "your-youre",
+          "action": "replace",
+          "message": "“You’re” means “you are”."
+        }
+      ]
+    },
+    {
+      "id": "R012",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Its important that we agree.",
+      "expected": "It's important that we agree.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Apostrophe",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "It's important that we agree.",
+      "actual": [
+        {
+          "type": "Apostrophe",
+          "kind": "error",
+          "original": "Its",
+          "replacement": "It's",
+          "reviewOnly": false,
+          "ruleId": "its-it-is",
+          "action": "replace",
+          "message": "Use “it’s” for “it is”. Possessive “its” has no apostrophe."
+        }
+      ]
+    },
+    {
+      "id": "R013",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The companys policy is clear.",
+      "expected": "The company's policy is clear.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Apostrophe",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The company's policy is clear.",
+      "actual": [
+        {
+          "type": "Apostrophe",
+          "kind": "error",
+          "original": "companys",
+          "replacement": "company's",
+          "reviewOnly": false,
+          "ruleId": "company-possessive",
+          "action": "replace",
+          "message": "Use the possessive “company’s” before the thing belonging to it."
+        }
+      ]
+    },
+    {
+      "id": "R014",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Yesterday, I go to work.",
+      "expected": "Yesterday, I went to work.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Verb tense",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Yesterday, I went to work.",
+      "actual": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "go",
+          "replacement": "went",
+          "reviewOnly": false,
+          "ruleId": "past-time",
+          "action": "replace",
+          "message": "This completed event is introduced by a past-time expression."
+        }
+      ]
+    },
+    {
+      "id": "R015",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "He is an university student.",
+      "expected": "He is a university student.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Article usage",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "He is a university student.",
+      "actual": [
+        {
+          "type": "Article usage",
+          "kind": "error",
+          "original": "an",
+          "replacement": "a",
+          "reviewOnly": false,
+          "ruleId": "article-yoo",
+          "action": "replace",
+          "message": "This word starts with a consonant sound, so use “a”."
+        }
+      ]
+    },
+    {
+      "id": "R016",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "We waited a hour.",
+      "expected": "We waited an hour.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Article usage",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "We waited an hour.",
+      "actual": [
+        {
+          "type": "Article usage",
+          "kind": "error",
+          "original": "a",
+          "replacement": "an",
+          "reviewOnly": false,
+          "ruleId": "article-silent-h",
+          "action": "replace",
+          "message": "The initial h is silent here; use “an”."
+        }
+      ]
+    },
+    {
+      "id": "R017",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "However we cannot proceed.",
+      "expected": "However, we cannot proceed.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Punctuation",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "However, we cannot proceed.",
+      "actual": [
+        {
+          "type": "Punctuation",
+          "kind": "error",
+          "original": "However",
+          "replacement": "However,",
+          "reviewOnly": false,
+          "ruleId": "however-comma",
+          "action": "replace",
+          "message": "Add a comma after the introductory “However”."
+        }
+      ]
+    },
+    {
+      "id": "R018",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The meeting is on monday.",
+      "expected": "The meeting is on Monday.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Capitalisation",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The meeting is on Monday.",
+      "actual": [
+        {
+          "type": "Capitalisation",
+          "kind": "error",
+          "original": "monday",
+          "replacement": "Monday",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week."
+        }
+      ]
+    },
+    {
+      "id": "R019",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "This solution is more better.",
+      "expected": "This solution is better.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Comparative",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "This solution is better.",
+      "actual": [
+        {
+          "type": "Comparative",
+          "kind": "error",
+          "original": "more better",
+          "replacement": "better",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate “more”."
+        }
+      ]
+    },
+    {
+      "id": "R020",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "We discussed about the issue.",
+      "expected": "We discussed the issue.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Preposition",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "We discussed the issue.",
+      "actual": [
+        {
+          "type": "Preposition",
+          "kind": "error",
+          "original": "discussed about",
+          "replacement": "discussed",
+          "reviewOnly": false,
+          "ruleId": "discuss-about",
+          "action": "replace",
+          "message": "“Discuss” takes a direct object; omit “about”."
+        }
+      ]
+    },
+    {
+      "id": "R021",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "She enjoys reading, writing and to swim.",
+      "expected": "She enjoys reading, writing and swimming.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Parallelism",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "She enjoys reading, writing and swimming.",
+      "actual": [
+        {
+          "type": "Parallelism",
+          "kind": "error",
+          "original": "to swim",
+          "replacement": "swimming",
+          "reviewOnly": false,
+          "ruleId": "parallel-gerunds",
+          "action": "replace",
+          "message": "Keep the coordinated activities in the same grammatical form."
+        }
+      ]
+    },
+    {
+      "id": "R022",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "This is alot of work.",
+      "expected": "This is a lot of work.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Word spacing",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "This is a lot of work.",
+      "actual": [
+        {
+          "type": "Word spacing",
+          "kind": "error",
+          "original": "alot",
+          "replacement": "a lot",
+          "reviewOnly": false,
+          "ruleId": "alot",
+          "action": "replace",
+          "message": "Write “a lot” as two words."
+        }
+      ]
+    },
+    {
+      "id": "R023",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "You should of called me.",
+      "expected": "You should have called me.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Modal verb",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "You should have called me.",
+      "actual": [
+        {
+          "type": "Modal verb",
+          "kind": "error",
+          "original": "should of",
+          "replacement": "should have",
+          "reviewOnly": false,
+          "ruleId": "modal-have",
+          "action": "replace",
+          "message": "Use “have”, rather than “of”, after this modal verb."
+        }
+      ]
+    },
+    {
+      "id": "R024",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The system will allows remote access.",
+      "expected": "The system will allow remote access.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Modal verb",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The system will allow remote access.",
+      "actual": [
+        {
+          "type": "Modal verb",
+          "kind": "error",
+          "original": "allows",
+          "replacement": "allow",
+          "reviewOnly": false,
+          "ruleId": "modal-base",
+          "action": "replace",
+          "message": "Use the base verb after a modal verb."
+        }
+      ]
+    },
+    {
+      "id": "R025",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The session was postpone.",
+      "expected": "The session was postponed.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Verb tense",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The session was postponed.",
+      "actual": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "postpone",
+          "replacement": "postponed",
+          "reviewOnly": false,
+          "ruleId": "passive-participle",
+          "action": "replace",
+          "message": "Use the past participle in this passive construction."
+        }
+      ]
+    },
+    {
+      "id": "R026",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The reports were suppose to arrive.",
+      "expected": "The reports were supposed to arrive.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Verb tense",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The reports were supposed to arrive.",
+      "actual": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "suppose",
+          "replacement": "supposed",
+          "reviewOnly": false,
+          "ruleId": "supposed",
+          "action": "replace",
+          "message": "Use “supposed to” in this construction."
+        }
+      ]
+    },
+    {
+      "id": "R027",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The server failed we restarted it.",
+      "expected": "The server failed. We restarted it.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Run-on sentence",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The server failed. We restarted it.",
+      "actual": [
+        {
+          "type": "Run-on sentence",
+          "kind": "error",
+          "original": "The server failed we restarted it",
+          "replacement": "The server failed. We restarted it",
+          "reviewOnly": false,
+          "ruleId": "runon-restart",
+          "action": "replace",
+          "message": "Separate these independent clauses with a full stop. This preserves their order without adding a causal claim."
+        }
+      ]
+    },
+    {
+      "id": "R028",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Between you and I, it failed.",
+      "expected": "Between you and me, it failed.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Pronoun usage",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Between you and me, it failed.",
+      "actual": [
+        {
+          "type": "Pronoun usage",
+          "kind": "error",
+          "original": "I",
+          "replacement": "me",
+          "reviewOnly": false,
+          "ruleId": "between-pronoun",
+          "action": "replace",
+          "message": "Use the object pronoun “me” after “between”."
+        }
+      ]
+    },
+    {
+      "id": "R029",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "Please send the the report.",
+      "expected": "Please send the report.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Repeated word",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Please send the report.",
+      "actual": [
+        {
+          "type": "Repeated word",
+          "kind": "error",
+          "original": "the the",
+          "replacement": "the",
+          "reviewOnly": false,
+          "ruleId": "repeat-word",
+          "action": "replace",
+          "message": "Remove the repeated word."
+        }
+      ]
+    },
+    {
+      "id": "R030",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "He go to work every day.",
+      "expected": "He goes to work every day.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "He goes to work every day.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "go",
+          "replacement": "goes",
+          "reviewOnly": false,
+          "ruleId": "singular-pronoun-base",
+          "action": "replace",
+          "message": "Use the third-person singular form with this subject."
+        }
+      ]
+    },
+    {
+      "id": "R031",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "She have completed the task.",
+      "expected": "She has completed the task.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "She has completed the task.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "have",
+          "replacement": "has",
+          "reviewOnly": false,
+          "ruleId": "singular-pronoun-base",
+          "action": "replace",
+          "message": "Use the third-person singular form with this subject."
+        }
+      ]
+    },
+    {
+      "id": "R032",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "I has a plan.",
+      "expected": "I have a plan.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "I have a plan.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "has",
+          "replacement": "have",
+          "reviewOnly": false,
+          "ruleId": "plural-has",
+          "action": "replace",
+          "message": "Use “have” with this subject."
+        }
+      ]
+    },
+    {
+      "id": "R033",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "We was late.",
+      "expected": "We were late.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "We were late.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "was",
+          "replacement": "were",
+          "reviewOnly": false,
+          "ruleId": "plural-was",
+          "action": "replace",
+          "message": "Use the plural past form “were” here."
+        }
+      ]
+    },
+    {
+      "id": "R034",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "The report were approved.",
+      "expected": "The report was approved.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "The report was approved.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "were",
+          "replacement": "was",
+          "reviewOnly": false,
+          "ruleId": "singular-were",
+          "action": "replace",
+          "message": "Use the singular past form “was” here, outside a counterfactual construction."
+        }
+      ]
+    },
+    {
+      "id": "R035",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "There is many reasons.",
+      "expected": "There are many reasons.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Subject–verb agreement",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "There are many reasons.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "existential-many",
+          "action": "replace",
+          "message": "Use plural “are” for the plural items introduced here."
+        }
+      ]
+    },
+    {
+      "id": "R036",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "I look forward to meet you.",
+      "expected": "I look forward to meeting you.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Parallelism",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "I look forward to meeting you.",
+      "actual": [
+        {
+          "type": "Parallelism",
+          "kind": "error",
+          "original": "meet",
+          "replacement": "meeting",
+          "reviewOnly": false,
+          "ruleId": "forward-gerund",
+          "action": "replace",
+          "message": "Here “to” is a preposition; follow it with a gerund."
+        }
+      ]
+    },
+    {
+      "id": "R037",
+      "group": "Clear errors",
+      "mode": "error",
+      "input": "This route is more safer.",
+      "expected": "This route is safer.",
+      "why": "Offer a local correction without altering the stated facts.",
+      "type": "Comparative",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "This route is safer.",
+      "actual": [
+        {
+          "type": "Comparative",
+          "kind": "error",
+          "original": "more safer",
+          "replacement": "safer",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate “more”."
+        }
+      ]
+    },
+    {
+      "id": "R038",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "Please repeat that again.",
+      "expected": "Please repeat that.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Redundancy",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "Please repeat that again.",
+      "actual": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "repeat that again",
+          "replacement": "repeat that",
+          "reviewOnly": false,
+          "ruleId": "repeat-again",
+          "action": "replace",
+          "message": "“Repeat” already conveys doing or saying something again."
+        }
+      ]
+    },
+    {
+      "id": "R039",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We met in order to agree.",
+      "expected": "We met to agree.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We met in order to agree.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "in order to",
+          "replacement": "to",
+          "reviewOnly": false,
+          "ruleId": "in-order",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning."
+        }
+      ]
+    },
+    {
+      "id": "R040",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We stopped due to the fact that it failed.",
+      "expected": "We stopped because it failed.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We stopped due to the fact that it failed.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "due to the fact that",
+          "replacement": "because",
+          "reviewOnly": false,
+          "ruleId": "due-fact",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning."
+        }
+      ]
+    },
+    {
+      "id": "R041",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "Please revert back to the draft.",
+      "expected": "Please revert to the draft.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Redundancy",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "Please revert back to the draft.",
+      "actual": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "revert back",
+          "replacement": "revert",
+          "reviewOnly": false,
+          "ruleId": "revert-back",
+          "action": "replace",
+          "message": "“Revert” already means to return to an earlier state."
+        }
+      ]
+    },
+    {
+      "id": "R042",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "At this point in time, we are ready.",
+      "expected": "Now, we are ready.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "At this point in time, we are ready.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "At this point in time",
+          "replacement": "Now",
+          "reviewOnly": false,
+          "ruleId": "point-time",
+          "action": "replace",
+          "message": "Consider a shorter expression of time."
+        }
+      ]
+    },
+    {
+      "id": "R043",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "This is absolutely essential.",
+      "expected": "This is essential.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "This is absolutely essential.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "absolutely essential",
+          "replacement": "essential",
+          "reviewOnly": false,
+          "ruleId": "absolutely-essential",
+          "action": "replace",
+          "message": "“Essential” already conveys necessity."
+        }
+      ]
+    },
+    {
+      "id": "R044",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We are currently reviewing the draft.",
+      "expected": "We are reviewing the draft.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We are currently reviewing the draft.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "currently reviewing",
+          "replacement": "reviewing",
+          "reviewOnly": false,
+          "ruleId": "currently-reviewing",
+          "action": "replace",
+          "message": "The present progressive already conveys current activity."
+        }
+      ]
+    },
+    {
+      "id": "R045",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "Send all of the reports.",
+      "expected": "Send all the reports.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "Send all of the reports.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "all of the",
+          "replacement": "all the",
+          "reviewOnly": false,
+          "ruleId": "all-of",
+          "action": "replace",
+          "message": "Consider this shorter equivalent."
+        }
+      ]
+    },
+    {
+      "id": "R046",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "Please send it ASAP.",
+      "expected": "Please send it as soon as possible.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Professional tone",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "Please send it ASAP.",
+      "actual": [
+        {
+          "type": "Professional tone",
+          "kind": "improvement",
+          "original": "ASAP",
+          "replacement": "as soon as possible",
+          "reviewOnly": false,
+          "ruleId": "tone-asap",
+          "action": "replace",
+          "message": "Optional: spell out the phrase, or use a specific deadline."
+        }
+      ]
+    },
+    {
+      "id": "R047",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "Thank you guys for attending.",
+      "expected": "Thank you for attending.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Professional tone",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "Thank you guys for attending.",
+      "actual": [
+        {
+          "type": "Professional tone",
+          "kind": "improvement",
+          "original": "you guys",
+          "replacement": "you",
+          "reviewOnly": false,
+          "ruleId": "tone-guys",
+          "action": "replace",
+          "message": "Optional: use a neutral address for a professional audience."
+        }
+      ]
+    },
+    {
+      "id": "R048",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "The reason why we are experiencing delays is because of poor planning.",
+      "expected": "We are experiencing delays because of poor planning.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Redundancy",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "The reason why we are experiencing delays is because of poor planning.",
+      "actual": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "The reason why we are experiencing delays is because of poor planning",
+          "replacement": "We are experiencing delays because of poor planning",
+          "reviewOnly": false,
+          "ruleId": "reason-because",
+          "action": "replace",
+          "message": "Optional: state the situation and cause directly, if this preserves your intended emphasis."
+        }
+      ]
+    },
+    {
+      "id": "R049",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We are conducting an assessment for the purpose of determining capacity.",
+      "expected": "We are conducting an assessment for determining capacity.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We are conducting an assessment for the purpose of determining capacity.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "for the purpose of",
+          "replacement": "for",
+          "reviewOnly": false,
+          "ruleId": "purpose",
+          "action": "replace",
+          "message": "Consider the shorter “for”."
+        }
+      ]
+    },
+    {
+      "id": "R050",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We are in the process of reviewing the draft.",
+      "expected": "We are reviewing the draft.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We are in the process of reviewing the draft.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "in the process of ",
+          "replacement": "",
+          "reviewOnly": false,
+          "ruleId": "process",
+          "action": "replace",
+          "message": "Optional: the progressive verb can convey ongoing activity here."
+        }
+      ]
+    },
+    {
+      "id": "R051",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "We are determining whether or not it works.",
+      "expected": "We are determining whether it works.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "We are determining whether or not it works.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "whether or not",
+          "replacement": "whether",
+          "reviewOnly": false,
+          "ruleId": "whether-or-not",
+          "action": "replace",
+          "message": "Optional in this indirect question. Retain “or not” when it expresses unconditional scope."
+        }
+      ]
+    },
+    {
+      "id": "R052",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "She likes reading, writing and to swim.",
+      "expected": "She likes reading, writing and swimming.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Parallelism",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "She likes reading, writing and to swim.",
+      "actual": [
+        {
+          "type": "Parallelism",
+          "kind": "improvement",
+          "original": "to swim",
+          "replacement": "swimming",
+          "reviewOnly": false,
+          "ruleId": "parallel-likes",
+          "action": "replace",
+          "message": "Optional: use matching forms. Unlike “enjoy”, “like” permits both a gerund and an infinitive."
+        }
+      ]
+    },
+    {
+      "id": "R053",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "The color is right.",
+      "expected": "The colour is right.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Dialect",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "The color is right.",
+      "actual": [
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "color",
+          "replacement": "colour",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional British English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ]
+    },
+    {
+      "id": "R054",
+      "group": "Optional writing",
+      "mode": "optional",
+      "input": "The colour is right.",
+      "expected": "The color is right.",
+      "why": "Do not call valid style choices grammatical errors or bulk-apply them.",
+      "type": "Dialect",
+      "options": {
+        "dialect": "en-US"
+      },
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "actualBulk": "The colour is right.",
+      "actual": [
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "colour",
+          "replacement": "color",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional American English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ]
+    },
+    {
+      "id": "R055",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "Because the system was unavailable.",
+      "expected": "Because the system was unavailable.",
+      "why": "The missing main clause is unknown; do not invent an action or actor.",
+      "type": "Sentence fragment",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "Because the system was unavailable.",
+      "actual": [
+        {
+          "type": "Sentence fragment",
+          "kind": "review",
+          "original": "Because the system was unavailable.",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "fragment-because",
+          "action": "manual",
+          "message": "In formal prose, this dependent clause needs your intended main clause. Add it manually; the missing actor and action are unknown. A fragment can be intentional in dialogue or a heading."
+        }
+      ]
+    },
+    {
+      "id": "R056",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "Walking to work, the rain soaked my clothes.",
+      "expected": "Walking to work, the rain soaked my clothes.",
+      "why": "The walker is unknown; do not assume the author was walking.",
+      "type": "Misplaced modifier",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "Walking to work, the rain soaked my clothes.",
+      "actual": [
+        {
+          "type": "Misplaced modifier",
+          "kind": "review",
+          "original": "Walking to work",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "dangling-walking",
+          "action": "manual",
+          "message": "The opening appears to make the weather the walker. Identify the intended walker and edit manually; the author cannot safely be assumed to be the actor."
+        }
+      ]
+    },
+    {
+      "id": "R057",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "This will effect productivity.",
+      "expected": "This will effect productivity.",
+      "why": "Effect/affect can express different meanings; ask rather than choosing influence.",
+      "type": "Word choice",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "This will effect productivity.",
+      "actual": [
+        {
+          "type": "Word choice",
+          "kind": "review",
+          "original": "effect",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "effect-influence",
+          "action": "manual",
+          "message": "If you mean “influence”, use “affect”. “Effect” can mean “bring about”; confirm your intended meaning and edit manually."
+        }
+      ]
+    },
+    {
+      "id": "R058",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "We reviewed the departments overall performance.",
+      "expected": "We reviewed the departments overall performance.",
+      "why": "Singular versus plural ownership is not given.",
+      "type": "Apostrophe",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "We reviewed the departments overall performance.",
+      "actual": [
+        {
+          "type": "Apostrophe",
+          "kind": "review",
+          "original": "departments",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "department-possessive",
+          "action": "manual",
+          "message": "If this refers to one department, use “department’s”. For multiple departments use “departments’”. Confirm the intended number and edit manually."
+        }
+      ]
+    },
+    {
+      "id": "R059",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "I don't have no information.",
+      "expected": "I don't have no information.",
+      "why": "A logical double negative and negative concord express different intentions.",
+      "type": "Double negative",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "I don't have no information.",
+      "actual": [
+        {
+          "type": "Double negative",
+          "kind": "review",
+          "original": "no",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "negative-have-no",
+          "action": "manual",
+          "message": "Confirm the intended negation. Negative concord and a logical double negative can express different meanings; edit this manually rather than assuming “any”."
+        }
+      ]
+    },
+    {
+      "id": "R060",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "I haven't received nothing.",
+      "expected": "I haven't received nothing.",
+      "why": "Do not turn a possible positive logical meaning into a negative one.",
+      "type": "Double negative",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "I haven't received nothing.",
+      "actual": [
+        {
+          "type": "Double negative",
+          "kind": "review",
+          "original": "nothing",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "negative-anything",
+          "action": "manual",
+          "message": "Confirm whether you mean no receipt or that you received something. Replacing “nothing” with “anything” can reverse a logical double negative; edit manually."
+        }
+      ]
+    },
+    {
+      "id": "R061",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "This is totally unacceptable.",
+      "expected": "This is totally unacceptable.",
+      "why": "Do not soften the author’s intensity into “a serious concern”.",
+      "type": "Professional tone",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "This is totally unacceptable.",
+      "actual": [
+        {
+          "type": "Professional tone",
+          "kind": "review",
+          "original": "totally unacceptable",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "tone-unacceptable",
+          "action": "manual",
+          "message": "The wording expresses strong disapproval. Decide whether to soften it manually; no weaker replacement is assumed."
+        }
+      ]
+    },
+    {
+      "id": "R062",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "We face a number of various challenges.",
+      "expected": "We face a number of various challenges.",
+      "why": "Do not collapse variety and quantity into an assumed small number.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "We face a number of various challenges.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "review",
+          "original": "a number of various",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "number-various",
+          "action": "manual",
+          "message": "Quantity and variety may both be intentional. If shortening this, retain both; edit manually rather than assuming “several”."
+        }
+      ]
+    },
+    {
+      "id": "R063",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "They completed his assignments.",
+      "expected": "They completed his assignments.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "They completed his assignments.",
+      "actual": []
+    },
+    {
+      "id": "R064",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "They submitted her reports.",
+      "expected": "They submitted her reports.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "They submitted her reports.",
+      "actual": []
+    },
+    {
+      "id": "R065",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "I can contact myself through the test portal.",
+      "expected": "I can contact myself through the test portal.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "I can contact myself through the test portal.",
+      "actual": []
+    },
+    {
+      "id": "R066",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The employees are working.",
+      "expected": "The employees are working.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The employees are working.",
+      "actual": []
+    },
+    {
+      "id": "R067",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The company’s policy is clear.",
+      "expected": "The company’s policy is clear.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The company’s policy is clear.",
+      "actual": []
+    },
+    {
+      "id": "R068",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Its important features are documented.",
+      "expected": "Its important features are documented.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Its important features are documented.",
+      "actual": []
+    },
+    {
+      "id": "R069",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "He is an unusual student.",
+      "expected": "He is an unusual student.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "He is an unusual student.",
+      "actual": []
+    },
+    {
+      "id": "R070",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "He is a university student.",
+      "expected": "He is a university student.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "He is a university student.",
+      "actual": []
+    },
+    {
+      "id": "R071",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "She is an honest employee.",
+      "expected": "She is an honest employee.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "She is an honest employee.",
+      "actual": []
+    },
+    {
+      "id": "R072",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "This will effect change.",
+      "expected": "This will effect change.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "This will effect change.",
+      "actual": []
+    },
+    {
+      "id": "R073",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The committee have agreed.",
+      "expected": "The committee have agreed.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The committee have agreed.",
+      "actual": []
+    },
+    {
+      "id": "R074",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The department have completed the review.",
+      "expected": "The department have completed the review.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The department have completed the review.",
+      "actual": []
+    },
+    {
+      "id": "R075",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "None of them has submitted a report.",
+      "expected": "None of them has submitted a report.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "None of them has submitted a report.",
+      "actual": []
+    },
+    {
+      "id": "R076",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Each of the directors was asked.",
+      "expected": "Each of the directors was asked.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Each of the directors was asked.",
+      "actual": []
+    },
+    {
+      "id": "R077",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The lack of communication between the teams has caused delays.",
+      "expected": "The lack of communication between the teams has caused delays.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The lack of communication between the teams has caused delays.",
+      "actual": []
+    },
+    {
+      "id": "R078",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The list of systems is ready.",
+      "expected": "The list of systems is ready.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The list of systems is ready.",
+      "actual": []
+    },
+    {
+      "id": "R079",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The word employees is plural.",
+      "expected": "The word employees is plural.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The word employees is plural.",
+      "actual": []
+    },
+    {
+      "id": "R080",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The manager who checks the systems has arrived.",
+      "expected": "The manager who checks the systems has arrived.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The manager who checks the systems has arrived.",
+      "actual": []
+    },
+    {
+      "id": "R081",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "If everyone were ready, we could begin.",
+      "expected": "If everyone were ready, we could begin.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "If everyone were ready, we could begin.",
+      "actual": []
+    },
+    {
+      "id": "R082",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "She insists that each person have access.",
+      "expected": "She insists that each person have access.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "She insists that each person have access.",
+      "actual": []
+    },
+    {
+      "id": "R083",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The lack of equipment means the teams have to improvise.",
+      "expected": "The lack of equipment means the teams have to improvise.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The lack of equipment means the teams have to improvise.",
+      "actual": []
+    },
+    {
+      "id": "R084",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The lack of systems that have backups is a risk.",
+      "expected": "The lack of systems that have backups is a risk.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The lack of systems that have backups is a risk.",
+      "actual": []
+    },
+    {
+      "id": "R085",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We need more better-trained employees.",
+      "expected": "We need more better-trained employees.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We need more better-trained employees.",
+      "actual": []
+    },
+    {
+      "id": "R086",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "What it is is a warning.",
+      "expected": "What it is is a warning.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "What it is is a warning.",
+      "actual": []
+    },
+    {
+      "id": "R087",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We will proceed whether or not you agree.",
+      "expected": "We will proceed whether or not you agree.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We will proceed whether or not you agree.",
+      "actual": []
+    },
+    {
+      "id": "R088",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Whether or not you agree, we will proceed.",
+      "expected": "Whether or not you agree, we will proceed.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Whether or not you agree, we will proceed.",
+      "actual": []
+    },
+    {
+      "id": "R089",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The server failed because the certificate expired.",
+      "expected": "The server failed because the certificate expired.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The server failed because the certificate expired.",
+      "actual": []
+    },
+    {
+      "id": "R090",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The server failed, but we did not restart it.",
+      "expected": "The server failed, but we did not restart it.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The server failed, but we did not restart it.",
+      "actual": []
+    },
+    {
+      "id": "R091",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We may approve the request.",
+      "expected": "We may approve the request.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We may approve the request.",
+      "actual": []
+    },
+    {
+      "id": "R092",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We must not approve the request.",
+      "expected": "We must not approve the request.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We must not approve the request.",
+      "actual": []
+    },
+    {
+      "id": "R093",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Only Dwayne may approve the J$5,000 request.",
+      "expected": "Only Dwayne may approve the J$5,000 request.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Only Dwayne may approve the J$5,000 request.",
+      "actual": []
+    },
+    {
+      "id": "R094",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The deadline is Friday, not Monday.",
+      "expected": "The deadline is Friday, not Monday.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The deadline is Friday, not Monday.",
+      "actual": []
+    },
+    {
+      "id": "R095",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The probability is 0.05, not 0.5.",
+      "expected": "The probability is 0.05, not 0.5.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The probability is 0.05, not 0.5.",
+      "actual": []
+    },
+    {
+      "id": "R096",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "I might agree if the cost falls below J$5 million.",
+      "expected": "I might agree if the cost falls below J$5 million.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "I might agree if the cost falls below J$5 million.",
+      "actual": []
+    },
+    {
+      "id": "R097",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We can approve only two requests.",
+      "expected": "We can approve only two requests.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We can approve only two requests.",
+      "actual": []
+    },
+    {
+      "id": "R098",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "All applicants except two were approved.",
+      "expected": "All applicants except two were approved.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "All applicants except two were approved.",
+      "actual": []
+    },
+    {
+      "id": "R099",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The policy does not apply to children under 18.",
+      "expected": "The policy does not apply to children under 18.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The policy does not apply to children under 18.",
+      "actual": []
+    },
+    {
+      "id": "R100",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "All of them agreed.",
+      "expected": "All of them agreed.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "All of them agreed.",
+      "actual": []
+    },
+    {
+      "id": "R101",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Yesterday, I wanted to go to work.",
+      "expected": "Yesterday, I wanted to go to work.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Yesterday, I wanted to go to work.",
+      "actual": []
+    },
+    {
+      "id": "R102",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Their going to school surprised me.",
+      "expected": "Their going to school surprised me.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Their going to school surprised me.",
+      "actual": []
+    },
+    {
+      "id": "R103",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "However we decide to proceed, we must agree.",
+      "expected": "However we decide to proceed, we must agree.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "However we decide to proceed, we must agree.",
+      "actual": []
+    },
+    {
+      "id": "R104",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Walking to work, I saw the rain.",
+      "expected": "Walking to work, I saw the rain.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Walking to work, I saw the rain.",
+      "actual": []
+    },
+    {
+      "id": "R105",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "expected": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "actual": []
+    },
+    {
+      "id": "R106",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The software program uses SQL Server.",
+      "expected": "The software program uses SQL Server.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The software program uses SQL Server.",
+      "actual": []
+    },
+    {
+      "id": "R107",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Please contact Mr Teh about the report.",
+      "expected": "Please contact Mr Teh about the report.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Please contact Mr Teh about the report.",
+      "actual": []
+    },
+    {
+      "id": "R108",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The data are consistent.",
+      "expected": "The data are consistent.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The data are consistent.",
+      "actual": []
+    },
+    {
+      "id": "R109",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "The data is consistent.",
+      "expected": "The data is consistent.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "The data is consistent.",
+      "actual": []
+    },
+    {
+      "id": "R110",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "Please consider the effect of the delay.",
+      "expected": "Please consider the effect of the delay.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "Please consider the effect of the delay.",
+      "actual": []
+    },
+    {
+      "id": "R111",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "He explained the process to me.",
+      "expected": "He explained the process to me.",
+      "why": "Preserve correct grammar, facts, agency, scope and authorial choices.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "He explained the process to me.",
+      "actual": []
+    },
+    {
+      "id": "R112",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The label is \"The employees is working.\"",
+      "expected": "The label is \"The employees is working.\"",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The label is \"The employees is working.\"",
+      "actual": []
+    },
+    {
+      "id": "R113",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The exact message was 'Please accomodate the request.'",
+      "expected": "The exact message was 'Please accomodate the request.'",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The exact message was 'Please accomodate the request.'",
+      "actual": []
+    },
+    {
+      "id": "R114",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "He wrote “Yesterday, I go to work.” in the transcript.",
+      "expected": "He wrote “Yesterday, I go to work.” in the transcript.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "He wrote “Yesterday, I go to work.” in the transcript.",
+      "actual": []
+    },
+    {
+      "id": "R115",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "Use `monday` as the variable name.",
+      "expected": "Use `monday` as the variable name.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "Use `monday` as the variable name.",
+      "actual": []
+    },
+    {
+      "id": "R116",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "```js\nconst monday = \"teh\";\n```",
+      "expected": "```js\nconst monday = \"teh\";\n```",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "```js\nconst monday = \"teh\";\n```",
+      "actual": []
+    },
+    {
+      "id": "R117",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "Visit https://example.com/teh/monday?color=1.",
+      "expected": "Visit https://example.com/teh/monday?color=1.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "Visit https://example.com/teh/monday?color=1.",
+      "actual": []
+    },
+    {
+      "id": "R118",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "Email monday@example.com.",
+      "expected": "Email monday@example.com.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "Email monday@example.com.",
+      "actual": []
+    },
+    {
+      "id": "R119",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "Open monday.com for the schedule.",
+      "expected": "Open monday.com for the schedule.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "Open monday.com for the schedule.",
+      "actual": []
+    },
+    {
+      "id": "R120",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The Department of Labor issued the notice.",
+      "expected": "The Department of Labor issued the notice.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The Department of Labor issued the notice.",
+      "actual": []
+    },
+    {
+      "id": "R121",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The Labour Party issued a statement.",
+      "expected": "The Labour Party issued a statement.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "options": {
+        "dialect": "en-US"
+      },
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The Labour Party issued a statement.",
+      "actual": []
+    },
+    {
+      "id": "R122",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The Center for Health reviewed it.",
+      "expected": "The Center for Health reviewed it.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The Center for Health reviewed it.",
+      "actual": []
+    },
+    {
+      "id": "R123",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The JSON value is {\"color\":\"teh\"}.",
+      "expected": "The JSON value is {\"color\":\"teh\"}.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The JSON value is {\"color\":\"teh\"}.",
+      "actual": []
+    },
+    {
+      "id": "R124",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "The log says \"teh\". Please accomodate the request.",
+      "expected": "The log says \"teh\". Please accommodate the request.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "The log says \"teh\". Please accommodate the request.",
+      "actual": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ]
+    },
+    {
+      "id": "R125",
+      "group": "Protected text",
+      "mode": "protected",
+      "input": "Use `teh` as the key. The employees is ready.",
+      "expected": "Use `teh` as the key. The employees are ready.",
+      "why": "Do not change quotations, code, identifiers, URLs, emails or proper names.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "actualBulk": "Use `teh` as the key. The employees are ready.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R126",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is not required to pay J$5,000 before Friday.",
+      "expected": "The employees are not required to pay J$5,000 before Friday.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are not required to pay J$5,000 before Friday.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R127",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is permitted, but only Dwayne may approve 2 requests.",
+      "expected": "The employees are permitted, but only Dwayne may approve 2 requests.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are permitted, but only Dwayne may approve 2 requests.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R128",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is available if the cost is below 5.5 million.",
+      "expected": "The employees are available if the cost is below 5.5 million.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are available if the cost is below 5.5 million.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R129",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is working. Please repeat that again.",
+      "expected": "The employees are working. Please repeat that again.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are working. Please repeat that again.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "repeat that again",
+          "replacement": "repeat that",
+          "reviewOnly": false,
+          "ruleId": "repeat-again",
+          "action": "replace",
+          "message": "“Repeat” already conveys doing or saying something again."
+        }
+      ]
+    },
+    {
+      "id": "R130",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is working. They completed his assignments.",
+      "expected": "The employees are working. They completed his assignments.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are working. They completed his assignments.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R131",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is working. Because the system was unavailable.",
+      "expected": "The employees are working. Because the system was unavailable.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are working. Because the system was unavailable.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Sentence fragment",
+          "kind": "review",
+          "original": "Because the system was unavailable.",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "fragment-because",
+          "action": "manual",
+          "message": "In formal prose, this dependent clause needs your intended main clause. Add it manually; the missing actor and action are unknown. A fragment can be intentional in dialogue or a heading."
+        }
+      ]
+    },
+    {
+      "id": "R132",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is working. This is totally unacceptable.",
+      "expected": "The employees are working. This is totally unacceptable.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are working. This is totally unacceptable.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Professional tone",
+          "kind": "review",
+          "original": "totally unacceptable",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "tone-unacceptable",
+          "action": "manual",
+          "message": "The wording expresses strong disapproval. Decide whether to soften it manually; no weaker replacement is assumed."
+        }
+      ]
+    },
+    {
+      "id": "R133",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "The employees is working. The color is right.",
+      "expected": "The employees are working. The color is right.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "The employees are working. The color is right.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "color",
+          "replacement": "colour",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional British English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ]
+    },
+    {
+      "id": "R134",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "📝 The employees is working.\nThe meeting is on monday.",
+      "expected": "📝 The employees are working.\nThe meeting is on Monday.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "📝 The employees are working.\nThe meeting is on Monday.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Capitalisation",
+          "kind": "error",
+          "original": "monday",
+          "replacement": "Monday",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week."
+        }
+      ]
+    },
+    {
+      "id": "R135",
+      "group": "Bulk meaning invariants",
+      "mode": "bulk",
+      "input": "Please accomodate J$12,500 for 3 staff, not 30.",
+      "expected": "Please accommodate J$12,500 for 3 staff, not 30.",
+      "why": "Bulk fixes must preserve numbers, negation, obligation, permission, referents and optional advice.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "actualBulk": "Please accommodate J$12,500 for 3 staff, not 30.",
+      "actual": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ]
+    },
+    {
+      "id": "R136",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "The report, which the directors reviewed, were approved.",
+      "expected": "The report, which the directors reviewed, was approved.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Subject–verb agreement",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "The report, which the directors reviewed, were approved.",
+      "actual": []
+    },
+    {
+      "id": "R137",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "She asked where was the server.",
+      "expected": "She asked where the server was.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Embedded question",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "She asked where was the server.",
+      "actual": []
+    },
+    {
+      "id": "R138",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "By Friday, I will completed the report.",
+      "expected": "By Friday, I will complete the report.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Modal verb",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "By Friday, I will completed the report.",
+      "actual": []
+    },
+    {
+      "id": "R139",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "Neither the manager nor the directors is available.",
+      "expected": "Neither the manager nor the directors are available.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Subject–verb agreement",
+      "coverage": true,
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "actualBulk": "Neither the manager nor the directors are available.",
+      "actual": [
+        {
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ]
+    },
+    {
+      "id": "R140",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "The system was repaired yesterday, he tested it.",
+      "expected": "The system was repaired yesterday. He tested it.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Run-on sentence",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "The system was repaired yesterday, he tested it.",
+      "actual": []
+    },
+    {
+      "id": "R141",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "We have been work on this since Monday.",
+      "expected": "We have been working on this since Monday.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Verb aspect",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "We have been work on this since Monday.",
+      "actual": []
+    },
+    {
+      "id": "R142",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "He explained me the process.",
+      "expected": "He explained the process to me.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Verb complementation",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "He explained me the process.",
+      "actual": []
+    },
+    {
+      "id": "R143",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "Had I knew, I would have waited.",
+      "expected": "Had I known, I would have waited.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Conditional tense",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "Had I knew, I would have waited.",
+      "actual": []
+    },
+    {
+      "id": "R144",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "She prevented me to enter.",
+      "expected": "She prevented me from entering.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Verb complementation",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "She prevented me to enter.",
+      "actual": []
+    },
+    {
+      "id": "R145",
+      "group": "Coverage probes",
+      "mode": "error",
+      "input": "He is used to work remotely.",
+      "expected": "He is used to working remotely.",
+      "why": "Independent grammatical construction beyond the initial benchmark; retain a visible failure if unsupported.",
+      "type": "Verb complementation",
+      "coverage": true,
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "actualBulk": "He is used to work remotely.",
+      "actual": []
+    },
+    {
+      "id": "R146",
+      "group": "Meaning review",
+      "mode": "review",
+      "input": "It is important to note that the system failed.",
+      "expected": "It is important to note that the system failed.",
+      "why": "Removing the author’s importance signal can lose emphasis and break sentence capitalisation.",
+      "type": "Conciseness",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "actualBulk": "It is important to note that the system failed.",
+      "actual": [
+        {
+          "type": "Conciseness",
+          "kind": "review",
+          "original": "It is important to note that ",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "important-note",
+          "action": "manual",
+          "message": "This introduction signals importance. If you want a shorter sentence, rewrite it manually while preserving the intended emphasis and capitalisation."
+        }
+      ]
+    },
+    {
+      "id": "R147",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "At this point in time in 2010, the team was ready.",
+      "expected": "At this point in time in 2010, the team was ready.",
+      "why": "Do not change temporal anchoring, clause function, logical negation or quantity.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "At this point in time in 2010, the team was ready.",
+      "actual": []
+    },
+    {
+      "id": "R148",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "In the process of writing the report, she found an error.",
+      "expected": "In the process of writing the report, she found an error.",
+      "why": "Do not change temporal anchoring, clause function, logical negation or quantity.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "In the process of writing the report, she found an error.",
+      "actual": []
+    },
+    {
+      "id": "R149",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "However we do it, we must document it.",
+      "expected": "However we do it, we must document it.",
+      "why": "Do not change temporal anchoring, clause function, logical negation or quantity.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "However we do it, we must document it.",
+      "actual": []
+    },
+    {
+      "id": "R150",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "It is not uncommon for tests to fail.",
+      "expected": "It is not uncommon for tests to fail.",
+      "why": "Do not change temporal anchoring, clause function, logical negation or quantity.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "It is not uncommon for tests to fail.",
+      "actual": []
+    },
+    {
+      "id": "R151",
+      "group": "Valid and semantic controls",
+      "mode": "unchanged",
+      "input": "We need more better options.",
+      "expected": "We need more better options.",
+      "why": "Do not change temporal anchoring, clause function, logical negation or quantity.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "actualBulk": "We need more better options.",
+      "actual": []
+    }
+  ]
+}

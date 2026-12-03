@@ -1,0 +1,219 @@
+TC-001
+The list of outstanding requests are on the portal.
+
+TC-002
+Neither of the two servers are available.
+
+TC-003
+She has went to the meeting.
+
+TC-004
+If the backup had completed, we would of restored the database.
+
+TC-005
+The software does not supports encryption.
+
+TC-006
+We received three equipments yesterday.
+
+TC-007
+The analyst provided an useful explanation.
+
+TC-008
+The report must be submit before noon.
+
+TC-009
+There is several reasons for the delay.
+
+TC-010
+The officer asked me where was the file.
+
+TC-011
+We look forward to meet the new director.
+
+TC-012
+She is responsible for reviewing, approving and to publish the reports.
+
+TC-013
+One of the applications were unavailable.
+
+TC-014
+He did not knew about the change.
+
+TC-015
+The new process is more easier to follow.
+
+TC-016
+The commitee will review the recomendation.
+
+TC-017
+The maintenence window begins on Thursday.
+
+TC-018
+Please acknowlege reciept of the correspondence.
+
+TC-019
+The enviroment requires seperate credentials.
+
+TC-020
+The vendor must provide neccessary docummentation.
+
+TC-021
+Please ensure that your available tomorrow.
+
+TC-022
+The team will loose access at midnight.
+
+TC-023
+We cannot except the incomplete application.
+
+TC-024
+The server has reached it’s capacity.
+
+TC-025
+The manager gave us some useful advise.
+
+TC-026
+The migration failed, the team restored the backup.
+
+TC-027
+Did the supplier submit the quotation.
+
+TC-028
+The employees credentials were compromised.
+
+TC-029
+The workshop will take place on wednesday in jamaica.
+
+TC-030
+The directors has recieve there reports, however the findings was incomplete.
+
+TC-031
+We was unable to access the sytem because the users password had expire.
+
+TC-032
+Its neccessary to ensure that each application have a valid licence.
+
+TC-033
+At this moment in time, we are in the process of reviewing the proposal.
+
+TC-034
+The reason for the delay is due to the fact that the supplier missed the deadline.
+
+TC-035
+A decision was made by the committee to postpone the meeting.
+
+TC-036
+Please provide your response as soon as you possibly can.
+
+TC-037
+I want you to send the report today.
+
+TC-038
+We will conduct an assessment in order to identify the risks.
+
+TC-039
+The data are consistent with the findings.
+
+TC-040
+The data is stored securely.
+
+TC-041
+The committee have expressed differing opinions.
+
+TC-042
+Everyone should submit their report by Friday.
+
+TC-043
+Who did you speak to?
+
+TC-044
+The team is working to quickly resolve the incident.
+
+TC-045
+The application that we tested yesterday is now operational.
+
+TC-046
+The director said, “I will review the report tomorrow.”
+
+TC-047
+The system is not only secure but also reliable.
+
+TC-048
+The organisation prioritises programme delivery and labour efficiency.
+
+TC-049
+The organization prioritizes program delivery and labor efficiency.
+
+TC-050
+The licensed officer checked the software licence.
+
+TC-051
+The OAuth 2.0 token expires after 3,600 seconds.
+
+TC-052
+The API returns HTTP 403 when RBAC denies access.
+
+TC-053
+The ERP integrates with ASYCUDA, JSWIFT and SAGE.
+
+TC-054
+Run SELECT * FROM dbo.Users; before applying the migration.
+
+TC-055
+The endpoint is https://example.com/api/v1/users and the contact is ict@example.com.
+
+TC-056
+The Ministry may approve the request after the assessment.
+
+TC-057
+The supplier must not access production data.
+
+TC-058
+Only authorised officers may approve payments above J$500,000.
+
+TC-059
+The project is expected to finish by 31 January 2027.
+
+TC-060
+The team did not confirm that the vulnerability was resolved.
+
+TC-061
+They completed his assignments before he returned.
+
+TC-062
+The application may be rejected if any mandatory field is missing.
+
+TC-063
+Action items:
+- Review the policies.
+- Approve the budget.
+- Notify the stakeholders.
+
+TC-064
+Dear Team,
+
+The meeting have been postponed.
+
+Regards,
+ICT Department
+
+TC-065
+Status: Pending
+Owner: ICT
+Due date: 11 December 2026
+
+TC-066
+The  report was submitted yesterday.
+
+TC-067
+I saw the officer with the binoculars.
+
+TC-068
+The chicken is ready to eat.
+
+TC-069
+Although the server was unavailable, the team continued working offline.
+
+TC-070
+The results indicates that the controls are effective.

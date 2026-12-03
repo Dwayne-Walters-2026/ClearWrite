@@ -1,0 +1,10 @@
+services:
+  grammar:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - grammar-state:/app/state
+    restart: unless-stopped
+volumes:
+  grammar-state:

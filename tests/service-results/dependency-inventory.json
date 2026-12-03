@@ -1,0 +1,827 @@
+[
+  {
+    "file": "HdrHistogram-2.1.12.jar",
+    "bytes": 173763,
+    "sha256": "9b47fbae444feaac4b7e04f0ea294569e4bc282bc69d8c2ce2ac3f23577281e2"
+  },
+  {
+    "file": "LatencyUtils-2.0.3.jar",
+    "bytes": 29779,
+    "sha256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec"
+  },
+  {
+    "file": "aho-corasick-double-array-trie-1.2.2.jar",
+    "bytes": 16929,
+    "sha256": "cbc79badb1e3d18dd18fdb77850da17d4566371c955e5ae85654b770c6e17858"
+  },
+  {
+    "file": "angus-activation-2.0.2.jar",
+    "bytes": 27050,
+    "sha256": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e"
+  },
+  {
+    "file": "annotations-12.0.jar",
+    "bytes": 20195,
+    "sha256": "f8ab13b14be080fe2f617f90e55599760e4a1b4deeea5c595df63d0d6375ed6d"
+  },
+  {
+    "file": "annotations-4.1.1.4.jar",
+    "bytes": 3120,
+    "sha256": "ba734e1e84c09d615af6a09d33034b4f0442f8772dec120efb376d86a565ae15"
+  },
+  {
+    "file": "asturian-pos-dict-0.1.jar",
+    "bytes": 990589,
+    "sha256": "772fc113d9da478a242e4539f1c963561c45443dd63a9f1838b2564e0018be44"
+  },
+  {
+    "file": "bcrypt-0.10.2.jar",
+    "bytes": 40575,
+    "sha256": "0b1fb99db605955de904d8e61782a53dddbadd12619a0cf37dd88b5d14a61957"
+  },
+  {
+    "file": "bytes-1.5.0.jar",
+    "bytes": 80919,
+    "sha256": "b933631573148647943040d8d7496a64458b432610e6da2eb87ec3458814dee5"
+  },
+  {
+    "file": "caffeine-2.9.3.jar",
+    "bytes": 912143,
+    "sha256": "1e0a7bbef1dd791653143f3f05d0e489934bf5481e58a87c9e619cd46b68729b"
+  },
+  {
+    "file": "catalan-pos-dict-2.26.jar",
+    "bytes": 5880402,
+    "sha256": "74c302fbebd3ed41e034688aad1398fb6e839af4b84492a03b7df2c8dbc4b9a6"
+  },
+  {
+    "file": "checker-qual-3.43.0.jar",
+    "bytes": 231525,
+    "sha256": "3fbc2e98f05854c3df16df9abaa955b91b15b3ecac33623208ed6424640ef0f6"
+  },
+  {
+    "file": "commons-cli-1.9.0.jar",
+    "bytes": 75479,
+    "sha256": "d3d530d0f28fd0fbbffe2b0b338f70e8cb96f1605579e2e3abd4db29cac24e69"
+  },
+  {
+    "file": "commons-codec-1.17.1.jar",
+    "bytes": 372687,
+    "sha256": "f9f6cb103f2ddc3c99a9d80ada2ae7bf0685111fd6bffccb72033d1da4e6ff23"
+  },
+  {
+    "file": "commons-digester-2.1.jar",
+    "bytes": 196768,
+    "sha256": "e0b2b980a84fc6533c5ce291f1917b32c507f62bcad64198fff44368c2196a3d"
+  },
+  {
+    "file": "commons-lang3-3.17.0.jar",
+    "bytes": 673587,
+    "sha256": "6ee731df5c8e5a2976a1ca023b6bb320ea8d3539fbe64c8a1d5cb765127c33b4"
+  },
+  {
+    "file": "commons-logging-1.3.4.jar",
+    "bytes": 73721,
+    "sha256": "bc2dfe32f1ef06509e6a065144c1adf7b420eabf11a87f30bd127f8faa332016"
+  },
+  {
+    "file": "commons-pool2-2.12.0.jar",
+    "bytes": 150048,
+    "sha256": "6d3bd18df8410f3e31b031aca582cc109342358a62a2759ebd0c4cdf30d06f8b"
+  },
+  {
+    "file": "commons-text-1.12.0.jar",
+    "bytes": 251227,
+    "sha256": "de023257ff166044a56bd1aa9124e843cd05dac5806cc705a9311f3556d5a15f"
+  },
+  {
+    "file": "commons-validator-1.9.0.jar",
+    "bytes": 201424,
+    "sha256": "c3c14748e2d78db58df88808740711bd643b32c45ffa7b8a739f00fb467cd7d7"
+  },
+  {
+    "file": "dutch-pos-dict-0.1.jar",
+    "bytes": 34506897,
+    "sha256": "f91c712ee961889f2950a5c9c97f4f84791b2fec59706af1970dadee5baba677"
+  },
+  {
+    "file": "ecs-logging-core-1.3.2.jar",
+    "bytes": 18426,
+    "sha256": "5c07330c539c0445394d71673cf374fa220fd2bb38d1f4b4ac651d236f76c16d"
+  },
+  {
+    "file": "english-pos-dict-0.6.jar",
+    "bytes": 4650617,
+    "sha256": "2a3e96b49854e5275f8eb7a1bb5b3b85b82f687fed272f3043882ccc0b1634b1"
+  },
+  {
+    "file": "error_prone_annotations-2.28.0.jar",
+    "bytes": 19370,
+    "sha256": "f3fc8a3a0a4020706a373b00e7f57c2512dd26d1f83d28c7d38768f8682b231e"
+  },
+  {
+    "file": "failureaccess-1.0.2.jar",
+    "bytes": 4740,
+    "sha256": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064"
+  },
+  {
+    "file": "fastutil-core-8.5.14.jar",
+    "bytes": 6633624,
+    "sha256": "8fb6fe5989a32a74df3158fd8d6b91a4dfc44348772a8654c47dcadd1090a4d8"
+  },
+  {
+    "file": "french-pos-dict-0.7.jar",
+    "bytes": 1414238,
+    "sha256": "d3a92261ef88802b648dd63387794947fe1e3cae984f1150f87b809ca8350ade"
+  },
+  {
+    "file": "german-pos-dict-1.2.4.jar",
+    "bytes": 1517999,
+    "sha256": "56f0b00adb704cbc1e86776b45f6890efe90685ab370a34b5b299593cdcaae22"
+  },
+  {
+    "file": "grpc-api-1.68.0.jar",
+    "bytes": 316053,
+    "sha256": "b5120a11da5ce5ddfab019bbb69f5868529c9b5def1ba5b283251cc95fb3ba91"
+  },
+  {
+    "file": "grpc-context-1.68.0.jar",
+    "bytes": 293,
+    "sha256": "45f85a394466f963f1f7a5c5555e6dda35efd05ce1c687203a217d7048f6f089"
+  },
+  {
+    "file": "grpc-core-1.68.0.jar",
+    "bytes": 641237,
+    "sha256": "a8dd684c322ba8a86a95b2653fa4106c918a56edd863e45aaf63839d6a6ea082"
+  },
+  {
+    "file": "grpc-netty-shaded-1.68.0.jar",
+    "bytes": 9798647,
+    "sha256": "de6fd10fef856dbb83ecbd0baee5313a274bb8202adca01091161024e25fd1dc"
+  },
+  {
+    "file": "grpc-protobuf-1.68.0.jar",
+    "bytes": 5291,
+    "sha256": "79704cf169ee27151fce4375a4d91fe828d276d921eef5a7f497d020b0a5d345"
+  },
+  {
+    "file": "grpc-protobuf-lite-1.68.0.jar",
+    "bytes": 7853,
+    "sha256": "60e92e148b4f86c06885afa79a86beb74bffcdcba47f8b65dc7010ba6701fa80"
+  },
+  {
+    "file": "grpc-stub-1.68.0.jar",
+    "bytes": 52397,
+    "sha256": "7c4090509cd6ea0432305f9397da21127b691905bdcf163a306bedb1c6f4ead7"
+  },
+  {
+    "file": "grpc-util-1.68.0.jar",
+    "bytes": 101514,
+    "sha256": "a97484519d75a6f530b95eab7723318752b2c5febca11fc9141dd78bd09e7eda"
+  },
+  {
+    "file": "gson-2.11.0.jar",
+    "bytes": 298435,
+    "sha256": "57928d6e5a6edeb2abd3770a8f95ba44dce45f3b23b7a9dc2b309c581552a78b"
+  },
+  {
+    "file": "guava-33.3.1-jre.jar",
+    "bytes": 3079289,
+    "sha256": "4bf0e2c5af8e4525c96e8fde17a4f7307f97f8478f11c4c8e35a0e3298ae4e90"
+  },
+  {
+    "file": "hanlp-portable-1.8.2.jar",
+    "bytes": 8139979,
+    "sha256": "f4e8e42211f62dc952a669329f43b78c72927690407b1ccea37448c76f843379"
+  },
+  {
+    "file": "hppc-0.8.2.jar",
+    "bytes": 1179544,
+    "sha256": "97e45d4e0106d98dd3e76d9610e0bd3895409bd1ab1ed189855b05af0571025e"
+  },
+  {
+    "file": "hunspell-2.1.2.jar",
+    "bytes": 849577,
+    "sha256": "973329ae3a43d35dacd618b93a5773a0a9210c8bf2b58a6b2d2a1e1c9f0389e9"
+  },
+  {
+    "file": "icu4j-75.1.jar",
+    "bytes": 14312248,
+    "sha256": "543e43a91d1499e331c711a756f833d6fb8cc019f9c9913c0bdf4d53009932d5"
+  },
+  {
+    "file": "indriya-1.3.jar",
+    "bytes": 251659,
+    "sha256": "7cbaa6f42e2c8412ef13cd0fb7f81936d64a1c3ea7c4f69cf75bb4e9410cb76b"
+  },
+  {
+    "file": "istack-commons-runtime-4.1.2.jar",
+    "bytes": 25788,
+    "sha256": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee"
+  },
+  {
+    "file": "j2objc-annotations-3.0.0.jar",
+    "bytes": 12467,
+    "sha256": "88241573467ddca44ffd4d74aa04c2bbfd11bf7c17e0c342c94c9de7a70a7c64"
+  },
+  {
+    "file": "jackson-annotations-2.18.0.jar",
+    "bytes": 79108,
+    "sha256": "a09367d2eeb526873abf737ff754c5085f82073a382ee72c3bbe15412217671f"
+  },
+  {
+    "file": "jackson-core-2.18.0.jar",
+    "bytes": 596823,
+    "sha256": "215bbd7c8fd65be504cb92ff3aa1c4b790fc7b14cca72f4546aac4143c101bb5"
+  },
+  {
+    "file": "jackson-databind-2.18.0.jar",
+    "bytes": 1663219,
+    "sha256": "2bf1927b7f3224683ed0157a1ec3b0ede75179da3e597d78c572d56ed00f9f3c"
+  },
+  {
+    "file": "jakarta.activation-1.2.2.jar",
+    "bytes": 68453,
+    "sha256": "02156773e4ae9d048d14a56ad35d644bee9f1052a791d072df3ded3c656e6e1a"
+  },
+  {
+    "file": "jakarta.activation-api-2.1.3.jar",
+    "bytes": 66514,
+    "sha256": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627"
+  },
+  {
+    "file": "jakarta.xml.bind-api-2.3.3.jar",
+    "bytes": 115638,
+    "sha256": "c04539f472e9a6dd0c7685ea82d677282269ab8e7baca2e14500e381e0c6cec5"
+  },
+  {
+    "file": "java-diff-utils-4.12.jar",
+    "bytes": 72305,
+    "sha256": "9990a2039778f6b4cc94790141c2868864eacee0620c6c459451121a901cd5b5"
+  },
+  {
+    "file": "javax.activation-api-1.2.0.jar",
+    "bytes": 56674,
+    "sha256": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393"
+  },
+  {
+    "file": "javax.annotation-api-1.3.2.jar",
+    "bytes": 26586,
+    "sha256": "e04ba5195bcd555dc95650f7cc614d151e4bcd52d29a10b8aa2197f3ab89ab9b"
+  },
+  {
+    "file": "jaxb-api-2.3.1.jar",
+    "bytes": 128076,
+    "sha256": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06"
+  },
+  {
+    "file": "jaxb-core-2.3.0.1.jar",
+    "bytes": 254858,
+    "sha256": "d2ecba63615f317a11fb55c6468f6a9480f6411c10951d9881bafd9a9a8d0467"
+  },
+  {
+    "file": "jaxb-core-4.0.5.jar",
+    "bytes": 138682,
+    "sha256": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca"
+  },
+  {
+    "file": "jaxb-impl-2.3.3.jar",
+    "bytes": 1133924,
+    "sha256": "e5178d0c7948247f75a13c689bf36f4d5d4910a121f712aa3b20ae94377069d8"
+  },
+  {
+    "file": "jaxb-runtime-4.0.5.jar",
+    "bytes": 920213,
+    "sha256": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4"
+  },
+  {
+    "file": "jcl-over-slf4j-2.0.7.jar",
+    "bytes": 21143,
+    "sha256": "41806757e1d26dae5d6db2ca7d4a5176eed2d6e709cd86564d4a11dab0601742"
+  },
+  {
+    "file": "jna-5.13.0.jar",
+    "bytes": 1879325,
+    "sha256": "66d4f819a062a51a1d5627bffc23fac55d1677f0e0a1feba144aabdd670a64bb"
+  },
+  {
+    "file": "jna-platform-5.12.1.jar",
+    "bytes": 1356627,
+    "sha256": "8ce969116cac95bd61b07a8d5e07174b352e63301473caac72c395e3c08488d2"
+  },
+  {
+    "file": "json-20240303.jar",
+    "bytes": 78332,
+    "sha256": "3cf6cd6892e32e2b4c1c39e0f52f5248a2f5b37646fdfbb79a66b46b618414ed"
+  },
+  {
+    "file": "jsonic-1.2.11.jar",
+    "bytes": 161385,
+    "sha256": "76a787944faab6c9bea64dc78400949027ed6fb686fe9b328d18f949852bc89f"
+  },
+  {
+    "file": "jsr305-3.0.2.jar",
+    "bytes": 19936,
+    "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+  },
+  {
+    "file": "jwordsplitter-4.7.jar",
+    "bytes": 184872,
+    "sha256": "0435e604abe8b4a0b27f568db9349fbe0546df286bbe62f667c9fd9663df71b2"
+  },
+  {
+    "file": "language-all-6.6.jar",
+    "bytes": 2113,
+    "sha256": "69699cc42ec3b0b089a290cb18514c6a8e12d13a83a50bc5212753c51b9c170f"
+  },
+  {
+    "file": "language-ar-6.6.jar",
+    "bytes": 14561871,
+    "sha256": "d8191bb6063fb0557dc872be5cc49855e89a375bbb535821a5596ad6bd4e538e"
+  },
+  {
+    "file": "language-ast-6.6.jar",
+    "bytes": 83194,
+    "sha256": "d8cf4ad40486b08eb0203e95771ab0b2f1faa669918bb4e04405fdc631e4d023"
+  },
+  {
+    "file": "language-be-6.6.jar",
+    "bytes": 84136,
+    "sha256": "ccf66cca0aa89f06ad67846254cc582d214d7ef5d7d728a1508ea3eea573b3fa"
+  },
+  {
+    "file": "language-br-6.6.jar",
+    "bytes": 1771884,
+    "sha256": "a81962ae388d5b42ec6e6fcbd88d976193de3c8865ef05de9646d0436715c6e8"
+  },
+  {
+    "file": "language-ca-6.6.jar",
+    "bytes": 1654242,
+    "sha256": "cbb65761c1a884fefb798db45cf37f961667706c88e7a2964353d7cd6f8135cd"
+  },
+  {
+    "file": "language-crh-6.6.jar",
+    "bytes": 110089,
+    "sha256": "c2ade5d9bbf7f240430a25c984c2f06a54f4a000ec957840a9b88abd90ebeafa"
+  },
+  {
+    "file": "language-da-6.6.jar",
+    "bytes": 1105318,
+    "sha256": "0db4a844c2413ab6cfc06994b06070cfb30cd94c67f44117e563dfaf77904b2f"
+  },
+  {
+    "file": "language-de-6.6.jar",
+    "bytes": 21042414,
+    "sha256": "35022b4802c3856402b71a9460c9169e8337c4401379cd5dbd4ab73cfe755cb6"
+  },
+  {
+    "file": "language-de-DE-x-simple-language-6.6.jar",
+    "bytes": 22229,
+    "sha256": "7fd78498342d8ee18975c257a7f1c1650b23daa3d742f27a5b95955ee5e4fb97"
+  },
+  {
+    "file": "language-detector-0.6.jar",
+    "bytes": 1879128,
+    "sha256": "f53ecc3d71da9ebc82edd10fb35638d32e8b9d849273dd717a021eca02f2278d"
+  },
+  {
+    "file": "language-el-6.6.jar",
+    "bytes": 592595,
+    "sha256": "6e0a4a6f935ec160aa1a33a175ee7b5a2bb22e758ec3fa925c0aabd965550216"
+  },
+  {
+    "file": "language-en-6.6.jar",
+    "bytes": 2860736,
+    "sha256": "3b21ae7b18133dc53c5aefbd97130155bce2bcbed43b8b02cf27813587cca96b"
+  },
+  {
+    "file": "language-eo-6.6.jar",
+    "bytes": 294541,
+    "sha256": "daf66adc33823a8a32b264f290ddba2da5f84553bda784099c0a26f387b9c060"
+  },
+  {
+    "file": "language-es-6.6.jar",
+    "bytes": 674027,
+    "sha256": "28b2207672bcdd8fe8d2c1d42cad647fbd3105845fae46666f6deb33c6754eef"
+  },
+  {
+    "file": "language-fa-6.6.jar",
+    "bytes": 90211,
+    "sha256": "e788b94e42b2f539bddcbbe7e21d534d074e4c5c22f20da33bc01a08edb94af8"
+  },
+  {
+    "file": "language-fr-6.6.jar",
+    "bytes": 1732803,
+    "sha256": "01075d499f3dc990af4711140ef3d799b40b18af0eddb6513f9059541e5df01a"
+  },
+  {
+    "file": "language-ga-6.6.jar",
+    "bytes": 828770,
+    "sha256": "553ae71d439cd200f09238db38d6d57ae0dbbf0d69086f344e6ce01a5626d769"
+  },
+  {
+    "file": "language-gl-6.6.jar",
+    "bytes": 4397192,
+    "sha256": "dc58cac0faed7a17b0a185defc8b712b4b4aa3501139b9f70612482b7f91de0e"
+  },
+  {
+    "file": "language-it-6.6.jar",
+    "bytes": 863952,
+    "sha256": "a0cf65ca97996ad5bc1a4278e9b02fd4a289ef93cded8afa9c0e3d21e6828eef"
+  },
+  {
+    "file": "language-ja-6.6.jar",
+    "bytes": 51791,
+    "sha256": "906624c244d59c8cf82e7bf727590fd7884ed28a8674e076401c12f621ced2b5"
+  },
+  {
+    "file": "language-km-6.6.jar",
+    "bytes": 571693,
+    "sha256": "54030ebfb2baf63d798722e823962c9790cb210b59fc4d8d5284aabbde3181d3"
+  },
+  {
+    "file": "language-nl-6.6.jar",
+    "bytes": 3389101,
+    "sha256": "4d4cdfafb495722a86fca0e5252c57957b28b96755e56c1fc6f35a2113bf4bb9"
+  },
+  {
+    "file": "language-pl-6.6.jar",
+    "bytes": 5541828,
+    "sha256": "c8b1ea14ec7dba53e8ae96bd6bd92614f80383b4e5d8b30237bfdca655a57ae2"
+  },
+  {
+    "file": "language-pt-6.6.jar",
+    "bytes": 1983973,
+    "sha256": "08261debee04d46ae9476705001554190c538f007b6d220efaa69c7f3c13b11b"
+  },
+  {
+    "file": "language-ro-6.6.jar",
+    "bytes": 1448035,
+    "sha256": "47bbb584335ec8a7f6c9a0183bd28b6f6131723def14844cc46b94734fb3950f"
+  },
+  {
+    "file": "language-ru-6.6.jar",
+    "bytes": 6089903,
+    "sha256": "8253131ae049e6f225ada01aaf99822fafc42acd56d58d419f22a7f81017ac09"
+  },
+  {
+    "file": "language-sk-6.6.jar",
+    "bytes": 2601570,
+    "sha256": "3d1f5123e23280db425560e4cf987b1b04430878b3810ce91f94b1a166ee22c6"
+  },
+  {
+    "file": "language-sl-6.6.jar",
+    "bytes": 269806,
+    "sha256": "0b5e6631388dcd867ce24888f0f368a05935bfc35b0118172baa96755267899a"
+  },
+  {
+    "file": "language-sv-6.6.jar",
+    "bytes": 1262501,
+    "sha256": "9ddeb4a075c182a6e772d61a1a1b76426a8f55e8cf2b41c77cf3d8d45473fd92"
+  },
+  {
+    "file": "language-ta-6.6.jar",
+    "bytes": 59600,
+    "sha256": "592b6b651c2e7bd3ab0bca8a207ebbe4c181c88255c4e43808e5a69ac04c9172"
+  },
+  {
+    "file": "language-tl-6.6.jar",
+    "bytes": 142850,
+    "sha256": "ddc66ddabfc4375f4a5b903085f5e61f349b0229a6705ec1453813c776e0acd9"
+  },
+  {
+    "file": "language-uk-6.6.jar",
+    "bytes": 1205724,
+    "sha256": "e2f5677c1b2e080f39240d3c0949eefb547d7e613ea3fe1befd73be281c72e5b"
+  },
+  {
+    "file": "language-zh-6.6.jar",
+    "bytes": 333147,
+    "sha256": "25e97dea86002af2a3ced0cf00caf19d5da9f0da0a814011035ea21a689204e1"
+  },
+  {
+    "file": "languagetool-core-6.6.jar",
+    "bytes": 1894734,
+    "sha256": "e35e1eb66c5f12cba43dd56edae1f532da07a7723509d10ce78a8f2a152ee569"
+  },
+  {
+    "file": "languagetool-ga-dicts-0.02.jar",
+    "bytes": 12876802,
+    "sha256": "52a9ecb80eb72cbe1105ed68ce22d529eb6d5e830ff2d065cf99322bc5f795c0"
+  },
+  {
+    "file": "languagetool-gui-commons-6.6.jar",
+    "bytes": 87631,
+    "sha256": "43251ad079ca47bc7e0784682946f2a433397b488acbd2c62a9c36330e9a04af"
+  },
+  {
+    "file": "languagetool-server-6.6.jar",
+    "bytes": 202789,
+    "sha256": "9f2661259896b3145b1580e824ec0ed54275931e53ce0c355dbd7b8a96da88b6"
+  },
+  {
+    "file": "lettuce-core-6.5.4.RELEASE.jar",
+    "bytes": 2061815,
+    "sha256": "e82f82a5f824e4165f90a6a6d8259282f90e218c38512c851e83b58e4cad05a2"
+  },
+  {
+    "file": "linguistics.grammardb.spell.languagetool-1.0.2.jar",
+    "bytes": 602074,
+    "sha256": "1d1a55e905faa9740d648144cf05c4a460f0f26416d2ee01157bad0877be31c2"
+  },
+  {
+    "file": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+    "bytes": 2199,
+    "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+  },
+  {
+    "file": "logback-classic-1.5.18.jar",
+    "bytes": 306760,
+    "sha256": "3e1533d0321f8815eef46750aee0111b41554f9a4644c3c4d2d404744b09f60f"
+  },
+  {
+    "file": "logback-core-1.5.18.jar",
+    "bytes": 627250,
+    "sha256": "85139e7b57b464f8e5e36326dd81317648bed199ccc4f98cd42585f8d7571027"
+  },
+  {
+    "file": "logback-ecs-encoder-1.3.2.jar",
+    "bytes": 10765,
+    "sha256": "c93248f3c344685956b450616ad47cdcdfff9612761b88931261ba51ff4381ca"
+  },
+  {
+    "file": "lucene-backward-codecs-5.5.5.jar",
+    "bytes": 430600,
+    "sha256": "b62e089f505bc72dd8abb0ad55040604cdd92306e14871d7febcbf947dd9c6e5"
+  },
+  {
+    "file": "lucene-core-5.5.5.jar",
+    "bytes": 2370237,
+    "sha256": "8d27a8ab4ee8883282d7713f067e72d1cfde1e88d0f5701a119100ec9e86d7e1"
+  },
+  {
+    "file": "lucene-gosen-6.2.1-ipadic.jar",
+    "bytes": 8314160,
+    "sha256": "1e5cd3b8c26e73ac13ba56ef80c7edda711dd7b58c1f497a9876f79a8d5c2947"
+  },
+  {
+    "file": "mariadb-java-client-3.4.1.jar",
+    "bytes": 698716,
+    "sha256": "f60e4b282f1f4bdb74f0a26436ba7078a5e480b6f6702f6a7b45d9ba5e604a24"
+  },
+  {
+    "file": "micrometer-core-1.7.12.jar",
+    "bytes": 638374,
+    "sha256": "e7137f16fdbb183bf6608403f604036fa53971ca8635947745e8080039ab0533"
+  },
+  {
+    "file": "micrometer-registry-prometheus-1.7.12.jar",
+    "bytes": 37100,
+    "sha256": "1fd64ca17b7ec6235dae4bb080283dcd7866e929189d82f5ba8a201e41ca9848"
+  },
+  {
+    "file": "morfologik-crh-lt-1.0.1.jar",
+    "bytes": 2193485,
+    "sha256": "62d0dea38eabdc4d4ea4e6417026e1dd4e338624bbacd692340f8ee647831311"
+  },
+  {
+    "file": "morfologik-fsa-2.1.9.jar",
+    "bytes": 18720,
+    "sha256": "1bfefce937df14cc94d32a98ce59c33f4d5b6c0eddbb436b6bfe27ff2120a23d"
+  },
+  {
+    "file": "morfologik-fsa-builders-2.1.9.jar",
+    "bytes": 30670,
+    "sha256": "f418c519b49470c2ec7024086bf210ba370ff158732368005d3b8cef964d3fff"
+  },
+  {
+    "file": "morfologik-speller-2.1.9.jar",
+    "bytes": 13413,
+    "sha256": "8d2566a216f401380878f25196f84bd351b807b11f18bc71acd1417e04a1ec29"
+  },
+  {
+    "file": "morfologik-stemming-2.1.9.jar",
+    "bytes": 52175,
+    "sha256": "6170895b2315b697f4da5630caf57c6c441f1cb419d89d1cb5326b0673293e8a"
+  },
+  {
+    "file": "morfologik-ukrainian-lt-6.6.0.jar",
+    "bytes": 5977823,
+    "sha256": "3ff49f9b989e3c50eb8d96f4385906b3562b638607aeeddaffd90939695b66a5"
+  },
+  {
+    "file": "morphology-el-1.0.0.jar",
+    "bytes": 13855,
+    "sha256": "caa36b7e96fd4c1804b3f4763de803ce87468d86908087087814f7d47caee668"
+  },
+  {
+    "file": "mybatis-3.5.16.jar",
+    "bytes": 1818073,
+    "sha256": "1814d02fccd8dbeadf628cbac8962b1edaab9bfa67e8585c6a3663c48bd8953d"
+  },
+  {
+    "file": "netty-buffer-4.1.118.Final.jar",
+    "bytes": 339045,
+    "sha256": "0eea4e8666a9636a28722661d8ba5fa8564477e75fec6dd2ff3e324e361f8b3c"
+  },
+  {
+    "file": "netty-codec-4.1.118.Final.jar",
+    "bytes": 355199,
+    "sha256": "4abd215fd1ed7ce86509d169cc9cbede5042176c265a79b3b70602b017226c3f"
+  },
+  {
+    "file": "netty-common-4.1.118.Final.jar",
+    "bytes": 719225,
+    "sha256": "65cce901ecf0f9d6591cc7750772614ab401a84415dc9aec9da4d046f0f9a77c"
+  },
+  {
+    "file": "netty-handler-4.1.118.Final.jar",
+    "bytes": 580162,
+    "sha256": "26e3f8a5e859fd62cf3c13dc6d75e4e18879f000a5d0ad7f58f8679675d23dae"
+  },
+  {
+    "file": "netty-resolver-4.1.118.Final.jar",
+    "bytes": 37842,
+    "sha256": "3170c225972c18b6850d28add60db15bb28d83c4e3d5b686ca220e0bd7273c8a"
+  },
+  {
+    "file": "netty-transport-4.1.118.Final.jar",
+    "bytes": 521428,
+    "sha256": "ab3751e717daef9c8d91e4d74728a48730bd8530b72e2466b222b2ea3fb07db9"
+  },
+  {
+    "file": "netty-transport-native-unix-common-4.1.118.Final.jar",
+    "bytes": 44157,
+    "sha256": "69b16793d7b41ea76a762bd2bd144fc4f7c39c156a7a59ebf69baeb560fb10b7"
+  },
+  {
+    "file": "opennlp-chunk-models-1.5.jar",
+    "bytes": 2563111,
+    "sha256": "e7090de37093d2b91a0136f9e1e9cf60567bc27f72781cfdd083d86e342d7cb0"
+  },
+  {
+    "file": "opennlp-postag-models-1.5.jar",
+    "bytes": 5699943,
+    "sha256": "4d58462b891dbe478a8a68c8a93749af5bedd874af1974596a72f5667fffc8c9"
+  },
+  {
+    "file": "opennlp-tokenize-models-1.5.jar",
+    "bytes": 442008,
+    "sha256": "1c10141d547b9ae1de1238d5a9ec69db043289cd6f8caf0d7d2f14bbfcda9502"
+  },
+  {
+    "file": "opennlp-tools-1.9.4.jar",
+    "bytes": 1298672,
+    "sha256": "0dfb53f81c8dbb9171338be3744c799b82413649fc0e39d1db928ccc0932098a"
+  },
+  {
+    "file": "openregex-1.1.1.jar",
+    "bytes": 74839,
+    "sha256": "33021c9cca70c6292d53ff7dac5d1832d422e986aba52ec998532a5f47f921f8"
+  },
+  {
+    "file": "opentelemetry-api-1.42.1.jar",
+    "bytes": 157347,
+    "sha256": "6b0f9d067260ea3ed6c3960352b80800b993cb3962fa6fb1b6383cd04c3c0874"
+  },
+  {
+    "file": "opentelemetry-context-1.42.1.jar",
+    "bytes": 47253,
+    "sha256": "fc8f47bc94bec89a3dbdbcf631470fb7fd7d3e628b10d43bc376f17ebde4b405"
+  },
+  {
+    "file": "opentelemetry-semconv-1.30.1-alpha.jar",
+    "bytes": 39675,
+    "sha256": "aaa73f6c6a3a67cdc07870387383808826d8dae7a84e47cae182b7a88a08e513"
+  },
+  {
+    "file": "perfmark-api-0.27.0.jar",
+    "bytes": 6954,
+    "sha256": "c7b478503ec524e55df19b424d46d27c8a68aeb801664fadd4f069b71f52d0f6"
+  },
+  {
+    "file": "portuguese-pos-dict-1.2.0.jar",
+    "bytes": 4351056,
+    "sha256": "fe8da88bb31b6372855741fbd81ee1c7477b4f8a0624d3dafd20ee23e184650e"
+  },
+  {
+    "file": "proto-google-common-protos-2.41.0.jar",
+    "bytes": 2648945,
+    "sha256": "49edeba62f334053b91aa9455c95e38449269891b920dbc36daa74e959a3d89a"
+  },
+  {
+    "file": "protobuf-java-3.25.5.jar",
+    "bytes": 1875414,
+    "sha256": "8540247fad9e06baefa8fb45eb313802d019f485f14300e0f9d6b556ed88e753"
+  },
+  {
+    "file": "reactive-streams-1.0.4.jar",
+    "bytes": 11640,
+    "sha256": "f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28"
+  },
+  {
+    "file": "reactor-core-3.6.6.jar",
+    "bytes": 1873494,
+    "sha256": "44f055fbd033b6c976c53fb2e04b59027e79fb2312c37d2eaa54c77ea1ea80fe"
+  },
+  {
+    "file": "resilience4j-circuitbreaker-1.7.1.jar",
+    "bytes": 76387,
+    "sha256": "05ae08b684e6245b8d88bcb823dfd0a2994052098226bd1e614fb9828e5d13df"
+  },
+  {
+    "file": "resilience4j-core-1.7.1.jar",
+    "bytes": 65716,
+    "sha256": "3153a2c96c3e3b31122a7fa8ca8ea1ab0f305bf82d096c291b7416443fff6491"
+  },
+  {
+    "file": "resilience4j-micrometer-1.7.1.jar",
+    "bytes": 52784,
+    "sha256": "71d9be0d10026f2223f2afba5b10d5d1a7b569c6433bbc1fd189ca8817d66d60"
+  },
+  {
+    "file": "segment-2.0.3.jar",
+    "bytes": 80874,
+    "sha256": "a134be9884ddfa18304c8e437e64aa598d83ccfa439310029e61ea3fdae8b2ce"
+  },
+  {
+    "file": "simpleclient-0.16.0.jar",
+    "bytes": 90482,
+    "sha256": "22c374f237f7bc4fdb1f0ec2da379c0ba00e69ad2ffe8b6ade543d73062d377f"
+  },
+  {
+    "file": "simpleclient_common-0.16.0.jar",
+    "bytes": 8011,
+    "sha256": "eba6ec26ce7e40cbb8725e05fb83247a9f4f44945b9e7522e3375dde67b9f059"
+  },
+  {
+    "file": "simpleclient_guava-0.16.0.jar",
+    "bytes": 5267,
+    "sha256": "49959fe20423803b8958fe35ce6cdcc47e58e2251b191ad53eb7ef6fc46c4ae1"
+  },
+  {
+    "file": "simpleclient_hotspot-0.16.0.jar",
+    "bytes": 24768,
+    "sha256": "134f156cfeb44cbd3864065806ef5db5543c68af578d1d7ee59283e2e9853f73"
+  },
+  {
+    "file": "simpleclient_httpserver-0.16.0.jar",
+    "bytes": 14688,
+    "sha256": "cab87de10b6a474151cceebc3b634329a973ffb602ce6efef2c0fd97a90365c8"
+  },
+  {
+    "file": "simpleclient_tracer_common-0.16.0.jar",
+    "bytes": 3405,
+    "sha256": "e84a784ac8e24f182ee62da80b6b5c8140774b75bfa4bf9cc3d3b8390db625f6"
+  },
+  {
+    "file": "simpleclient_tracer_otel-0.16.0.jar",
+    "bytes": 4338,
+    "sha256": "a2a84c59bef3796bb7f9c6f2ae8b7de8b905313ef28180ac3de7ff61dd68df3f"
+  },
+  {
+    "file": "simpleclient_tracer_otel_agent-0.16.0.jar",
+    "bytes": 4611,
+    "sha256": "7ad2bb40df74a772d9f5445a3d03579b49d6b37a47d5e90f6cf3f59ecf41ad06"
+  },
+  {
+    "file": "slf4j-api-2.0.16.jar",
+    "bytes": 69435,
+    "sha256": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a"
+  },
+  {
+    "file": "spanish-pos-dict-2.3.jar",
+    "bytes": 2906275,
+    "sha256": "9612455391276b0351fcb638f7a40def4590f6bb6592e06f748d2cbe4e161d54"
+  },
+  {
+    "file": "txw2-4.0.5.jar",
+    "bytes": 73266,
+    "sha256": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5"
+  },
+  {
+    "file": "unit-api-1.0.jar",
+    "bytes": 27785,
+    "sha256": "35da65fdbd3f9c1fe79cfc8399db975fd97660d8a219febfda9fd1a5fc058f10"
+  },
+  {
+    "file": "uom-lib-common-1.1.jar",
+    "bytes": 15225,
+    "sha256": "4add5fbcb7f548b79230ed7e01cb9fd4f9e2524bd1598dbcbfd8150563fe27f7"
+  },
+  {
+    "file": "vavr-0.10.2.jar",
+    "bytes": 897876,
+    "sha256": "1b2ae46cf352627e05b39ac1f1d3bda7b285a8f643cdc7472aea4aa279492e54"
+  },
+  {
+    "file": "vavr-match-0.10.2.jar",
+    "bytes": 3039,
+    "sha256": "5d7a9515b05e3291194e04e641acf74a9a544c1caa1e2c24f59a1424c6ec8288"
+  },
+  {
+    "file": "waffle-jna-3.3.0.jar",
+    "bytes": 71735,
+    "sha256": "301cb389402618a0a8e7fb56c4b47e20f1f9c774f99a3d7272435bae2d323580"
+  }
+]

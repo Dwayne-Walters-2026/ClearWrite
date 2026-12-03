@@ -1,0 +1,11 @@
+{
+  "version": "0.4.0",
+  "tests": 261,
+  "passed": 261,
+  "failed": 0,
+  "broaderLanguageCases": 151,
+  "broaderLanguagePassed": 142,
+  "broaderLanguageFailed": 9,
+  "scope": "Implementation/policy regression assertions exclude unresolved coverage probes; strict language runner retains them.",
+  "generatedChecks": "One property test evaluates 60 combinations; these are not counted as 60 separate tests."
+}

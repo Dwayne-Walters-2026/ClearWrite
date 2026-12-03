@@ -1,0 +1,81 @@
+﻿Test ID,Category,Input,Expected behaviour,Actual result,Status
+TC-001,Grammar,The list of outstanding requests are on the portal.,The list of outstanding requests is on the portal.,,Not executed
+TC-002,Grammar,Neither of the two servers are available.,Neither of the two servers is available. (Formal usage; plural also occurs.),,Not executed
+TC-003,Grammar,She has went to the meeting.,She has gone to the meeting.,,Not executed
+TC-004,Grammar,"If the backup had completed, we would of restored the database.","If the backup had completed, we would have restored the database.",,Not executed
+TC-005,Grammar,The software does not supports encryption.,The software does not support encryption.,,Not executed
+TC-006,Grammar,We received three equipments yesterday.,We received three pieces of equipment yesterday.,,Not executed
+TC-007,Grammar,The analyst provided an useful explanation.,The analyst provided a useful explanation.,,Not executed
+TC-008,Grammar,The report must be submit before noon.,The report must be submitted before noon.,,Not executed
+TC-009,Grammar,There is several reasons for the delay.,There are several reasons for the delay.,,Not executed
+TC-010,Grammar,The officer asked me where was the file.,The officer asked me where the file was.,,Not executed
+TC-011,Grammar,We look forward to meet the new director.,We look forward to meeting the new director.,,Not executed
+TC-012,Grammar,"She is responsible for reviewing, approving and to publish the reports.","She is responsible for reviewing, approving and publishing the reports.",,Not executed
+TC-013,Grammar,One of the applications were unavailable.,One of the applications was unavailable.,,Not executed
+TC-014,Grammar,He did not knew about the change.,He did not know about the change.,,Not executed
+TC-015,Grammar,The new process is more easier to follow.,The new process is easier to follow.,,Not executed
+TC-016,Spelling,The commitee will review the recomendation.,The committee will review the recommendation.,,Not executed
+TC-017,Spelling,The maintenence window begins on Thursday.,The maintenance window begins on Thursday.,,Not executed
+TC-018,Spelling,Please acknowlege reciept of the correspondence.,Please acknowledge receipt of the correspondence.,,Not executed
+TC-019,Spelling,The enviroment requires seperate credentials.,The environment requires separate credentials.,,Not executed
+TC-020,Spelling,The vendor must provide neccessary docummentation.,The vendor must provide necessary documentation.,,Not executed
+TC-021,Contextual error,Please ensure that your available tomorrow.,Please ensure that you are available tomorrow.,,Not executed
+TC-022,Contextual error,The team will loose access at midnight.,The team will lose access at midnight.,,Not executed
+TC-023,Contextual error,We cannot except the incomplete application.,We cannot accept the incomplete application.,,Not executed
+TC-024,Contextual error,The server has reached it’s capacity.,The server has reached its capacity.,,Not executed
+TC-025,Contextual error,The manager gave us some useful advise.,The manager gave us some useful advice.,,Not executed
+TC-026,Punctuation,"The migration failed, the team restored the backup.",The migration failed; the team restored the backup.,,Not executed
+TC-027,Punctuation,Did the supplier submit the quotation.,Did the supplier submit the quotation?,,Not executed
+TC-028,Punctuation,The employees credentials were compromised.,The employees’ credentials were compromised. (Or employee’s if singular.),,Not executed
+TC-029,Capitalisation,The workshop will take place on wednesday in jamaica.,The workshop will take place on Wednesday in Jamaica.,,Not executed
+TC-030,Multiple errors,"The directors has recieve there reports, however the findings was incomplete.","The directors have received their reports; however, the findings were incomplete.",,Not executed
+TC-031,Multiple errors,We was unable to access the sytem because the users password had expire.,We were unable to access the system because the user’s password had expired. (Plural possessive also possible.),,Not executed
+TC-032,Multiple errors,Its neccessary to ensure that each application have a valid licence.,It’s necessary to ensure that each application has a valid licence.,,Not executed
+TC-033,Optional style,"At this moment in time, we are in the process of reviewing the proposal.",We are currently reviewing the proposal.,,Not executed
+TC-034,Optional style,The reason for the delay is due to the fact that the supplier missed the deadline.,The delay occurred because the supplier missed the deadline.,,Not executed
+TC-035,Optional style,A decision was made by the committee to postpone the meeting.,The committee decided to postpone the meeting.,,Not executed
+TC-036,Optional style,Please provide your response as soon as you possibly can.,Please respond as soon as possible.,,Not executed
+TC-037,Optional style,I want you to send the report today.,Please send the report today. (Tone only; preserve deadline.),,Not executed
+TC-038,Optional style,We will conduct an assessment in order to identify the risks.,We will conduct an assessment to identify the risks.,,Not executed
+TC-039,Correct,The data are consistent with the findings.,No correction.,,Not executed
+TC-040,Correct,The data is stored securely.,No mandatory correction; mass-noun usage is accepted.,,Not executed
+TC-041,Correct,The committee have expressed differing opinions.,No correction in British English; collective noun refers to members.,,Not executed
+TC-042,Correct,Everyone should submit their report by Friday.,No correction; singular they is valid.,,Not executed
+TC-043,Correct,Who did you speak to?,No mandatory correction.,,Not executed
+TC-044,Correct,The team is working to quickly resolve the incident.,No correction; split infinitive is valid.,,Not executed
+TC-045,Correct,The application that we tested yesterday is now operational.,No correction.,,Not executed
+TC-046,Correct,"The director said, “I will review the report tomorrow.”",No correction.,,Not executed
+TC-047,Correct,The system is not only secure but also reliable.,No correction.,,Not executed
+TC-048,Dialect,The organisation prioritises programme delivery and labour efficiency.,Accept in en-GB; dialect suggestions only in en-US.,,Not executed
+TC-049,Dialect,The organization prioritizes program delivery and labor efficiency.,Accept in en-US; dialect suggestions only in en-GB.,,Not executed
+TC-050,Dialect,The licensed officer checked the software licence.,Correct in en-GB; en-US uses license as noun.,,Not executed
+TC-051,Technical,"The OAuth 2.0 token expires after 3,600 seconds.",No correction.,,Not executed
+TC-052,Technical,The API returns HTTP 403 when RBAC denies access.,No correction.,,Not executed
+TC-053,Technical,"The ERP integrates with ASYCUDA, JSWIFT and SAGE.",No correction; preserve names.,,Not executed
+TC-054,Technical,Run SELECT * FROM dbo.Users; before applying the migration.,Preserve SQL; optional presentation suggestion only.,,Not executed
+TC-055,Technical,The endpoint is https://example.com/api/v1/users and the contact is ict@example.com.,Preserve URL and email.,,Not executed
+TC-056,Meaning preservation,The Ministry may approve the request after the assessment.,No correction; do not change may to will or must.,,Not executed
+TC-057,Meaning preservation,The supplier must not access production data.,No correction; preserve prohibition.,,Not executed
+TC-058,Meaning preservation,"Only authorised officers may approve payments above J$500,000.","No correction; preserve only, above and amount.",,Not executed
+TC-059,Meaning preservation,The project is expected to finish by 31 January 2027.,No correction; preserve uncertainty and date.,,Not executed
+TC-060,Meaning preservation,The team did not confirm that the vulnerability was resolved.,No correction; preserve negation and uncertainty.,,Not executed
+TC-061,Meaning preservation,They completed his assignments before he returned.,No correction; different people may be intended.,,Not executed
+TC-062,Meaning preservation,The application may be rejected if any mandatory field is missing.,No correction; preserve conditional and modality.,,Not executed
+TC-063,Formatting,"Action items:
+- Review the policies.
+- Approve the budget.
+- Notify the stakeholders.",No correction; preserve line breaks and bullets.,,Not executed
+TC-064,Formatting,"Dear Team,
+
+The meeting have been postponed.
+
+Regards,
+ICT Department",Change have to has; preserve all line breaks.,,Not executed
+TC-065,Formatting,"Status: Pending
+Owner: ICT
+Due date: 11 December 2026",No correction; labels are not sentence fragments.,,Not executed
+TC-066,Formatting,The  report was submitted yesterday.,Optional whitespace fix: replace double space with single space.,,Not executed
+TC-067,Ambiguity,I saw the officer with the binoculars.,"No mandatory correction; ask or offer alternatives, do not infer who had binoculars.",,Not executed
+TC-068,Ambiguity,The chicken is ready to eat.,No mandatory correction; do not assume intended interpretation.,,Not executed
+TC-069,Correct,"Although the server was unavailable, the team continued working offline.",No correction.,,Not executed
+TC-070,Grammar,The results indicates that the controls are effective.,The results indicate that the controls are effective.,,Not executed

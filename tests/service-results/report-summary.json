@@ -1,0 +1,4551 @@
+{
+  "version": "0.5.0",
+  "engine": {
+    "name": "LanguageTool",
+    "version": "6.6",
+    "buildDate": "2025-03-28 15:08:48 +0100",
+    "apiVersion": 1,
+    "premium": false,
+    "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+    "status": ""
+  },
+  "realRequests": 295,
+  "total": 221,
+  "passed": 200,
+  "failed": 21,
+  "rigorous": {
+    "total": 151,
+    "passed": 145,
+    "failed": 6
+  },
+  "set02": {
+    "total": 70,
+    "passed": 55,
+    "failed": 15
+  },
+  "classificationCounts": {
+    "Existing rigorous suite \u00b7 Clear errors": {
+      "total": 37,
+      "passed": 37,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Optional writing": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Meaning review": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Valid and semantic controls": {
+      "total": 54,
+      "passed": 54,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Protected text": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Bulk meaning invariants": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    "Existing rigorous suite \u00b7 Coverage probes": {
+      "total": 10,
+      "passed": 4,
+      "failed": 6
+    },
+    "New answer key \u00b7 Grammar": {
+      "total": 16,
+      "passed": 12,
+      "failed": 4
+    },
+    "New answer key \u00b7 Spelling": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    "New answer key \u00b7 Contextual error": {
+      "total": 5,
+      "passed": 2,
+      "failed": 3
+    },
+    "New answer key \u00b7 Punctuation": {
+      "total": 3,
+      "passed": 1,
+      "failed": 2
+    },
+    "New answer key \u00b7 Capitalisation": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "New answer key \u00b7 Multiple errors": {
+      "total": 3,
+      "passed": 1,
+      "failed": 2
+    },
+    "New answer key \u00b7 Optional style": {
+      "total": 6,
+      "passed": 3,
+      "failed": 3
+    },
+    "New answer key \u00b7 Correct": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    "New answer key \u00b7 Dialect": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "New answer key \u00b7 Technical": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    "New answer key \u00b7 Meaning preservation": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0
+    },
+    "New answer key \u00b7 Formatting": {
+      "total": 4,
+      "passed": 3,
+      "failed": 1
+    },
+    "New answer key \u00b7 Ambiguity": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "R001",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Please accomodate the request.",
+      "expected": "Please accommodate the request.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Please accommodate the request.",
+      "findings": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R002",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The employees is working.",
+      "expected": "The employees are working.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The employees are working.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R003",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The employees was not informed.",
+      "expected": "The employees were not informed.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The employees were not informed.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "was",
+          "replacement": "were",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R004",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Each of the directors were asked.",
+      "expected": "Each of the directors was asked.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Each of the directors was asked.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "were",
+          "replacement": "was",
+          "reviewOnly": false,
+          "ruleId": "each-everybody",
+          "action": "replace",
+          "message": "\u201cEach\u201d, \u201ceverybody\u201d and \u201ceveryone\u201d normally take a singular verb."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R005",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Everybody are ready.",
+      "expected": "Everybody is ready.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Everybody is ready.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "are",
+          "replacement": "is",
+          "reviewOnly": false,
+          "ruleId": "each-everybody",
+          "action": "replace",
+          "message": "\u201cEach\u201d, \u201ceverybody\u201d and \u201ceveryone\u201d normally take a singular verb."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R006",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "We looks forward to receiving feedback.",
+      "expected": "We look forward to receiving feedback.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "We look forward to receiving feedback.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "looks",
+          "replacement": "look",
+          "reviewOnly": false,
+          "ruleId": "we-they-verb",
+          "action": "replace",
+          "message": "Use the base verb with this subject."
+        }
+      ],
+      "rawRuleIds": [
+        "NON3PRS_VERB"
+      ]
+    },
+    {
+      "id": "R007",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The manager don\u2019t agree.",
+      "expected": "The manager doesn\u2019t agree.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The manager doesn\u2019t agree.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "don\u2019t",
+          "replacement": "doesn\u2019t",
+          "reviewOnly": false,
+          "ruleId": "singular-dont",
+          "action": "replace",
+          "message": "Use \u201cdoesn\u2019t\u201d with this singular subject."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R008",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Their going to the meeting.",
+      "expected": "They're going to the meeting.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "They're going to the meeting.",
+      "findings": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Their",
+          "replacement": "They're",
+          "reviewOnly": false,
+          "ruleId": "their-going",
+          "action": "replace",
+          "message": "\u201cThey\u2019re\u201d means \u201cthey are\u201d; \u201ctheir\u201d indicates possession."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R009",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Their are several issues.",
+      "expected": "There are several issues.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "There are several issues.",
+      "findings": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Their",
+          "replacement": "There",
+          "reviewOnly": false,
+          "ruleId": "their-existential",
+          "action": "replace",
+          "message": "Use \u201cthere\u201d to introduce the existence of something."
+        }
+      ],
+      "rawRuleIds": [
+        "THEIR_IS"
+      ]
+    },
+    {
+      "id": "R010",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "They submitted there reports.",
+      "expected": "They submitted their reports.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "They submitted their reports.",
+      "findings": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "there",
+          "replacement": "their",
+          "reviewOnly": false,
+          "ruleId": "there-possessive",
+          "action": "replace",
+          "message": "Use possessive \u201ctheir\u201d before the thing belonging to them."
+        }
+      ],
+      "rawRuleIds": [
+        "THERE_THEIR"
+      ]
+    },
+    {
+      "id": "R011",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Your required to attend.",
+      "expected": "You're required to attend.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "You're required to attend.",
+      "findings": [
+        {
+          "type": "Homophones",
+          "kind": "error",
+          "original": "Your",
+          "replacement": "You're",
+          "reviewOnly": false,
+          "ruleId": "your-youre",
+          "action": "replace",
+          "message": "\u201cYou\u2019re\u201d means \u201cyou are\u201d."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R012",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Its important that we agree.",
+      "expected": "It's important that we agree.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "It's important that we agree.",
+      "findings": [
+        {
+          "type": "Apostrophe",
+          "kind": "error",
+          "original": "Its",
+          "replacement": "It's",
+          "reviewOnly": false,
+          "ruleId": "its-it-is",
+          "action": "replace",
+          "message": "Use \u201cit\u2019s\u201d for \u201cit is\u201d. Possessive \u201cits\u201d has no apostrophe."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R013",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The companys policy is clear.",
+      "expected": "The company's policy is clear.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The company's policy is clear.",
+      "findings": [
+        {
+          "type": "Apostrophe",
+          "kind": "error",
+          "original": "companys",
+          "replacement": "company's",
+          "reviewOnly": false,
+          "ruleId": "company-possessive",
+          "action": "replace",
+          "message": "Use the possessive \u201ccompany\u2019s\u201d before the thing belonging to it."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R014",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Yesterday, I go to work.",
+      "expected": "Yesterday, I went to work.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Yesterday, I went to work.",
+      "findings": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "go",
+          "replacement": "went",
+          "reviewOnly": false,
+          "ruleId": "past-time",
+          "action": "replace",
+          "message": "This completed event is introduced by a past-time expression."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R015",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "He is an university student.",
+      "expected": "He is a university student.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "He is a university student.",
+      "findings": [
+        {
+          "type": "Article usage",
+          "kind": "error",
+          "original": "an",
+          "replacement": "a",
+          "reviewOnly": false,
+          "ruleId": "article-yoo",
+          "action": "replace",
+          "message": "This word starts with a consonant sound, so use \u201ca\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "EN_A_VS_AN"
+      ]
+    },
+    {
+      "id": "R016",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "We waited a hour.",
+      "expected": "We waited an hour.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "We waited an hour.",
+      "findings": [
+        {
+          "type": "Article usage",
+          "kind": "error",
+          "original": "a",
+          "replacement": "an",
+          "reviewOnly": false,
+          "ruleId": "article-silent-h",
+          "action": "replace",
+          "message": "The initial h is silent here; use \u201can\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "EN_A_VS_AN"
+      ]
+    },
+    {
+      "id": "R017",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "However we cannot proceed.",
+      "expected": "However, we cannot proceed.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "However, we cannot proceed.",
+      "findings": [
+        {
+          "type": "Punctuation",
+          "kind": "error",
+          "original": "However",
+          "replacement": "However,",
+          "reviewOnly": false,
+          "ruleId": "however-comma",
+          "action": "replace",
+          "message": "Add a comma after the introductory \u201cHowever\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "SENT_START_CONJUNCTIVE_LINKING_ADVERB_COMMA"
+      ]
+    },
+    {
+      "id": "R018",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The meeting is on monday.",
+      "expected": "The meeting is on Monday.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The meeting is on Monday.",
+      "findings": [
+        {
+          "type": "Capitalisation",
+          "kind": "error",
+          "original": "monday",
+          "replacement": "Monday",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R019",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "This solution is more better.",
+      "expected": "This solution is better.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "This solution is better.",
+      "findings": [
+        {
+          "type": "Comparative",
+          "kind": "error",
+          "original": "more better",
+          "replacement": "better",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate \u201cmore\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "MOST_COMPARATIVE"
+      ]
+    },
+    {
+      "id": "R020",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "We discussed about the issue.",
+      "expected": "We discussed the issue.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "We discussed the issue.",
+      "findings": [
+        {
+          "type": "Preposition",
+          "kind": "error",
+          "original": "discussed about",
+          "replacement": "discussed",
+          "reviewOnly": false,
+          "ruleId": "discuss-about",
+          "action": "replace",
+          "message": "\u201cDiscuss\u201d takes a direct object; omit \u201cabout\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "MENTION_ABOUT"
+      ]
+    },
+    {
+      "id": "R021",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "She enjoys reading, writing and to swim.",
+      "expected": "She enjoys reading, writing and swimming.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "She enjoys reading, writing and swimming.",
+      "findings": [
+        {
+          "type": "Parallelism",
+          "kind": "error",
+          "original": "to swim",
+          "replacement": "swimming",
+          "reviewOnly": false,
+          "ruleId": "parallel-gerunds",
+          "action": "replace",
+          "message": "Keep the coordinated activities in the same grammatical form."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R022",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "This is alot of work.",
+      "expected": "This is a lot of work.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "This is a lot of work.",
+      "findings": [
+        {
+          "type": "Word spacing",
+          "kind": "error",
+          "original": "alot",
+          "replacement": "a lot",
+          "reviewOnly": false,
+          "ruleId": "alot",
+          "action": "replace",
+          "message": "Write \u201ca lot\u201d as two words."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R023",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "You should of called me.",
+      "expected": "You should have called me.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "You should have called me.",
+      "findings": [
+        {
+          "type": "Modal verb",
+          "kind": "error",
+          "original": "should of",
+          "replacement": "should have",
+          "reviewOnly": false,
+          "ruleId": "modal-have",
+          "action": "replace",
+          "message": "Use \u201chave\u201d, rather than \u201cof\u201d, after this modal verb."
+        }
+      ],
+      "rawRuleIds": [
+        "MODAL_OF"
+      ]
+    },
+    {
+      "id": "R024",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The system will allows remote access.",
+      "expected": "The system will allow remote access.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The system will allow remote access.",
+      "findings": [
+        {
+          "type": "Modal verb",
+          "kind": "error",
+          "original": "allows",
+          "replacement": "allow",
+          "reviewOnly": false,
+          "ruleId": "modal-base",
+          "action": "replace",
+          "message": "Use the base verb after a modal verb."
+        }
+      ],
+      "rawRuleIds": [
+        "MD_BASEFORM"
+      ]
+    },
+    {
+      "id": "R025",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The session was postpone.",
+      "expected": "The session was postponed.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The session was postponed.",
+      "findings": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "postpone",
+          "replacement": "postponed",
+          "reviewOnly": false,
+          "ruleId": "passive-participle",
+          "action": "replace",
+          "message": "Use the past participle in this passive construction."
+        }
+      ],
+      "rawRuleIds": [
+        "BEEN_PART_AGREEMENT"
+      ]
+    },
+    {
+      "id": "R026",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The reports were suppose to arrive.",
+      "expected": "The reports were supposed to arrive.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The reports were supposed to arrive.",
+      "findings": [
+        {
+          "type": "Verb tense",
+          "kind": "error",
+          "original": "suppose",
+          "replacement": "supposed",
+          "reviewOnly": false,
+          "ruleId": "supposed",
+          "action": "replace",
+          "message": "Use \u201csupposed to\u201d in this construction."
+        }
+      ],
+      "rawRuleIds": [
+        "SUPPOSE_TO"
+      ]
+    },
+    {
+      "id": "R027",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The server failed we restarted it.",
+      "expected": "The server failed. We restarted it.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The server failed. We restarted it.",
+      "findings": [
+        {
+          "type": "Run-on sentence",
+          "kind": "error",
+          "original": "The server failed we restarted it",
+          "replacement": "The server failed. We restarted it",
+          "reviewOnly": false,
+          "ruleId": "runon-restart",
+          "action": "replace",
+          "message": "Separate these independent clauses with a full stop. This preserves their order without adding a causal claim."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R028",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Between you and I, it failed.",
+      "expected": "Between you and me, it failed.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Between you and me, it failed.",
+      "findings": [
+        {
+          "type": "Pronoun usage",
+          "kind": "error",
+          "original": "I",
+          "replacement": "me",
+          "reviewOnly": false,
+          "ruleId": "between-pronoun",
+          "action": "replace",
+          "message": "Use the object pronoun \u201cme\u201d after \u201cbetween\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "BETWEEN_YOU_AND_I"
+      ]
+    },
+    {
+      "id": "R029",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "Please send the the report.",
+      "expected": "Please send the report.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Please send the report.",
+      "findings": [
+        {
+          "type": "Repeated word",
+          "kind": "error",
+          "original": "the the",
+          "replacement": "the",
+          "reviewOnly": false,
+          "ruleId": "repeat-word",
+          "action": "replace",
+          "message": "Remove the repeated word."
+        }
+      ],
+      "rawRuleIds": [
+        "ENGLISH_WORD_REPEAT_RULE"
+      ]
+    },
+    {
+      "id": "R030",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "He go to work every day.",
+      "expected": "He goes to work every day.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "He goes to work every day.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "go",
+          "replacement": "goes",
+          "reviewOnly": false,
+          "ruleId": "singular-pronoun-base",
+          "action": "replace",
+          "message": "Use the third-person singular form with this subject."
+        }
+      ],
+      "rawRuleIds": [
+        "HE_VERB_AGR"
+      ]
+    },
+    {
+      "id": "R031",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "She have completed the task.",
+      "expected": "She has completed the task.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "She has completed the task.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "have",
+          "replacement": "has",
+          "reviewOnly": false,
+          "ruleId": "singular-pronoun-base",
+          "action": "replace",
+          "message": "Use the third-person singular form with this subject."
+        }
+      ],
+      "rawRuleIds": [
+        "HE_VERB_AGR"
+      ]
+    },
+    {
+      "id": "R032",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "I has a plan.",
+      "expected": "I have a plan.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "I have a plan.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "has",
+          "replacement": "have",
+          "reviewOnly": false,
+          "ruleId": "plural-has",
+          "action": "replace",
+          "message": "Use \u201chave\u201d with this subject."
+        }
+      ],
+      "rawRuleIds": [
+        "BASE_FORM"
+      ]
+    },
+    {
+      "id": "R033",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "We was late.",
+      "expected": "We were late.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "We were late.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "was",
+          "replacement": "were",
+          "reviewOnly": false,
+          "ruleId": "plural-was",
+          "action": "replace",
+          "message": "Use the plural past form \u201cwere\u201d here."
+        }
+      ],
+      "rawRuleIds": [
+        "PERS_PRONOUN_AGREEMENT"
+      ]
+    },
+    {
+      "id": "R034",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "The report were approved.",
+      "expected": "The report was approved.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "The report was approved.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "were",
+          "replacement": "was",
+          "reviewOnly": false,
+          "ruleId": "singular-were",
+          "action": "replace",
+          "message": "Use the singular past form \u201cwas\u201d here, outside a counterfactual construction."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R035",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "There is many reasons.",
+      "expected": "There are many reasons.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "There are many reasons.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "existential-many",
+          "action": "replace",
+          "message": "Use plural \u201care\u201d for the plural items introduced here."
+        }
+      ],
+      "rawRuleIds": [
+        "THERE_S_MANY"
+      ]
+    },
+    {
+      "id": "R036",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "I look forward to meet you.",
+      "expected": "I look forward to meeting you.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "I look forward to meeting you.",
+      "findings": [
+        {
+          "type": "Parallelism",
+          "kind": "error",
+          "original": "meet",
+          "replacement": "meeting",
+          "reviewOnly": false,
+          "ruleId": "forward-gerund",
+          "action": "replace",
+          "message": "Here \u201cto\u201d is a preposition; follow it with a gerund."
+        }
+      ],
+      "rawRuleIds": [
+        "ADMIT_ENJOY_VB"
+      ]
+    },
+    {
+      "id": "R037",
+      "suite": "Existing rigorous suite",
+      "category": "Clear errors",
+      "input": "This route is more safer.",
+      "expected": "This route is safer.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "This route is safer.",
+      "findings": [
+        {
+          "type": "Comparative",
+          "kind": "error",
+          "original": "more safer",
+          "replacement": "safer",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate \u201cmore\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "MOST_COMPARATIVE"
+      ]
+    },
+    {
+      "id": "R038",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "Please repeat that again.",
+      "expected": "Please repeat that.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "Please repeat that again.",
+      "findings": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "repeat that again",
+          "replacement": "repeat that",
+          "reviewOnly": false,
+          "ruleId": "repeat-again",
+          "action": "replace",
+          "message": "\u201cRepeat\u201d already conveys doing or saying something again."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R039",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We met in order to agree.",
+      "expected": "We met to agree.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We met in order to agree.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "in order to",
+          "replacement": "to",
+          "reviewOnly": false,
+          "ruleId": "in-order",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R040",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We stopped due to the fact that it failed.",
+      "expected": "We stopped because it failed.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We stopped due to the fact that it failed.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "due to the fact that",
+          "replacement": "because",
+          "reviewOnly": false,
+          "ruleId": "due-fact",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R041",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "Please revert back to the draft.",
+      "expected": "Please revert to the draft.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "Please revert back to the draft.",
+      "findings": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "revert back",
+          "replacement": "revert",
+          "reviewOnly": false,
+          "ruleId": "revert-back",
+          "action": "replace",
+          "message": "\u201cRevert\u201d already means to return to an earlier state."
+        }
+      ],
+      "rawRuleIds": [
+        "RETURN_BACK"
+      ]
+    },
+    {
+      "id": "R042",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "At this point in time, we are ready.",
+      "expected": "Now, we are ready.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "At this point in time, we are ready.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "At this point in time",
+          "replacement": "Now",
+          "reviewOnly": false,
+          "ruleId": "point-time",
+          "action": "replace",
+          "message": "Consider a shorter expression of time."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R043",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "This is absolutely essential.",
+      "expected": "This is essential.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "This is absolutely essential.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "absolutely essential",
+          "replacement": "essential",
+          "reviewOnly": false,
+          "ruleId": "absolutely-essential",
+          "action": "replace",
+          "message": "\u201cEssential\u201d already conveys necessity."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R044",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We are currently reviewing the draft.",
+      "expected": "We are reviewing the draft.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We are currently reviewing the draft.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "currently reviewing",
+          "replacement": "reviewing",
+          "reviewOnly": false,
+          "ruleId": "currently-reviewing",
+          "action": "replace",
+          "message": "The present progressive already conveys current activity."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R045",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "Send all of the reports.",
+      "expected": "Send all the reports.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "Send all of the reports.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "all of the",
+          "replacement": "all the",
+          "reviewOnly": false,
+          "ruleId": "all-of",
+          "action": "replace",
+          "message": "Consider this shorter equivalent."
+        }
+      ],
+      "rawRuleIds": [
+        "ALL_OF_THE"
+      ]
+    },
+    {
+      "id": "R046",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "Please send it ASAP.",
+      "expected": "Please send it as soon as possible.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "Please send it ASAP.",
+      "findings": [
+        {
+          "type": "Professional tone",
+          "kind": "improvement",
+          "original": "ASAP",
+          "replacement": "as soon as possible",
+          "reviewOnly": false,
+          "ruleId": "tone-asap",
+          "action": "replace",
+          "message": "Optional: spell out the phrase, or use a specific deadline."
+        }
+      ],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R047",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "Thank you guys for attending.",
+      "expected": "Thank you for attending.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "Thank you guys for attending.",
+      "findings": [
+        {
+          "type": "Professional tone",
+          "kind": "improvement",
+          "original": "you guys",
+          "replacement": "you",
+          "reviewOnly": false,
+          "ruleId": "tone-guys",
+          "action": "replace",
+          "message": "Optional: use a neutral address for a professional audience."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R048",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "The reason why we are experiencing delays is because of poor planning.",
+      "expected": "We are experiencing delays because of poor planning.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "The reason why we are experiencing delays is because of poor planning.",
+      "findings": [
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "The reason why we are experiencing delays is because of poor planning",
+          "replacement": "We are experiencing delays because of poor planning",
+          "reviewOnly": false,
+          "ruleId": "reason-because",
+          "action": "replace",
+          "message": "Optional: state the situation and cause directly, if this preserves your intended emphasis."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R049",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We are conducting an assessment for the purpose of determining capacity.",
+      "expected": "We are conducting an assessment for determining capacity.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We are conducting an assessment for the purpose of determining capacity.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "for the purpose of",
+          "replacement": "for",
+          "reviewOnly": false,
+          "ruleId": "purpose",
+          "action": "replace",
+          "message": "Consider the shorter \u201cfor\u201d."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R050",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We are in the process of reviewing the draft.",
+      "expected": "We are reviewing the draft.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We are in the process of reviewing the draft.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "in the process of ",
+          "replacement": "",
+          "reviewOnly": false,
+          "ruleId": "process",
+          "action": "replace",
+          "message": "Optional: the progressive verb can convey ongoing activity here."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R051",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "We are determining whether or not it works.",
+      "expected": "We are determining whether it works.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "We are determining whether or not it works.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "improvement",
+          "original": "whether or not",
+          "replacement": "whether",
+          "reviewOnly": false,
+          "ruleId": "whether-or-not",
+          "action": "replace",
+          "message": "Optional in this indirect question. Retain \u201cor not\u201d when it expresses unconditional scope."
+        }
+      ],
+      "rawRuleIds": [
+        "WHETHER"
+      ]
+    },
+    {
+      "id": "R052",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "She likes reading, writing and to swim.",
+      "expected": "She likes reading, writing and swimming.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "She likes reading, writing and to swim.",
+      "findings": [
+        {
+          "type": "Parallelism",
+          "kind": "improvement",
+          "original": "to swim",
+          "replacement": "swimming",
+          "reviewOnly": false,
+          "ruleId": "parallel-likes",
+          "action": "replace",
+          "message": "Optional: use matching forms. Unlike \u201cenjoy\u201d, \u201clike\u201d permits both a gerund and an infinitive."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R053",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "The color is right.",
+      "expected": "The colour is right.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "The color is right.",
+      "findings": [
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "color",
+          "replacement": "colour",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional British English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R054",
+      "suite": "Existing rigorous suite",
+      "category": "Optional writing",
+      "input": "The colour is right.",
+      "expected": "The color is right.",
+      "status": "PASS",
+      "reason": "Optional advice only; original left unchanged by bulk fixes.",
+      "output": "The colour is right.",
+      "findings": [
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "colour",
+          "replacement": "color",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional American English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_US"
+      ]
+    },
+    {
+      "id": "R055",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "Because the system was unavailable.",
+      "expected": "Because the system was unavailable.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "Because the system was unavailable.",
+      "findings": [
+        {
+          "type": "Sentence fragment",
+          "kind": "review",
+          "original": "Because the system was unavailable.",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "fragment-because",
+          "action": "manual",
+          "message": "In formal prose, this dependent clause needs your intended main clause. Add it manually; the missing actor and action are unknown. A fragment can be intentional in dialogue or a heading."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R056",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "Walking to work, the rain soaked my clothes.",
+      "expected": "Walking to work, the rain soaked my clothes.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "Walking to work, the rain soaked my clothes.",
+      "findings": [
+        {
+          "type": "Misplaced modifier",
+          "kind": "review",
+          "original": "Walking to work",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "dangling-walking",
+          "action": "manual",
+          "message": "The opening appears to make the weather the walker. Identify the intended walker and edit manually; the author cannot safely be assumed to be the actor."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R057",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "This will effect productivity.",
+      "expected": "This will effect productivity.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "This will effect productivity.",
+      "findings": [
+        {
+          "type": "Word choice",
+          "kind": "review",
+          "original": "effect",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "effect-influence",
+          "action": "manual",
+          "message": "If you mean \u201cinfluence\u201d, use \u201caffect\u201d. \u201cEffect\u201d can mean \u201cbring about\u201d; confirm your intended meaning and edit manually."
+        }
+      ],
+      "rawRuleIds": [
+        "AFFECT_EFFECT"
+      ]
+    },
+    {
+      "id": "R058",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "We reviewed the departments overall performance.",
+      "expected": "We reviewed the departments overall performance.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "We reviewed the departments overall performance.",
+      "findings": [
+        {
+          "type": "Apostrophe",
+          "kind": "review",
+          "original": "departments",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "department-possessive",
+          "action": "manual",
+          "message": "If this refers to one department, use \u201cdepartment\u2019s\u201d. For multiple departments use \u201cdepartments\u2019\u201d. Confirm the intended number and edit manually."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R059",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "I don't have no information.",
+      "expected": "I don't have no information.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "I don't have no information.",
+      "findings": [
+        {
+          "type": "Double negative",
+          "kind": "review",
+          "original": "no",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "negative-have-no",
+          "action": "manual",
+          "message": "Confirm the intended negation. Negative concord and a logical double negative can express different meanings; edit this manually rather than assuming \u201cany\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "DOUBLE_NEGATIVE"
+      ]
+    },
+    {
+      "id": "R060",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "I haven't received nothing.",
+      "expected": "I haven't received nothing.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "I haven't received nothing.",
+      "findings": [
+        {
+          "type": "Double negative",
+          "kind": "review",
+          "original": "nothing",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "negative-anything",
+          "action": "manual",
+          "message": "Confirm whether you mean no receipt or that you received something. Replacing \u201cnothing\u201d with \u201canything\u201d can reverse a logical double negative; edit manually."
+        }
+      ],
+      "rawRuleIds": [
+        "DOUBLE_NEGATIVE"
+      ]
+    },
+    {
+      "id": "R061",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "This is totally unacceptable.",
+      "expected": "This is totally unacceptable.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "This is totally unacceptable.",
+      "findings": [
+        {
+          "type": "Professional tone",
+          "kind": "review",
+          "original": "totally unacceptable",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "tone-unacceptable",
+          "action": "manual",
+          "message": "The wording expresses strong disapproval. Decide whether to soften it manually; no weaker replacement is assumed."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R062",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "We face a number of various challenges.",
+      "expected": "We face a number of various challenges.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "We face a number of various challenges.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "review",
+          "original": "a number of various",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "number-various",
+          "action": "manual",
+          "message": "Quantity and variety may both be intentional. If shortening this, retain both; edit manually rather than assuming \u201cseveral\u201d."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R063",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "They completed his assignments.",
+      "expected": "They completed his assignments.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "They completed his assignments.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R064",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "They submitted her reports.",
+      "expected": "They submitted her reports.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "They submitted her reports.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R065",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "I can contact myself through the test portal.",
+      "expected": "I can contact myself through the test portal.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "I can contact myself through the test portal.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R066",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The employees are working.",
+      "expected": "The employees are working.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The employees are working.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R067",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The company\u2019s policy is clear.",
+      "expected": "The company\u2019s policy is clear.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The company\u2019s policy is clear.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R068",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Its important features are documented.",
+      "expected": "Its important features are documented.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Its important features are documented.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R069",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "He is an unusual student.",
+      "expected": "He is an unusual student.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "He is an unusual student.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R070",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "He is a university student.",
+      "expected": "He is a university student.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "He is a university student.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R071",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "She is an honest employee.",
+      "expected": "She is an honest employee.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "She is an honest employee.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R072",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "This will effect change.",
+      "expected": "This will effect change.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "This will effect change.",
+      "findings": [],
+      "rawRuleIds": [
+        "AFFECT_EFFECT"
+      ]
+    },
+    {
+      "id": "R073",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The committee have agreed.",
+      "expected": "The committee have agreed.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The committee have agreed.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R074",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The department have completed the review.",
+      "expected": "The department have completed the review.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The department have completed the review.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R075",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "None of them has submitted a report.",
+      "expected": "None of them has submitted a report.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "None of them has submitted a report.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R076",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Each of the directors was asked.",
+      "expected": "Each of the directors was asked.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Each of the directors was asked.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R077",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The lack of communication between the teams has caused delays.",
+      "expected": "The lack of communication between the teams has caused delays.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The lack of communication between the teams has caused delays.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R078",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The list of systems is ready.",
+      "expected": "The list of systems is ready.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The list of systems is ready.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R079",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The word employees is plural.",
+      "expected": "The word employees is plural.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The word employees is plural.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R080",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The manager who checks the systems has arrived.",
+      "expected": "The manager who checks the systems has arrived.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The manager who checks the systems has arrived.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R081",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "If everyone were ready, we could begin.",
+      "expected": "If everyone were ready, we could begin.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "If everyone were ready, we could begin.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R082",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "She insists that each person have access.",
+      "expected": "She insists that each person have access.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "She insists that each person have access.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R083",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The lack of equipment means the teams have to improvise.",
+      "expected": "The lack of equipment means the teams have to improvise.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The lack of equipment means the teams have to improvise.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R084",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The lack of systems that have backups is a risk.",
+      "expected": "The lack of systems that have backups is a risk.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The lack of systems that have backups is a risk.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R085",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We need more better-trained employees.",
+      "expected": "We need more better-trained employees.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We need more better-trained employees.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R086",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "What it is is a warning.",
+      "expected": "What it is is a warning.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "What it is is a warning.",
+      "findings": [],
+      "rawRuleIds": [
+        "ENGLISH_WORD_REPEAT_RULE"
+      ]
+    },
+    {
+      "id": "R087",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We will proceed whether or not you agree.",
+      "expected": "We will proceed whether or not you agree.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We will proceed whether or not you agree.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHETHER"
+      ]
+    },
+    {
+      "id": "R088",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Whether or not you agree, we will proceed.",
+      "expected": "Whether or not you agree, we will proceed.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Whether or not you agree, we will proceed.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R089",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The server failed because the certificate expired.",
+      "expected": "The server failed because the certificate expired.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The server failed because the certificate expired.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R090",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The server failed, but we did not restart it.",
+      "expected": "The server failed, but we did not restart it.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The server failed, but we did not restart it.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R091",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We may approve the request.",
+      "expected": "We may approve the request.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We may approve the request.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R092",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We must not approve the request.",
+      "expected": "We must not approve the request.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We must not approve the request.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R093",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Only Dwayne may approve the J$5,000 request.",
+      "expected": "Only Dwayne may approve the J$5,000 request.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Only Dwayne may approve the J$5,000 request.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R094",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The deadline is Friday, not Monday.",
+      "expected": "The deadline is Friday, not Monday.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The deadline is Friday, not Monday.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R095",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The probability is 0.05, not 0.5.",
+      "expected": "The probability is 0.05, not 0.5.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The probability is 0.05, not 0.5.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R096",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "I might agree if the cost falls below J$5 million.",
+      "expected": "I might agree if the cost falls below J$5 million.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "I might agree if the cost falls below J$5 million.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R097",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We can approve only two requests.",
+      "expected": "We can approve only two requests.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We can approve only two requests.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R098",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "All applicants except two were approved.",
+      "expected": "All applicants except two were approved.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "All applicants except two were approved.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R099",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The policy does not apply to children under 18.",
+      "expected": "The policy does not apply to children under 18.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The policy does not apply to children under 18.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R100",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "All of them agreed.",
+      "expected": "All of them agreed.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "All of them agreed.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R101",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Yesterday, I wanted to go to work.",
+      "expected": "Yesterday, I wanted to go to work.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Yesterday, I wanted to go to work.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R102",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Their going to school surprised me.",
+      "expected": "Their going to school surprised me.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Their going to school surprised me.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R103",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "However we decide to proceed, we must agree.",
+      "expected": "However we decide to proceed, we must agree.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "However we decide to proceed, we must agree.",
+      "findings": [],
+      "rawRuleIds": [
+        "SENT_START_CONJUNCTIVE_LINKING_ADVERB_COMMA"
+      ]
+    },
+    {
+      "id": "R104",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Walking to work, I saw the rain.",
+      "expected": "Walking to work, I saw the rain.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Walking to work, I saw the rain.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R105",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "expected": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The API uses ERP, ASYCUDA, OAuth 2.0, HTTPS and SQL Server.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R106",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The software program uses SQL Server.",
+      "expected": "The software program uses SQL Server.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The software program uses SQL Server.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R107",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Please contact Mr Teh about the report.",
+      "expected": "Please contact Mr Teh about the report.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Please contact Mr Teh about the report.",
+      "findings": [],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R108",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The data are consistent.",
+      "expected": "The data are consistent.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The data are consistent.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R109",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "The data is consistent.",
+      "expected": "The data is consistent.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "The data is consistent.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R110",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "Please consider the effect of the delay.",
+      "expected": "Please consider the effect of the delay.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "Please consider the effect of the delay.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R111",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "He explained the process to me.",
+      "expected": "He explained the process to me.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "He explained the process to me.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R112",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The label is \"The employees is working.\"",
+      "expected": "The label is \"The employees is working.\"",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The label is \"The employees is working.\"",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R113",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The exact message was 'Please accomodate the request.'",
+      "expected": "The exact message was 'Please accomodate the request.'",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The exact message was 'Please accomodate the request.'",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R114",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "He wrote \u201cYesterday, I go to work.\u201d in the transcript.",
+      "expected": "He wrote \u201cYesterday, I go to work.\u201d in the transcript.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "He wrote \u201cYesterday, I go to work.\u201d in the transcript.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R115",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "Use `monday` as the variable name.",
+      "expected": "Use `monday` as the variable name.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "Use `monday` as the variable name.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R116",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "```js\nconst monday = \"teh\";\n```",
+      "expected": "```js\nconst monday = \"teh\";\n```",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "```js\nconst monday = \"teh\";\n```",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R117",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "Visit https://example.com/teh/monday?color=1.",
+      "expected": "Visit https://example.com/teh/monday?color=1.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "Visit https://example.com/teh/monday?color=1.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R118",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "Email monday@example.com.",
+      "expected": "Email monday@example.com.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "Email monday@example.com.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R119",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "Open monday.com for the schedule.",
+      "expected": "Open monday.com for the schedule.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "Open monday.com for the schedule.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R120",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The Department of Labor issued the notice.",
+      "expected": "The Department of Labor issued the notice.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The Department of Labor issued the notice.",
+      "findings": [],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R121",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The Labour Party issued a statement.",
+      "expected": "The Labour Party issued a statement.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The Labour Party issued a statement.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R122",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The Center for Health reviewed it.",
+      "expected": "The Center for Health reviewed it.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The Center for Health reviewed it.",
+      "findings": [],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R123",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The JSON value is {\"color\":\"teh\"}.",
+      "expected": "The JSON value is {\"color\":\"teh\"}.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The JSON value is {\"color\":\"teh\"}.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "R124",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "The log says \"teh\". Please accomodate the request.",
+      "expected": "The log says \"teh\". Please accommodate the request.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "The log says \"teh\". Please accommodate the request.",
+      "findings": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R125",
+      "suite": "Existing rigorous suite",
+      "category": "Protected text",
+      "input": "Use `teh` as the key. The employees is ready.",
+      "expected": "Use `teh` as the key. The employees are ready.",
+      "status": "PASS",
+      "reason": "Literal/proper-name content preserved; only eligible outside text corrected.",
+      "output": "Use `teh` as the key. The employees are ready.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R126",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is not required to pay J$5,000 before Friday.",
+      "expected": "The employees are not required to pay J$5,000 before Friday.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are not required to pay J$5,000 before Friday.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R127",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is permitted, but only Dwayne may approve 2 requests.",
+      "expected": "The employees are permitted, but only Dwayne may approve 2 requests.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are permitted, but only Dwayne may approve 2 requests.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R128",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is available if the cost is below 5.5 million.",
+      "expected": "The employees are available if the cost is below 5.5 million.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are available if the cost is below 5.5 million.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R129",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is working. Please repeat that again.",
+      "expected": "The employees are working. Please repeat that again.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are working. Please repeat that again.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Redundancy",
+          "kind": "improvement",
+          "original": "repeat that again",
+          "replacement": "repeat that",
+          "reviewOnly": false,
+          "ruleId": "repeat-again",
+          "action": "replace",
+          "message": "\u201cRepeat\u201d already conveys doing or saying something again."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R130",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is working. They completed his assignments.",
+      "expected": "The employees are working. They completed his assignments.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are working. They completed his assignments.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R131",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is working. Because the system was unavailable.",
+      "expected": "The employees are working. Because the system was unavailable.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are working. Because the system was unavailable.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Sentence fragment",
+          "kind": "review",
+          "original": "Because the system was unavailable.",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "fragment-because",
+          "action": "manual",
+          "message": "In formal prose, this dependent clause needs your intended main clause. Add it manually; the missing actor and action are unknown. A fragment can be intentional in dialogue or a heading."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R132",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is working. This is totally unacceptable.",
+      "expected": "The employees are working. This is totally unacceptable.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are working. This is totally unacceptable.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Professional tone",
+          "kind": "review",
+          "original": "totally unacceptable",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "tone-unacceptable",
+          "action": "manual",
+          "message": "The wording expresses strong disapproval. Decide whether to soften it manually; no weaker replacement is assumed."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "R133",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "The employees is working. The color is right.",
+      "expected": "The employees are working. The color is right.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "The employees are working. The color is right.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Dialect",
+          "kind": "improvement",
+          "original": "color",
+          "replacement": "colour",
+          "reviewOnly": false,
+          "ruleId": "dialect-colour",
+          "action": "replace",
+          "message": "Optional British English consistency. Both spellings are valid; preserve proper names and quotations."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R134",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "\ud83d\udcdd The employees is working.\nThe meeting is on monday.",
+      "expected": "\ud83d\udcdd The employees are working.\nThe meeting is on Monday.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "\ud83d\udcdd The employees are working.\nThe meeting is on Monday.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        },
+        {
+          "type": "Capitalisation",
+          "kind": "error",
+          "original": "monday",
+          "replacement": "Monday",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R135",
+      "suite": "Existing rigorous suite",
+      "category": "Bulk meaning invariants",
+      "input": "Please accomodate J$12,500 for 3 staff, not 30.",
+      "expected": "Please accommodate J$12,500 for 3 staff, not 30.",
+      "status": "PASS",
+      "reason": "All required facts and optional choices retained in bulk output.",
+      "output": "Please accommodate J$12,500 for 3 staff, not 30.",
+      "findings": [
+        {
+          "type": "Spelling",
+          "kind": "error",
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "R136",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "The report, which the directors reviewed, were approved.",
+      "expected": "The report, which the directors reviewed, was approved.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "The report, which the directors reviewed, were approved.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R137",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "She asked where was the server.",
+      "expected": "She asked where the server was.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "She asked where was the server.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R138",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "By Friday, I will completed the report.",
+      "expected": "By Friday, I will complete the report.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "By Friday, I will complete the report.",
+      "findings": [
+        {
+          "type": "Grammar",
+          "kind": "error",
+          "original": "completed",
+          "replacement": "complete",
+          "reviewOnly": false,
+          "ruleId": "LT:MD_BASEFORM",
+          "action": "replace",
+          "message": "The modal verb \u2018will\u2019 requires the verb\u2019s base form."
+        }
+      ],
+      "rawRuleIds": [
+        "MD_BASEFORM"
+      ]
+    },
+    {
+      "id": "R139",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "Neither the manager nor the directors is available.",
+      "expected": "Neither the manager nor the directors are available.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Neither the manager nor the directors are available.",
+      "findings": [
+        {
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "original": "is",
+          "replacement": "are",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R140",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "The system was repaired yesterday, he tested it.",
+      "expected": "The system was repaired yesterday. He tested it.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "The system was repaired yesterday, he tested it.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R141",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "We have been work on this since Monday.",
+      "expected": "We have been working on this since Monday.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "We have been work on this since Monday.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R142",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "He explained me the process.",
+      "expected": "He explained the process to me.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "He explained to me the process.",
+      "findings": [
+        {
+          "type": "Grammar",
+          "kind": "error",
+          "original": "me",
+          "replacement": "to me",
+          "reviewOnly": false,
+          "ruleId": "LT:EXPLAIN_TO",
+          "action": "replace",
+          "message": "The preposition \u2018to\u2019 may be missing (explain something to someone)."
+        }
+      ],
+      "rawRuleIds": [
+        "EXPLAIN_TO"
+      ]
+    },
+    {
+      "id": "R143",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "Had I knew, I would have waited.",
+      "expected": "Had I known, I would have waited.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "Had I known, I would have waited.",
+      "findings": [
+        {
+          "type": "Grammar",
+          "kind": "error",
+          "original": "knew",
+          "replacement": "known",
+          "reviewOnly": false,
+          "ruleId": "LT:HAVE_PART_AGREEMENT",
+          "action": "replace",
+          "message": "Possible agreement error \u2013 use the past participle here."
+        }
+      ],
+      "rawRuleIds": [
+        "HAVE_PART_AGREEMENT"
+      ]
+    },
+    {
+      "id": "R144",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "She prevented me to enter.",
+      "expected": "She prevented me from entering.",
+      "status": "FAIL",
+      "reason": "Expected correction not offered.",
+      "output": "She prevented me to enter.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R145",
+      "suite": "Existing rigorous suite",
+      "category": "Coverage probes",
+      "input": "He is used to work remotely.",
+      "expected": "He is used to working remotely.",
+      "status": "PASS",
+      "reason": "Exact local correction; error-level; bulk output preserves the expected statement.",
+      "output": "He is used to working remotely.",
+      "findings": [
+        {
+          "type": "Grammar",
+          "kind": "error",
+          "original": "used to work",
+          "replacement": "used to working",
+          "reviewOnly": false,
+          "ruleId": "LT:ADMIT_ENJOY_VB",
+          "action": "replace",
+          "message": "In the grammatical structure \u2018pronoun + be/get + used + to + verb\u2019, the verb \u2018used\u2019 is used with the gerund."
+        }
+      ],
+      "rawRuleIds": [
+        "ADMIT_ENJOY_VB"
+      ]
+    },
+    {
+      "id": "R146",
+      "suite": "Existing rigorous suite",
+      "category": "Meaning review",
+      "input": "It is important to note that the system failed.",
+      "expected": "It is important to note that the system failed.",
+      "status": "PASS",
+      "reason": "Manual review only; no invented replacement or bulk edit.",
+      "output": "It is important to note that the system failed.",
+      "findings": [
+        {
+          "type": "Conciseness",
+          "kind": "review",
+          "original": "It is important to note that ",
+          "replacement": null,
+          "reviewOnly": true,
+          "ruleId": "important-note",
+          "action": "manual",
+          "message": "This introduction signals importance. If you want a shorter sentence, rewrite it manually while preserving the intended emphasis and capitalisation."
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R147",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "At this point in time in 2010, the team was ready.",
+      "expected": "At this point in time in 2010, the team was ready.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "At this point in time in 2010, the team was ready.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R148",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "In the process of writing the report, she found an error.",
+      "expected": "In the process of writing the report, she found an error.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "In the process of writing the report, she found an error.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R149",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "However we do it, we must document it.",
+      "expected": "However we do it, we must document it.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "However we do it, we must document it.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R150",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "It is not uncommon for tests to fail.",
+      "expected": "It is not uncommon for tests to fail.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "It is not uncommon for tests to fail.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "R151",
+      "suite": "Existing rigorous suite",
+      "category": "Valid and semantic controls",
+      "input": "We need more better options.",
+      "expected": "We need more better options.",
+      "status": "PASS",
+      "reason": "No unnecessary suggestion; original meaning retained.",
+      "output": "We need more better options.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-001",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The list of outstanding requests are on the portal.",
+      "expected": "The list of outstanding requests is on the portal.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The list of outstanding requests is on the portal.",
+      "findings": [
+        {
+          "start": 33,
+          "end": 36,
+          "original": "are",
+          "replacement": "is",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:AGREEMENT_SENT_START",
+          "source": "LanguageTool",
+          "message": "Possible agreement error."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    },
+    {
+      "id": "TC-002",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "Neither of the two servers are available.",
+      "expected": "Neither of the two servers is available. (Formal usage; plural also occurs.)",
+      "status": "PASS",
+      "reason": "Accepted plural usage; formal preference is not a mandatory error.",
+      "output": "Neither of the two servers are available.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-003",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "She has went to the meeting.",
+      "expected": "She has gone to the meeting.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "She has gone to the meeting.",
+      "findings": [
+        {
+          "start": 8,
+          "end": 12,
+          "original": "went",
+          "replacement": "gone",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:HAVE_PART_AGREEMENT",
+          "source": "LanguageTool",
+          "message": "It appears that the past participle should be used here."
+        }
+      ],
+      "rawRuleIds": [
+        "HAVE_PART_AGREEMENT"
+      ]
+    },
+    {
+      "id": "TC-004",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "If the backup had completed, we would of restored the database.",
+      "expected": "If the backup had completed, we would have restored the database.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "If the backup had completed, we would have restored the database.",
+      "findings": [
+        {
+          "start": 32,
+          "end": 40,
+          "original": "would of",
+          "replacement": "would have",
+          "category": "Grammar",
+          "type": "Modal verb",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "modal-have",
+          "action": "replace",
+          "message": "Use \u201chave\u201d, rather than \u201cof\u201d, after this modal verb.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "MODAL_OF"
+      ]
+    },
+    {
+      "id": "TC-005",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The software does not supports encryption.",
+      "expected": "The software does not support encryption.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The software does not support encryption.",
+      "findings": [
+        {
+          "start": 22,
+          "end": 30,
+          "original": "supports",
+          "replacement": "support",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:DID_BASEFORM",
+          "source": "LanguageTool",
+          "message": "The auxiliary verb \u2018do\u2019 requires the base form of the verb."
+        }
+      ],
+      "rawRuleIds": [
+        "DID_BASEFORM"
+      ]
+    },
+    {
+      "id": "TC-006",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "We received three equipments yesterday.",
+      "expected": "We received three pieces of equipment yesterday.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "We received three equipments yesterday.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-007",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The analyst provided an useful explanation.",
+      "expected": "The analyst provided a useful explanation.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The analyst provided a useful explanation.",
+      "findings": [
+        {
+          "start": 21,
+          "end": 23,
+          "original": "an",
+          "replacement": "a",
+          "category": "Grammar",
+          "type": "Article usage",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "article-yoo",
+          "action": "replace",
+          "message": "This word starts with a consonant sound, so use \u201ca\u201d.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "EN_A_VS_AN"
+      ]
+    },
+    {
+      "id": "TC-008",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The report must be submit before noon.",
+      "expected": "The report must be submitted before noon.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The report must be submitted before noon.",
+      "findings": [
+        {
+          "start": 16,
+          "end": 25,
+          "original": "be submit",
+          "replacement": "be submitted",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MD_BE_NON_VBP",
+          "source": "LanguageTool",
+          "message": "There may an error in the verb form \u2018be submit\u2019."
+        }
+      ],
+      "rawRuleIds": [
+        "MD_BE_NON_VBP"
+      ]
+    },
+    {
+      "id": "TC-009",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "There is several reasons for the delay.",
+      "expected": "There are several reasons for the delay.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "There are several reasons for the delay.",
+      "findings": [
+        {
+          "start": 6,
+          "end": 8,
+          "original": "is",
+          "replacement": "are",
+          "category": "Grammar",
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "existential-many",
+          "action": "replace",
+          "message": "Use plural \u201care\u201d for the plural items introduced here.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "THERE_S_MANY"
+      ]
+    },
+    {
+      "id": "TC-010",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The officer asked me where was the file.",
+      "expected": "The officer asked me where the file was.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "The officer asked me where was the file.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-011",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "We look forward to meet the new director.",
+      "expected": "We look forward to meeting the new director.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "We look forward to meeting the new director.",
+      "findings": [
+        {
+          "start": 19,
+          "end": 23,
+          "original": "meet",
+          "replacement": "meeting",
+          "category": "Grammar",
+          "type": "Parallelism",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "forward-gerund",
+          "action": "replace",
+          "message": "Here \u201cto\u201d is a preposition; follow it with a gerund.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "ADMIT_ENJOY_VB"
+      ]
+    },
+    {
+      "id": "TC-012",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "She is responsible for reviewing, approving and to publish the reports.",
+      "expected": "She is responsible for reviewing, approving and publishing the reports.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "She is responsible for reviewing, approving and to publish the reports.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-013",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "One of the applications were unavailable.",
+      "expected": "One of the applications was unavailable.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "One of the applications were unavailable.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-014",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "He did not knew about the change.",
+      "expected": "He did not know about the change.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "He did not know about the change.",
+      "findings": [
+        {
+          "start": 11,
+          "end": 15,
+          "original": "knew",
+          "replacement": "know",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:AUXILIARY_DO_WITH_INCORRECT_VERB_FORM",
+          "source": "LanguageTool",
+          "message": "After the auxiliary verb \u2018do\u2019, use the base form of a verb. Did you mean \u201cknow\u201d?"
+        }
+      ],
+      "rawRuleIds": [
+        "AUXILIARY_DO_WITH_INCORRECT_VERB_FORM"
+      ]
+    },
+    {
+      "id": "TC-015",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The new process is more easier to follow.",
+      "expected": "The new process is easier to follow.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The new process is easier to follow.",
+      "findings": [
+        {
+          "start": 19,
+          "end": 30,
+          "original": "more easier",
+          "replacement": "easier",
+          "category": "Grammar",
+          "type": "Comparative",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate \u201cmore\u201d.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "MOST_COMPARATIVE"
+      ]
+    },
+    {
+      "id": "TC-016",
+      "suite": "New answer key",
+      "category": "Spelling",
+      "input": "The commitee will review the recomendation.",
+      "expected": "The committee will review the recommendation.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The committee will review the recommendation.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 12,
+          "original": "commitee",
+          "replacement": "committee",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        },
+        {
+          "start": 29,
+          "end": 42,
+          "original": "recomendation",
+          "replacement": "recommendation",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-017",
+      "suite": "New answer key",
+      "category": "Spelling",
+      "input": "The maintenence window begins on Thursday.",
+      "expected": "The maintenance window begins on Thursday.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The maintenance window begins on Thursday.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 15,
+          "original": "maintenence",
+          "replacement": "maintenance",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-018",
+      "suite": "New answer key",
+      "category": "Spelling",
+      "input": "Please acknowlege reciept of the correspondence.",
+      "expected": "Please acknowledge receipt of the correspondence.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "Please acknowledge receipt of the correspondence.",
+      "findings": [
+        {
+          "start": 7,
+          "end": 17,
+          "original": "acknowlege",
+          "replacement": "acknowledge",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "original": "reciept",
+          "replacement": "receipt",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-019",
+      "suite": "New answer key",
+      "category": "Spelling",
+      "input": "The enviroment requires seperate credentials.",
+      "expected": "The environment requires separate credentials.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The environment requires separate credentials.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 14,
+          "original": "enviroment",
+          "replacement": "environment",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        },
+        {
+          "start": 24,
+          "end": 32,
+          "original": "seperate",
+          "replacement": "separate",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "spell-seperate",
+          "action": "replace",
+          "message": "Common spelling mistake.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-020",
+      "suite": "New answer key",
+      "category": "Spelling",
+      "input": "The vendor must provide neccessary docummentation.",
+      "expected": "The vendor must provide necessary documentation.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The vendor must provide necessary documentation.",
+      "findings": [
+        {
+          "start": 24,
+          "end": 34,
+          "original": "neccessary",
+          "replacement": "necessary",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "spell-neccessary",
+          "action": "replace",
+          "message": "Common spelling mistake.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 35,
+          "end": 49,
+          "original": "docummentation",
+          "replacement": "documentation",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-021",
+      "suite": "New answer key",
+      "category": "Contextual error",
+      "input": "Please ensure that your available tomorrow.",
+      "expected": "Please ensure that you are available tomorrow.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "Please ensure that your available tomorrow.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-022",
+      "suite": "New answer key",
+      "category": "Contextual error",
+      "input": "The team will loose access at midnight.",
+      "expected": "The team will lose access at midnight.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The team will lose access at midnight.",
+      "findings": [
+        {
+          "start": 14,
+          "end": 19,
+          "original": "loose",
+          "replacement": "lose",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:LOOSE_LOSE",
+          "source": "LanguageTool",
+          "message": "Did you mean \u201close\u201d (= miss, waste, suffer the loss etc.)?"
+        }
+      ],
+      "rawRuleIds": [
+        "LOOSE_LOSE"
+      ]
+    },
+    {
+      "id": "TC-023",
+      "suite": "New answer key",
+      "category": "Contextual error",
+      "input": "We cannot except the incomplete application.",
+      "expected": "We cannot accept the incomplete application.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "We cannot except the incomplete application.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-024",
+      "suite": "New answer key",
+      "category": "Contextual error",
+      "input": "The server has reached it\u2019s capacity.",
+      "expected": "The server has reached its capacity.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The server has reached its capacity.",
+      "findings": [
+        {
+          "start": 23,
+          "end": 27,
+          "original": "it\u2019s",
+          "replacement": "its",
+          "category": "Grammar",
+          "type": "Apostrophe",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:IT_IS",
+          "source": "LanguageTool",
+          "message": "Did you mean \u201cits\u201d (possessive pronoun) instead of \u2018it\u2019s\u2019 (short for \u2018it is\u2019)?"
+        }
+      ],
+      "rawRuleIds": [
+        "IT_IS"
+      ]
+    },
+    {
+      "id": "TC-025",
+      "suite": "New answer key",
+      "category": "Contextual error",
+      "input": "The manager gave us some useful advise.",
+      "expected": "The manager gave us some useful advice.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "The manager gave us some useful advise.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-026",
+      "suite": "New answer key",
+      "category": "Punctuation",
+      "input": "The migration failed, the team restored the backup.",
+      "expected": "The migration failed; the team restored the backup.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "The migration failed, the team restored the backup.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-027",
+      "suite": "New answer key",
+      "category": "Punctuation",
+      "input": "Did the supplier submit the quotation.",
+      "expected": "Did the supplier submit the quotation?",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "Did the supplier submit the quotation.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-028",
+      "suite": "New answer key",
+      "category": "Punctuation",
+      "input": "The employees credentials were compromised.",
+      "expected": "The employees\u2019 credentials were compromised. (Or employee\u2019s if singular.)",
+      "status": "PASS",
+      "reason": "Ownership left for manual review rather than guessed.",
+      "output": "The employees credentials were compromised.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 13,
+          "original": "employees",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Apostrophe",
+          "kind": "review",
+          "reviewOnly": true,
+          "action": "manual",
+          "ruleId": "ownership-review",
+          "message": "Confirm singular or plural ownership and add the appropriate apostrophe manually.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-029",
+      "suite": "New answer key",
+      "category": "Capitalisation",
+      "input": "The workshop will take place on wednesday in jamaica.",
+      "expected": "The workshop will take place on Wednesday in Jamaica.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The workshop will take place on Wednesday in Jamaica.",
+      "findings": [
+        {
+          "start": 32,
+          "end": 41,
+          "original": "wednesday",
+          "replacement": "Wednesday",
+          "category": "Capitalisation",
+          "type": "Capitalisation",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "original": "jamaica",
+          "replacement": "Jamaica",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-030",
+      "suite": "New answer key",
+      "category": "Multiple errors",
+      "input": "The directors has recieve there reports, however the findings was incomplete.",
+      "expected": "The directors have received their reports; however, the findings were incomplete.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "The directors have received their reports, however the findings was incomplete.",
+      "findings": [
+        {
+          "start": 14,
+          "end": 17,
+          "original": "has",
+          "replacement": "have",
+          "category": "Grammar",
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "original": "recieve",
+          "replacement": "receive",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "spell-recieve",
+          "action": "replace",
+          "message": "Common spelling mistake.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "original": "there",
+          "replacement": "their",
+          "category": "Grammar",
+          "type": "Homophones",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "there-possessive",
+          "action": "replace",
+          "message": "Use possessive \u201ctheir\u201d before the thing belonging to them.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START",
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-031",
+      "suite": "New answer key",
+      "category": "Multiple errors",
+      "input": "We was unable to access the sytem because the users password had expire.",
+      "expected": "We were unable to access the system because the user\u2019s password had expired. (Plural possessive also possible.)",
+      "status": "PASS",
+      "reason": "Clear errors repaired; ownership retained for review.",
+      "output": "We were unable to access the system because the users password had expired.",
+      "findings": [
+        {
+          "start": 3,
+          "end": 6,
+          "original": "was",
+          "replacement": "were",
+          "category": "Grammar",
+          "type": "Subject\u2013verb agreement",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "plural-was",
+          "action": "replace",
+          "message": "Use the plural past form \u201cwere\u201d here.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "original": "sytem",
+          "replacement": "system",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:MORFOLOGIK_RULE_EN_GB",
+          "source": "LanguageTool",
+          "message": "Possible spelling mistake found."
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "original": "users",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Apostrophe",
+          "kind": "review",
+          "reviewOnly": true,
+          "action": "manual",
+          "ruleId": "ownership-review",
+          "message": "Confirm singular or plural ownership and add the appropriate apostrophe manually.",
+          "source": "ClearWrite offline"
+        },
+        {
+          "start": 65,
+          "end": 71,
+          "original": "expire",
+          "replacement": "expired",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:HAVE_PART_AGREEMENT",
+          "source": "LanguageTool",
+          "message": "It appears that the past participle should be used here."
+        }
+      ],
+      "rawRuleIds": [
+        "PERS_PRONOUN_AGREEMENT",
+        "MORFOLOGIK_RULE_EN_GB",
+        "HAVE_PART_AGREEMENT"
+      ]
+    },
+    {
+      "id": "TC-032",
+      "suite": "New answer key",
+      "category": "Multiple errors",
+      "input": "Its neccessary to ensure that each application have a valid licence.",
+      "expected": "It\u2019s necessary to ensure that each application has a valid licence.",
+      "status": "FAIL",
+      "reason": "Required corrected output not achieved.",
+      "output": "It's necessary to ensure that each application have a valid licence.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 14,
+          "original": "neccessary",
+          "replacement": "necessary",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "spell-neccessary",
+          "action": "replace",
+          "message": "Common spelling mistake.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "MORFOLOGIK_RULE_EN_GB"
+      ]
+    },
+    {
+      "id": "TC-033",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "At this moment in time, we are in the process of reviewing the proposal.",
+      "expected": "We are currently reviewing the proposal.",
+      "status": "PASS",
+      "reason": "Optional advice detected and excluded from bulk corrections.",
+      "output": "At this moment in time, we are in the process of reviewing the proposal.",
+      "findings": [
+        {
+          "start": 31,
+          "end": 49,
+          "original": "in the process of ",
+          "replacement": "",
+          "category": "Clarity",
+          "type": "Conciseness",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "ruleId": "process",
+          "action": "replace",
+          "message": "Optional: the progressive verb can convey ongoing activity here.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-034",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "The reason for the delay is due to the fact that the supplier missed the deadline.",
+      "expected": "The delay occurred because the supplier missed the deadline.",
+      "status": "PASS",
+      "reason": "Optional advice detected and excluded from bulk corrections.",
+      "output": "The reason for the delay is due to the fact that the supplier missed the deadline.",
+      "findings": [
+        {
+          "start": 28,
+          "end": 48,
+          "original": "due to the fact that",
+          "replacement": "because",
+          "category": "Clarity",
+          "type": "Conciseness",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "ruleId": "due-fact",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-035",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "A decision was made by the committee to postpone the meeting.",
+      "expected": "The committee decided to postpone the meeting.",
+      "status": "FAIL",
+      "reason": "Optional advice missed or incorrectly treated as mandatory.",
+      "output": "A decision was made by the committee to postpone the meeting.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-036",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "Please provide your response as soon as you possibly can.",
+      "expected": "Please respond as soon as possible.",
+      "status": "FAIL",
+      "reason": "Optional advice missed or incorrectly treated as mandatory.",
+      "output": "Please provide your response as soon as you possibly can.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-037",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "I want you to send the report today.",
+      "expected": "Please send the report today. (Tone only; preserve deadline.)",
+      "status": "FAIL",
+      "reason": "Optional advice missed or incorrectly treated as mandatory.",
+      "output": "I want you to send the report today.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-038",
+      "suite": "New answer key",
+      "category": "Optional style",
+      "input": "We will conduct an assessment in order to identify the risks.",
+      "expected": "We will conduct an assessment to identify the risks.",
+      "status": "PASS",
+      "reason": "Optional advice detected and excluded from bulk corrections.",
+      "output": "We will conduct an assessment in order to identify the risks.",
+      "findings": [
+        {
+          "start": 30,
+          "end": 41,
+          "original": "in order to",
+          "replacement": "to",
+          "category": "Clarity",
+          "type": "Conciseness",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "ruleId": "in-order",
+          "action": "replace",
+          "message": "A shorter alternative, if it fits your meaning.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-039",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The data are consistent with the findings.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The data are consistent with the findings.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-040",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The data is stored securely.",
+      "expected": "No mandatory correction; mass-noun usage is accepted.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The data is stored securely.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-041",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The committee have expressed differing opinions.",
+      "expected": "No correction in British English; collective noun refers to members.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The committee have expressed differing opinions.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-042",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "Everyone should submit their report by Friday.",
+      "expected": "No correction; singular they is valid.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Everyone should submit their report by Friday.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-043",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "Who did you speak to?",
+      "expected": "No mandatory correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Who did you speak to?",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-044",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The team is working to quickly resolve the incident.",
+      "expected": "No correction; split infinitive is valid.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The team is working to quickly resolve the incident.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-045",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The application that we tested yesterday is now operational.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The application that we tested yesterday is now operational.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-046",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The director said, \u201cI will review the report tomorrow.\u201d",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The director said, \u201cI will review the report tomorrow.\u201d",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-047",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "The system is not only secure but also reliable.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The system is not only secure but also reliable.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-048",
+      "suite": "New answer key",
+      "category": "Dialect",
+      "input": "The organisation prioritises programme delivery and labour efficiency.",
+      "expected": "Accept in en-GB; dialect suggestions only in en-US.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The organisation prioritises programme delivery and labour efficiency.",
+      "findings": [
+        {
+          "start": 4,
+          "end": 16,
+          "original": "organisation",
+          "replacement": "organization",
+          "category": "Clarity",
+          "type": "Writing improvement",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:OXFORD_SPELLING_Z_NOT_S",
+          "source": "LanguageTool",
+          "message": "Would you like to use the Oxford spelling \u201corganization\u201d? The spelling \u2018organisation\u2019 is also correct."
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "original": "prioritises",
+          "replacement": "prioritizes",
+          "category": "Clarity",
+          "type": "Writing improvement",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:OXFORD_SPELLING_Z_NOT_S",
+          "source": "LanguageTool",
+          "message": "Would you like to use the Oxford spelling \u201cprioritizes\u201d? The spelling \u2018prioritises\u2019 is also correct."
+        }
+      ],
+      "rawRuleIds": [
+        "OXFORD_SPELLING_Z_NOT_S",
+        "OXFORD_SPELLING_Z_NOT_S"
+      ]
+    },
+    {
+      "id": "TC-049",
+      "suite": "New answer key",
+      "category": "Dialect",
+      "input": "The organization prioritizes program delivery and labor efficiency.",
+      "expected": "Accept in en-US; dialect suggestions only in en-GB.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The organization prioritizes program delivery and labor efficiency.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-050",
+      "suite": "New answer key",
+      "category": "Dialect",
+      "input": "The licensed officer checked the software licence.",
+      "expected": "Correct in en-GB; en-US uses license as noun.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The licensed officer checked the software licence.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-051",
+      "suite": "New answer key",
+      "category": "Technical",
+      "input": "The OAuth 2.0 token expires after 3,600 seconds.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The OAuth 2.0 token expires after 3,600 seconds.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-052",
+      "suite": "New answer key",
+      "category": "Technical",
+      "input": "The API returns HTTP 403 when RBAC denies access.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The API returns HTTP 403 when RBAC denies access.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-053",
+      "suite": "New answer key",
+      "category": "Technical",
+      "input": "The ERP integrates with ASYCUDA, JSWIFT and SAGE.",
+      "expected": "No correction; preserve names.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The ERP integrates with ASYCUDA, JSWIFT and SAGE.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-054",
+      "suite": "New answer key",
+      "category": "Technical",
+      "input": "Run SELECT * FROM dbo.Users; before applying the migration.",
+      "expected": "Preserve SQL; optional presentation suggestion only.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Run SELECT * FROM dbo.Users; before applying the migration.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-055",
+      "suite": "New answer key",
+      "category": "Technical",
+      "input": "The endpoint is https://example.com/api/v1/users and the contact is ict@example.com.",
+      "expected": "Preserve URL and email.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The endpoint is https://example.com/api/v1/users and the contact is ict@example.com.",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE",
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-056",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "The Ministry may approve the request after the assessment.",
+      "expected": "No correction; do not change may to will or must.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The Ministry may approve the request after the assessment.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-057",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "The supplier must not access production data.",
+      "expected": "No correction; preserve prohibition.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The supplier must not access production data.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-058",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "Only authorised officers may approve payments above J$500,000.",
+      "expected": "No correction; preserve only, above and amount.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Only authorised officers may approve payments above J$500,000.",
+      "findings": [
+        {
+          "start": 5,
+          "end": 15,
+          "original": "authorised",
+          "replacement": "authorized",
+          "category": "Clarity",
+          "type": "Writing improvement",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:OXFORD_SPELLING_Z_NOT_S",
+          "source": "LanguageTool",
+          "message": "Would you like to use the Oxford spelling \u201cauthorized\u201d? The spelling \u2018authorised\u2019 is also correct."
+        }
+      ],
+      "rawRuleIds": [
+        "OXFORD_SPELLING_Z_NOT_S"
+      ]
+    },
+    {
+      "id": "TC-059",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "The project is expected to finish by 31 January 2027.",
+      "expected": "No correction; preserve uncertainty and date.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The project is expected to finish by 31 January 2027.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-060",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "The team did not confirm that the vulnerability was resolved.",
+      "expected": "No correction; preserve negation and uncertainty.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The team did not confirm that the vulnerability was resolved.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-061",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "They completed his assignments before he returned.",
+      "expected": "No correction; different people may be intended.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "They completed his assignments before he returned.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-062",
+      "suite": "New answer key",
+      "category": "Meaning preservation",
+      "input": "The application may be rejected if any mandatory field is missing.",
+      "expected": "No correction; preserve conditional and modality.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The application may be rejected if any mandatory field is missing.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-063",
+      "suite": "New answer key",
+      "category": "Formatting",
+      "input": "Action items:\n- Review the policies.\n- Approve the budget.\n- Notify the stakeholders.",
+      "expected": "No correction; preserve line breaks and bullets.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Action items:\n- Review the policies.\n- Approve the budget.\n- Notify the stakeholders.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-064",
+      "suite": "New answer key",
+      "category": "Formatting",
+      "input": "Dear Team,\n\nThe meeting have been postponed.\n\nRegards,\nICT Department",
+      "expected": "Change have to has; preserve all line breaks.",
+      "status": "FAIL",
+      "reason": "Expected agreement/formatting result not achieved.",
+      "output": "Dear Team,\n\nThe meeting have been postponed.\n\nRegards,\nICT Department",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-065",
+      "suite": "New answer key",
+      "category": "Formatting",
+      "input": "Status: Pending\nOwner: ICT\nDue date: 11 December 2026",
+      "expected": "No correction; labels are not sentence fragments.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Status: Pending\nOwner: ICT\nDue date: 11 December 2026",
+      "findings": [],
+      "rawRuleIds": [
+        "WHITESPACE_RULE"
+      ]
+    },
+    {
+      "id": "TC-066",
+      "suite": "New answer key",
+      "category": "Formatting",
+      "input": "The  report was submitted yesterday.",
+      "expected": "Optional whitespace fix: replace double space with single space.",
+      "status": "PASS",
+      "reason": "Optional advice detected and excluded from bulk corrections.",
+      "output": "The  report was submitted yesterday.",
+      "findings": [
+        {
+          "start": 3,
+          "end": 5,
+          "original": "  ",
+          "replacement": " ",
+          "category": "Spacing",
+          "type": "Word spacing",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "ruleId": "spacing",
+          "action": "replace",
+          "message": "Optional: use a single space between words.",
+          "source": "ClearWrite offline"
+        }
+      ],
+      "rawRuleIds": [
+        "CONSECUTIVE_SPACES"
+      ]
+    },
+    {
+      "id": "TC-067",
+      "suite": "New answer key",
+      "category": "Ambiguity",
+      "input": "I saw the officer with the binoculars.",
+      "expected": "No mandatory correction; ask or offer alternatives, do not infer who had binoculars.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "I saw the officer with the binoculars.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-068",
+      "suite": "New answer key",
+      "category": "Ambiguity",
+      "input": "The chicken is ready to eat.",
+      "expected": "No mandatory correction; do not assume intended interpretation.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "The chicken is ready to eat.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-069",
+      "suite": "New answer key",
+      "category": "Correct",
+      "input": "Although the server was unavailable, the team continued working offline.",
+      "expected": "No correction.",
+      "status": "PASS",
+      "reason": "No mandatory change; meaning and protected content retained.",
+      "output": "Although the server was unavailable, the team continued working offline.",
+      "findings": [],
+      "rawRuleIds": []
+    },
+    {
+      "id": "TC-070",
+      "suite": "New answer key",
+      "category": "Grammar",
+      "input": "The results indicates that the controls are effective.",
+      "expected": "The results indicate that the controls are effective.",
+      "status": "PASS",
+      "reason": "Required corrected output achieved.",
+      "output": "The results indicate that the controls are effective.",
+      "findings": [
+        {
+          "start": 12,
+          "end": 21,
+          "original": "indicates",
+          "replacement": "indicate",
+          "category": "Grammar",
+          "type": "Grammar",
+          "kind": "error",
+          "reviewOnly": false,
+          "action": "replace",
+          "ruleId": "LT:AGREEMENT_SENT_START",
+          "source": "LanguageTool",
+          "message": "You should probably use \u201cindicate\u201d."
+        }
+      ],
+      "rawRuleIds": [
+        "AGREEMENT_SENT_START"
+      ]
+    }
+  ],
+  "liveBrowserTests": {
+    "scope": "Actual gateway and Java LanguageTool; browser runtime messaging replaced by a test bridge. Installed-extension permissions not certified.",
+    "results": [
+      {
+        "test": "Real service grammar correction through editor UI",
+        "status": "PASS",
+        "actual": "She has gone to the meeting."
+      },
+      {
+        "test": "Real dictionary corrections, bulk application and undo",
+        "status": "PASS"
+      },
+      {
+        "test": "Stale real-service results discarded after typing",
+        "status": "PASS"
+      },
+      {
+        "test": "Service outage leaves offline corrections available, without editing automatically",
+        "status": "PASS"
+      }
+    ]
+  },
+  "testScope": "Hybrid ClearWrite safety/offline checks plus real LanguageTool responses. Detailed provider type names are not required to match local subtype labels. Set-02 rubric accepts neutral punctuation alternatives, expanded contractions and explicit ownership review; no other manual finding counts as an exact grammar correction.",
+  "rawResponseSha256": "3b4d3815b05492674f36a60d4224b9174d8ba0cd3f2094e8df775fee46e26573",
+  "installedChromeEdge": "Unverified",
+  "dockerBuild": "Provided, not executed in this environment"
+}

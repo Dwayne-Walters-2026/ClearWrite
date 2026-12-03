@@ -1,0 +1,19 @@
+[
+  {
+    "test": "Real service grammar correction through editor UI",
+    "status": "PASS",
+    "actual": "She has gone to the meeting."
+  },
+  {
+    "test": "Real dictionary corrections, bulk application and undo",
+    "status": "PASS"
+  },
+  {
+    "test": "Stale real-service results discarded after typing",
+    "status": "PASS"
+  },
+  {
+    "test": "Service outage leaves offline corrections available, without editing automatically",
+    "status": "PASS"
+  }
+]

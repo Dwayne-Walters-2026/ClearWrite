@@ -1,0 +1,6 @@
+const initial='i should of checked teh report in order to recieve the the final version.';
+document.querySelector('#reset').onclick=()=>{document.querySelector('#sample').value='starter';document.querySelector('#draft').value=initial;document.querySelector('#rich').innerHTML='<p>We <strong>definately</strong> need a seperate plan.</p><p>The colour is right. Please organise a review.</p>';document.querySelector('#draft').focus();document.querySelector('#draft').dispatchEvent(new Event('input',{bubbles:true}));globalThis.__clearWrite.show();};
+document.querySelector('#draft').focus();
+
+const sample=document.querySelector('#sample');for(const c of ClearWriteTestCases.individual){const option=document.createElement('option');option.value=c.id;option.textContent=c.id+' · '+c.category;document.querySelector('#individual-samples').append(option);}
+sample.onchange=()=>{const id=sample.value,text=id==='starter'?initial:ClearWriteTestCases.samples[id]??ClearWriteTestCases.individual.find(c=>c.id===id)?.input;if(text===undefined)return;const draft=document.querySelector('#draft');draft.value=text;draft.focus();draft.dispatchEvent(new Event('input',{bubbles:true}));globalThis.__clearWrite.show();};

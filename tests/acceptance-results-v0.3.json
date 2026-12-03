@@ -1,0 +1,373 @@
+{
+  "version": "0.3.0",
+  "verifiedOn": "2026-12-02",
+  "source": "https://chatgpt.com/share/6b10a392-77a0-83ea-abf0-41d4be52e73e",
+  "individualCases": {
+    "passed": 20,
+    "total": 20,
+    "rows": [
+      {
+        "id": "U01",
+        "category": "Spelling",
+        "input": "Please accomodate the request.",
+        "expected": "Please accommodate the request.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "spell-accomodate",
+        "explanation": "Common spelling mistake."
+      },
+      {
+        "id": "U02",
+        "category": "Subject–verb agreement",
+        "input": "The employees is working.",
+        "expected": "The employees are working.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "plural-agreement",
+        "explanation": "Use a plural verb with this plural subject."
+      },
+      {
+        "id": "U03",
+        "category": "Homophones",
+        "input": "Their going to the meeting.",
+        "expected": "They're going to the meeting.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "their-going",
+        "explanation": "“They’re” means “they are”; “their” indicates possession."
+      },
+      {
+        "id": "U04",
+        "category": "Apostrophe",
+        "input": "The companys policy is outdated.",
+        "expected": "The company's policy is outdated.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "company-possessive",
+        "explanation": "Use the possessive “company’s” before the thing belonging to it."
+      },
+      {
+        "id": "U05",
+        "category": "Verb tense",
+        "input": "Yesterday, I go to work.",
+        "expected": "Yesterday, I went to work.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "past-time",
+        "explanation": "This completed event is introduced by a past-time expression."
+      },
+      {
+        "id": "U06",
+        "category": "Double negative",
+        "input": "I don't have no information.",
+        "expected": "I don't have any information.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "negative-have-no",
+        "explanation": "For formal written English, use a single negative here."
+      },
+      {
+        "id": "U07",
+        "category": "Redundancy",
+        "input": "Please repeat that again.",
+        "expected": "Please repeat that.",
+        "status": "PASS",
+        "kind": "improvement",
+        "reviewOnly": false,
+        "ruleId": "repeat-again",
+        "explanation": "“Repeat” already conveys doing or saying something again."
+      },
+      {
+        "id": "U08",
+        "category": "Article usage",
+        "input": "He is an university student.",
+        "expected": "He is a university student.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "article-yoo",
+        "explanation": "This word starts with a consonant sound, so use “a”."
+      },
+      {
+        "id": "U09",
+        "category": "Capitalisation",
+        "input": "The meeting is on monday.",
+        "expected": "The meeting is on Monday.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "weekday",
+        "explanation": "Capitalise names of days of the week."
+      },
+      {
+        "id": "U10",
+        "category": "Punctuation",
+        "input": "However we cannot proceed.",
+        "expected": "However, we cannot proceed.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "however-comma",
+        "explanation": "Add a comma after the introductory “However”."
+      },
+      {
+        "id": "U11",
+        "category": "Word choice",
+        "input": "This will effect productivity.",
+        "expected": "This will affect productivity.",
+        "status": "PASS",
+        "kind": "review",
+        "reviewOnly": true,
+        "ruleId": "effect-influence",
+        "explanation": "If you mean “influence”, use “affect”. “Effect” can mean “bring about”; confirm your intended meaning."
+      },
+      {
+        "id": "U12",
+        "category": "Comparative",
+        "input": "This solution is more better.",
+        "expected": "This solution is better.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "comparative",
+        "explanation": "“Better” and “worse” are already comparative; omit “more”."
+      },
+      {
+        "id": "U13",
+        "category": "Pronoun agreement",
+        "input": "They completed his assignments.",
+        "expected": "They completed their assignments.",
+        "status": "PASS",
+        "kind": "review",
+        "reviewOnly": true,
+        "ruleId": "pronoun-referent",
+        "explanation": "This sentence may already be correct. Use “their” only if the work belongs to the people referred to as “they”; this changes the referent."
+      },
+      {
+        "id": "U14",
+        "category": "Preposition",
+        "input": "We discussed about the issue.",
+        "expected": "We discussed the issue.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "discuss-about",
+        "explanation": "“Discuss” takes a direct object; omit “about”."
+      },
+      {
+        "id": "U15",
+        "category": "Parallelism",
+        "input": "She enjoys reading, writing and to swim.",
+        "expected": "She enjoys reading, writing and swimming.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "parallel-gerunds",
+        "explanation": "Keep the coordinated activities in the same grammatical form."
+      },
+      {
+        "id": "U16",
+        "category": "Word spacing",
+        "input": "This is alot of work.",
+        "expected": "This is a lot of work.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "alot",
+        "explanation": "Write “a lot” as two words."
+      },
+      {
+        "id": "U17",
+        "category": "Modal verb",
+        "input": "You should of called me.",
+        "expected": "You should have called me.",
+        "status": "PASS",
+        "kind": "error",
+        "reviewOnly": false,
+        "ruleId": "modal-have",
+        "explanation": "Use “have”, rather than “of”, after this modal verb."
+      },
+      {
+        "id": "U18",
+        "category": "Sentence fragment",
+        "input": "Because the system was unavailable.",
+        "expected": "We stopped because the system was unavailable.",
+        "status": "PASS",
+        "kind": "review",
+        "reviewOnly": true,
+        "ruleId": "fragment-because",
+        "explanation": "This “because” clause needs a main clause in formal prose. This example adds “We stopped”; use it only if that action is accurate, or write your own main clause."
+      },
+      {
+        "id": "U19",
+        "category": "Run-on sentence",
+        "input": "The server failed we restarted it.",
+        "expected": "The server failed, so we restarted it.",
+        "status": "PASS",
+        "kind": "review",
+        "reviewOnly": true,
+        "ruleId": "runon-restart",
+        "explanation": "These independent clauses need separation. This proposed “so” implies consequence; confirm that relationship, or separate them with a full stop."
+      },
+      {
+        "id": "U20",
+        "category": "Misplaced modifier",
+        "input": "Walking to work, the rain soaked my clothes.",
+        "expected": "While I was walking to work, the rain soaked my clothes.",
+        "status": "PASS",
+        "kind": "review",
+        "reviewOnly": true,
+        "ruleId": "dangling-walking",
+        "explanation": "The opening currently makes the weather the walker. This rewrite assumes you were walking; confirm that meaning before accepting."
+      }
+    ]
+  },
+  "automatedTests": {
+    "passed": 112,
+    "total": 112,
+    "engine": 10,
+    "settings": 7,
+    "acceptance": 71,
+    "browser": 24,
+    "browserVersion": "Chromium 143.0.7499.0"
+  },
+  "falsePositivePassageFindings": 0,
+  "checklist": [
+    {
+      "criterion": "Detect spelling errors",
+      "status": "Fixture pass",
+      "evidence": "U01; exact UI correction and undo"
+    },
+    {
+      "criterion": "Detect grammatical errors",
+      "status": "Fixture pass",
+      "evidence": "Agreement, tense, modal and other supplied constructions"
+    },
+    {
+      "criterion": "Detect punctuation errors",
+      "status": "Fixture pass",
+      "evidence": "U10 plus comma-splice checks"
+    },
+    {
+      "criterion": "Detect capitalisation errors",
+      "status": "Fixture pass",
+      "evidence": "U09 and weekday variants"
+    },
+    {
+      "criterion": "Suggest clarity improvements",
+      "status": "Fixture pass",
+      "evidence": "Shared clarity passage; optional advice only"
+    },
+    {
+      "criterion": "Suggest conciseness improvements",
+      "status": "Fixture pass",
+      "evidence": "Shared clarity passage and redundancy cases"
+    },
+    {
+      "criterion": "Suggest professional tone improvements",
+      "status": "Fixture pass",
+      "evidence": "Shared email; optional professional-tone advice"
+    },
+    {
+      "criterion": "Provide explanations for corrections",
+      "status": "Fixture pass",
+      "evidence": "All 20 cases require nonempty contextual explanations"
+    },
+    {
+      "criterion": "Highlight the exact incorrect text",
+      "status": "Fixture pass",
+      "evidence": "Exact UTF-16 offsets plus inline-mark/scroll fixtures"
+    },
+    {
+      "criterion": "Apply individual corrections",
+      "status": "Fixture pass",
+      "evidence": "All 20 cases accepted through Chromium editor UI"
+    },
+    {
+      "criterion": "Apply all compatible corrections",
+      "status": "Fixture pass",
+      "evidence": "Plain and rich current safe-fix sets, with batch undo"
+    },
+    {
+      "criterion": "Dismiss individual suggestions",
+      "status": "Fixture pass",
+      "evidence": "Ignore/dictionary browser regression"
+    },
+    {
+      "criterion": "Undo applied corrections",
+      "status": "Fixture pass",
+      "evidence": "All 20 editor cases, two sequential edits and bulk undo"
+    },
+    {
+      "criterion": "Preserve original formatting",
+      "status": "Fixture pass",
+      "evidence": "Bold content and multiple rich-text nodes; split formatting refused"
+    },
+    {
+      "criterion": "Preserve technical terms and acronyms",
+      "status": "Fixture pass",
+      "evidence": "Zero findings on supplied correct technical passage"
+    },
+    {
+      "criterion": "Respect selected English dialect",
+      "status": "Fixture pass",
+      "evidence": "GB/US word families, software program, preference persistence"
+    },
+    {
+      "criterion": "Avoid false positives",
+      "status": "Fixture pass",
+      "evidence": "Supplied correct passage and valid near-neighbours; finite scope"
+    },
+    {
+      "criterion": "Detect errors while typing",
+      "status": "Fixture pass",
+      "evidence": "Keyboard insertion and debounce browser fixture"
+    },
+    {
+      "criterion": "Detect errors in pasted text",
+      "status": "Fixture pass",
+      "evidence": "Multiline insertFromPaste event fixture; native real-site paste still merits pilot"
+    },
+    {
+      "criterion": "Handle multiple errors within a sentence",
+      "status": "Fixture pass",
+      "evidence": "Shared passages and multi-issue offset/bulk fixtures"
+    },
+    {
+      "criterion": "Support multiline text",
+      "status": "Fixture pass",
+      "evidence": "Plain fields, rich blocks/BRs and UTF-16 test"
+    },
+    {
+      "criterion": "Support Gmail and Outlook web editors",
+      "status": "PENDING",
+      "evidence": "No authenticated real-editor test; generic contenteditable is not certification"
+    },
+    {
+      "criterion": "Support standard HTML input fields",
+      "status": "Fixture pass",
+      "evidence": "Text inputs, controlled input notifications and textareas"
+    },
+    {
+      "criterion": "Support contenteditable elements",
+      "status": "Fixture pass",
+      "evidence": "Conservative same-node editing with formatting/undo checks"
+    },
+    {
+      "criterion": "Operate consistently in Chrome and Edge",
+      "status": "PENDING",
+      "evidence": "Editor tested in Chromium 143; installed Chrome/Edge lifecycle still needs pilot"
+    }
+  ],
+  "limitations": [
+    "Finite offline rules; not a comprehensive grammar engine.",
+    "Five supplied alternatives require meaning review; redundancy is optional.",
+    "No actual Gmail/Outlook or installed Chrome/Edge certification."
+  ]
+}

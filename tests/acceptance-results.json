@@ -1,0 +1,492 @@
+{
+  "version": "0.4.0",
+  "contract": "Meaning-first policy; six original expected outcomes retired. This is not the unchanged 0.3 exact-output benchmark.",
+  "rows": [
+    {
+      "id": "U01",
+      "category": "Spelling",
+      "input": "Please accomodate the request.",
+      "expected": "Please accommodate the request.",
+      "originalExpected": "Please accommodate the request.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 7,
+          "end": 17,
+          "original": "accomodate",
+          "replacement": "accommodate",
+          "category": "Spelling",
+          "type": "Spelling",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "spell-accomodate",
+          "action": "replace",
+          "message": "Common spelling mistake."
+        }
+      ],
+      "bulk": "Please accommodate the request."
+    },
+    {
+      "id": "U02",
+      "category": "Subject–verb agreement",
+      "input": "The employees is working.",
+      "expected": "The employees are working.",
+      "originalExpected": "The employees are working.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 14,
+          "end": 16,
+          "original": "is",
+          "replacement": "are",
+          "category": "Grammar",
+          "type": "Subject–verb agreement",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "plural-agreement",
+          "action": "replace",
+          "message": "Use a plural verb with this plural subject."
+        }
+      ],
+      "bulk": "The employees are working."
+    },
+    {
+      "id": "U03",
+      "category": "Homophones",
+      "input": "Their going to the meeting.",
+      "expected": "They're going to the meeting.",
+      "originalExpected": "They're going to the meeting.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 0,
+          "end": 5,
+          "original": "Their",
+          "replacement": "They're",
+          "category": "Grammar",
+          "type": "Homophones",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "their-going",
+          "action": "replace",
+          "message": "“They’re” means “they are”; “their” indicates possession."
+        }
+      ],
+      "bulk": "They're going to the meeting."
+    },
+    {
+      "id": "U04",
+      "category": "Apostrophe",
+      "input": "The companys policy is outdated.",
+      "expected": "The company's policy is outdated.",
+      "originalExpected": "The company's policy is outdated.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 4,
+          "end": 12,
+          "original": "companys",
+          "replacement": "company's",
+          "category": "Grammar",
+          "type": "Apostrophe",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "company-possessive",
+          "action": "replace",
+          "message": "Use the possessive “company’s” before the thing belonging to it."
+        }
+      ],
+      "bulk": "The company's policy is outdated."
+    },
+    {
+      "id": "U05",
+      "category": "Verb tense",
+      "input": "Yesterday, I go to work.",
+      "expected": "Yesterday, I went to work.",
+      "originalExpected": "Yesterday, I went to work.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 13,
+          "end": 15,
+          "original": "go",
+          "replacement": "went",
+          "category": "Grammar",
+          "type": "Verb tense",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "past-time",
+          "action": "replace",
+          "message": "This completed event is introduced by a past-time expression."
+        }
+      ],
+      "bulk": "Yesterday, I went to work."
+    },
+    {
+      "id": "U06",
+      "category": "Double negative",
+      "input": "I don't have no information.",
+      "expected": "I don't have no information.",
+      "originalExpected": "I don't have any information.",
+      "expectation": "manual",
+      "policyReason": "Negation intent must be confirmed; do not assume negative concord.",
+      "issues": [
+        {
+          "start": 13,
+          "end": 15,
+          "original": "no",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Double negative",
+          "kind": "review",
+          "reviewOnly": true,
+          "ruleId": "negative-have-no",
+          "action": "manual",
+          "message": "Confirm the intended negation. Negative concord and a logical double negative can express different meanings; edit this manually rather than assuming “any”."
+        }
+      ],
+      "bulk": "I don't have no information."
+    },
+    {
+      "id": "U07",
+      "category": "Redundancy",
+      "input": "Please repeat that again.",
+      "expected": "Please repeat that.",
+      "originalExpected": "Please repeat that.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 7,
+          "end": 24,
+          "original": "repeat that again",
+          "replacement": "repeat that",
+          "category": "Clarity",
+          "type": "Redundancy",
+          "kind": "improvement",
+          "reviewOnly": false,
+          "ruleId": "repeat-again",
+          "action": "replace",
+          "message": "“Repeat” already conveys doing or saying something again."
+        }
+      ],
+      "bulk": "Please repeat that again."
+    },
+    {
+      "id": "U08",
+      "category": "Article usage",
+      "input": "He is an university student.",
+      "expected": "He is a university student.",
+      "originalExpected": "He is a university student.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 6,
+          "end": 8,
+          "original": "an",
+          "replacement": "a",
+          "category": "Grammar",
+          "type": "Article usage",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "article-yoo",
+          "action": "replace",
+          "message": "This word starts with a consonant sound, so use “a”."
+        }
+      ],
+      "bulk": "He is a university student."
+    },
+    {
+      "id": "U09",
+      "category": "Capitalisation",
+      "input": "The meeting is on monday.",
+      "expected": "The meeting is on Monday.",
+      "originalExpected": "The meeting is on Monday.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 18,
+          "end": 24,
+          "original": "monday",
+          "replacement": "Monday",
+          "category": "Capitalisation",
+          "type": "Capitalisation",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "weekday",
+          "action": "replace",
+          "message": "Capitalise names of days of the week."
+        }
+      ],
+      "bulk": "The meeting is on Monday."
+    },
+    {
+      "id": "U10",
+      "category": "Punctuation",
+      "input": "However we cannot proceed.",
+      "expected": "However, we cannot proceed.",
+      "originalExpected": "However, we cannot proceed.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 0,
+          "end": 7,
+          "original": "However",
+          "replacement": "However,",
+          "category": "Grammar",
+          "type": "Punctuation",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "however-comma",
+          "action": "replace",
+          "message": "Add a comma after the introductory “However”."
+        }
+      ],
+      "bulk": "However, we cannot proceed."
+    },
+    {
+      "id": "U11",
+      "category": "Word choice",
+      "input": "This will effect productivity.",
+      "expected": "This will effect productivity.",
+      "originalExpected": "This will affect productivity.",
+      "expectation": "manual",
+      "policyReason": "Effect and affect can have different meanings.",
+      "issues": [
+        {
+          "start": 10,
+          "end": 16,
+          "original": "effect",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Word choice",
+          "kind": "review",
+          "reviewOnly": true,
+          "ruleId": "effect-influence",
+          "action": "manual",
+          "message": "If you mean “influence”, use “affect”. “Effect” can mean “bring about”; confirm your intended meaning and edit manually."
+        }
+      ],
+      "bulk": "This will effect productivity."
+    },
+    {
+      "id": "U12",
+      "category": "Comparative",
+      "input": "This solution is more better.",
+      "expected": "This solution is better.",
+      "originalExpected": "This solution is better.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 17,
+          "end": 28,
+          "original": "more better",
+          "replacement": "better",
+          "category": "Grammar",
+          "type": "Comparative",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "comparative",
+          "action": "replace",
+          "message": "This comparative already conveys the comparison; omit the duplicate “more”."
+        }
+      ],
+      "bulk": "This solution is better."
+    },
+    {
+      "id": "U13",
+      "category": "Pronoun agreement",
+      "input": "They completed his assignments.",
+      "expected": "They completed his assignments.",
+      "originalExpected": "They completed their assignments.",
+      "expectation": "unchanged",
+      "policyReason": "The assignments can legitimately belong to another person.",
+      "issues": [],
+      "bulk": "They completed his assignments."
+    },
+    {
+      "id": "U14",
+      "category": "Preposition",
+      "input": "We discussed about the issue.",
+      "expected": "We discussed the issue.",
+      "originalExpected": "We discussed the issue.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 3,
+          "end": 18,
+          "original": "discussed about",
+          "replacement": "discussed",
+          "category": "Grammar",
+          "type": "Preposition",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "discuss-about",
+          "action": "replace",
+          "message": "“Discuss” takes a direct object; omit “about”."
+        }
+      ],
+      "bulk": "We discussed the issue."
+    },
+    {
+      "id": "U15",
+      "category": "Parallelism",
+      "input": "She enjoys reading, writing and to swim.",
+      "expected": "She enjoys reading, writing and swimming.",
+      "originalExpected": "She enjoys reading, writing and swimming.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 32,
+          "end": 39,
+          "original": "to swim",
+          "replacement": "swimming",
+          "category": "Grammar",
+          "type": "Parallelism",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "parallel-gerunds",
+          "action": "replace",
+          "message": "Keep the coordinated activities in the same grammatical form."
+        }
+      ],
+      "bulk": "She enjoys reading, writing and swimming."
+    },
+    {
+      "id": "U16",
+      "category": "Word spacing",
+      "input": "This is alot of work.",
+      "expected": "This is a lot of work.",
+      "originalExpected": "This is a lot of work.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 8,
+          "end": 12,
+          "original": "alot",
+          "replacement": "a lot",
+          "category": "Spacing",
+          "type": "Word spacing",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "alot",
+          "action": "replace",
+          "message": "Write “a lot” as two words."
+        }
+      ],
+      "bulk": "This is a lot of work."
+    },
+    {
+      "id": "U17",
+      "category": "Modal verb",
+      "input": "You should of called me.",
+      "expected": "You should have called me.",
+      "originalExpected": "You should have called me.",
+      "expectation": "replace",
+      "policyReason": "Local correction or optional meaning-preserving advice.",
+      "issues": [
+        {
+          "start": 4,
+          "end": 13,
+          "original": "should of",
+          "replacement": "should have",
+          "category": "Grammar",
+          "type": "Modal verb",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "modal-have",
+          "action": "replace",
+          "message": "Use “have”, rather than “of”, after this modal verb."
+        }
+      ],
+      "bulk": "You should have called me."
+    },
+    {
+      "id": "U18",
+      "category": "Sentence fragment",
+      "input": "Because the system was unavailable.",
+      "expected": "Because the system was unavailable.",
+      "originalExpected": "We stopped because the system was unavailable.",
+      "expectation": "manual",
+      "policyReason": "Do not invent the missing actor or action.",
+      "issues": [
+        {
+          "start": 0,
+          "end": 35,
+          "original": "Because the system was unavailable.",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Sentence fragment",
+          "kind": "review",
+          "reviewOnly": true,
+          "ruleId": "fragment-because",
+          "action": "manual",
+          "message": "In formal prose, this dependent clause needs your intended main clause. Add it manually; the missing actor and action are unknown. A fragment can be intentional in dialogue or a heading."
+        }
+      ],
+      "bulk": "Because the system was unavailable."
+    },
+    {
+      "id": "U19",
+      "category": "Run-on sentence",
+      "input": "The server failed we restarted it.",
+      "expected": "The server failed. We restarted it.",
+      "originalExpected": "The server failed, so we restarted it.",
+      "expectation": "replace",
+      "policyReason": "Separate clauses without adding a causal relationship.",
+      "issues": [
+        {
+          "start": 0,
+          "end": 33,
+          "original": "The server failed we restarted it",
+          "replacement": "The server failed. We restarted it",
+          "category": "Grammar",
+          "type": "Run-on sentence",
+          "kind": "error",
+          "reviewOnly": false,
+          "ruleId": "runon-restart",
+          "action": "replace",
+          "message": "Separate these independent clauses with a full stop. This preserves their order without adding a causal claim."
+        }
+      ],
+      "bulk": "The server failed. We restarted it."
+    },
+    {
+      "id": "U20",
+      "category": "Misplaced modifier",
+      "input": "Walking to work, the rain soaked my clothes.",
+      "expected": "Walking to work, the rain soaked my clothes.",
+      "originalExpected": "While I was walking to work, the rain soaked my clothes.",
+      "expectation": "manual",
+      "policyReason": "Do not assume who was walking.",
+      "issues": [
+        {
+          "start": 0,
+          "end": 15,
+          "original": "Walking to work",
+          "replacement": null,
+          "category": "Grammar",
+          "type": "Misplaced modifier",
+          "kind": "review",
+          "reviewOnly": true,
+          "ruleId": "dangling-walking",
+          "action": "manual",
+          "message": "The opening appears to make the weather the walker. Identify the intended walker and edit manually; the author cannot safely be assumed to be the actor."
+        }
+      ],
+      "bulk": "Walking to work, the rain soaked my clothes."
+    }
+  ]
+}
