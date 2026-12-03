@@ -1,0 +1,56 @@
+name: Validate ClearWrite
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser && npm run test:cloud-browser
+      - name: Compile Azure templates
+        run: |
+          az bicep install
+          az bicep build --file deploy/azure/registry.bicep --outfile /tmp/registry.json
+          az bicep build --file deploy/azure/main.bicep --outfile /tmp/main.json
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: docker build -t clearwrite-grammar:test service
+      - name: Start cloud-mode container and test real engine
+        shell: bash
+        run: |
+          set -euo pipefail
+          export CLEARWRITE_SERVICE_TOKEN=$(openssl rand -hex 32)
+          echo "::add-mask::$CLEARWRITE_SERVICE_TOKEN"
+          docker run -d --name grammar -p 127.0.0.1:8765:8765 \
+            -e CLEARWRITE_MODE=cloud -e CLEARWRITE_ALLOWED_HOSTS=grammar.example.test \
+            -e CLEARWRITE_SERVICE_TOKEN clearwrite-grammar:test
+          trap 'docker logs grammar; docker rm -f grammar' EXIT
+          ready=false
+          for attempt in $(seq 1 90); do
+            if curl --fail --silent http://127.0.0.1:8765/readyz >/dev/null; then ready=true; break; fi
+            sleep 1
+          done
+          "$ready"
+          CLEARWRITE_SMOKE_ORIGIN=http://127.0.0.1:8765 node service/smoke.mjs

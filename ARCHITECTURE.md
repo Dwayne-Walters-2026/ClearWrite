@@ -46,3 +46,12 @@ The content controller calls service-client.js, which sends a runtime request to
 Provider offsets use UTF-16, preserving alignment through length-preserving masking. Recognised critical tokens (modality, negation, quantities, referents and causal/scope words) changing across a proposal produce manual-only findings, with selected tested grammar exceptions. This is a conservative heuristic, not semantic equivalence proof. Known false positives are suppressed; raw responses remain available in synthetic benchmark evidence. Zero-length insertion proposals are supported at representable caret positions. Detailed rule/source IDs are retained.
 
 Runtime secrets never enter a content-script settings response. The default gateway is bound to loopback, has no public CORS grant, and requires a pairing token; it is not a publicly deployed multi-user product. The test bridge used in live-browser-check.mjs exercises a real backend but does not replace installed Chrome/Edge runtime testing.
+
+
+## 0.6 hosted grammar engine
+
+The extension supports HTTP loopback or HTTPS origins through a shared endpoint validator. Hosted consent is bound to the exact origin; endpoint changes cannot reuse the old token. Pairing remains restricted to trusted extension pages. Permission and consent are rechecked before draft transmission. Serialized writes and a configuration epoch prevent late pairing/check results from re-enabling a disconnected service. Token values never appear in redacted status.
+
+The container supervises Java and the Node gateway. Cloud mode fails before startup without a configured secret and exact hostname list. Platform PORT is supported; Java remains internal. HTTPS terminates at the platform ingress. Only boolean /livez and /readyz probes bypass authentication; /health and /check require a constant-time token match and allowed Host. Forwarded Host/IP headers are not trusted. Readiness probes are coalesced/cached; the private-pilot quota is shared per replica and the Azure template caps replicas at one.
+
+Azure Bicep provisions ACR, managed identity/AcrPull, an environment and an HTTPS Container App. A separate manual workflow uses GitHub OIDC; validation on PR/push does not deploy. The runtime token is a deployment secret, and no client-side cloud credential is bundled. This is a private pilot without individual user identities. See deploy/README.md and CLOUD_TEST_RESULTS.md for configuration and evidence.

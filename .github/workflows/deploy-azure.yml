@@ -1,0 +1,46 @@
+name: Deploy grammar engine to Azure
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: clearwrite-azure
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    environment: azure
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: npm test
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - name: Build and deploy the engine
+        env:
+          AZURE_RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+          AZURE_LOCATION: ${{ vars.AZURE_LOCATION }}
+          AZURE_REGISTRY_NAME: ${{ vars.AZURE_REGISTRY_NAME }}
+          AZURE_APP_NAME: ${{ vars.AZURE_APP_NAME }}
+          CLEARWRITE_MIN_REPLICAS: ${{ vars.CLEARWRITE_MIN_REPLICAS }}
+          CLEARWRITE_SERVICE_TOKEN: ${{ secrets.CLEARWRITE_SERVICE_TOKEN }}
+          CLEARWRITE_IMAGE_TAG: ${{ github.sha }}
+        run: |
+          bash deploy/azure/deploy.sh | tee "$RUNNER_TEMP/clearwrite-origin.txt"
+          echo "CLEARWRITE_SMOKE_ORIGIN=$(tail -n 1 "$RUNNER_TEMP/clearwrite-origin.txt")" >> "$GITHUB_ENV"
+      - name: Verify deployed grammar service
+        env:
+          CLEARWRITE_SERVICE_TOKEN: ${{ secrets.CLEARWRITE_SERVICE_TOKEN }}
+        run: node service/smoke.mjs

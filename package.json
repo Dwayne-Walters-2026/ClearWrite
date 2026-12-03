@@ -1,17 +1,19 @@
 {
   "name": "clearwrite-extension",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
-  "description": "Offline Chrome and Edge writing assistant prototype",
+  "description": "Chrome and Edge writing assistant with a self-hosted grammar engine",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test tests/engine.test.cjs tests/settings.test.cjs tests/acceptance.test.cjs tests/rigorous-regression.test.cjs tests/service.test.mjs tests/service-worker.test.cjs",
+    "test": "node --test tests/engine.test.cjs tests/settings.test.cjs tests/acceptance.test.cjs tests/rigorous-regression.test.cjs tests/service.test.mjs tests/service-worker.test.cjs tests/cloud.test.mjs tests/deploy.test.mjs",
     "test:browser": "node --test tests/browser.test.cjs",
     "test:rigorous": "node tests/rigorous-runner.cjs ./engine.js current --strict",
     "test:live": "node service/live-benchmark.mjs",
-    "test:live-browser": "node service/live-browser-check.mjs"
+    "test:live-browser": "node service/live-browser-check.mjs",
+    "test:cloud-live": "node --test tests/cloud-live.test.mjs",
+    "test:cloud-browser": "node --test tests/cloud-options.browser.test.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

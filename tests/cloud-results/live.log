@@ -1,0 +1,15 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> clearwrite-extension@0.6.0 test:cloud-live
+> node --test tests/cloud-live.test.mjs
+
+{"scope":"Real Java LanguageTool 6.6; cloud mode over local HTTP simulating TLS ingress Host. Azure TLS is not exercised.","results":[{"test":"/livez infrastructure probe","status":"PASS"},{"test":"/readyz infrastructure probe","status":"PASS"},{"test":"Metadata requires authentication","status":"PASS"},{"test":"Authenticated engine readiness","status":"PASS"},{"test":"Real LanguageTool suggests accommodate","status":"PASS"},{"test":"Real LanguageTool suggests gone","status":"PASS"}]}
+✔ real Java engine, cloud-mode supervisor, ingress hostname, authentication and shutdown (5540.474983ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5612.246978

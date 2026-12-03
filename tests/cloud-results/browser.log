@@ -1,0 +1,42 @@
+✔ plain-field correction, inline marks and undo (520.65355ms)
+✔ rich text preserves bold formatting and native undo (323.747013ms)
+✔ stale suggestion cannot modify changed draft (226.824619ms)
+✔ new typing invalidates undo; password and payment fields are skipped (420.692558ms)
+✔ rich-text offsets respect blocks, line breaks and protected children (261.140467ms)
+✔ cross-format suggestions are shown but not applied (177.14612ms)
+✔ dictionary and ignore remove only intended suggestions (632.074163ms)
+✔ does not apply corrections during IME composition (604.358901ms)
+✔ honours cancelled beforeinput and controlled-input notifications (311.662108ms)
+✔ pause, re-enable, long drafts and untrusted text (1055.668225ms)
+✔ practice editor loads and updates both example fields (266.446359ms)
+✔ React controlled textarea keeps correction after a rerender (447.456478ms)
+✔ inline marks follow field scrolling without changing the draft (798.01475ms)
+✔ settings page saves category choices and manages dictionary entries (215.383333ms)
+✔ undo reverses only the latest of two accepted corrections (269.13609ms)
+✔ plain-field fallback emits controlled-input events and supports undo (231.501381ms)
+✔ rejects a correction that would exceed maxlength without changing text (219.44874ms)
+✔ all 20 supplied cases work through individual UI correction and undo (7903.929989ms)
+✔ bulk fixes preserve optional advice and support one-step undo in plain fields (228.383705ms)
+✔ bulk corrections across rich-text nodes preserve markup and undo together (231.635776ms)
+✔ shared correct passage triggers no editor corrections or bulk edits (477.982134ms)
+✔ dialect settings survive dictionary edits and show optional alternatives (157.884325ms)
+✔ acceptance test page reports exact coverage and review-only modes (109.212978ms)
+✔ checks keyboard input and paste-style insertion without changing drafts automatically (881.537555ms)
+✔ manual meaning reviews cannot edit through the UI or direct adapter calls (175.579398ms)
+✔ quoted text is protected inside a rich editor while outside errors remain correctable (217.638399ms)
+✔ supplied branding renders on extension pages and manifest declares real PNG icons (106.732619ms)
+✔ code and opt-out children remain unchanged inside contenteditable (213.007331ms)
+✔ settings blocks hosted pairing until the author opts in to sending text (365.416045ms)
+✔ cloud settings request only the selected host and pass explicit consent to the worker (287.36728ms)
+✔ editing the gateway clears both draft consent and entered token (246.611536ms)
+✔ HTTP remote endpoint is refused before host permission is requested (261.082185ms)
+✔ declining browser host access leaves the service unpaired (245.121139ms)
+✔ local pairing stays available without cloud consent (181.40295ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18243.519251

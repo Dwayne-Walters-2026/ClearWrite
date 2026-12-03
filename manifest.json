@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "ClearWrite \u2014 Writing Assistant",
-  "version": "0.5.0",
-  "description": "An offline writing assistant for common spelling and writing issues. Activate on a page to begin.",
+  "version": "0.6.0",
+  "description": "Writing assistance with offline checks and optional self-hosted LanguageTool. Activate on a page to begin.",
   "permissions": [
     "activeTab",
     "scripting",
