@@ -2,3 +2,7 @@ target
 .state
 node_modules
 tests
+.env
+.env.*
+*.pem
+*.key

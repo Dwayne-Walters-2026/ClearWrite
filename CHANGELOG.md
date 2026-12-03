@@ -1,3 +1,7 @@
+# 0.6.0 — hosted grammar engine support
+
+Added Azure Container Apps infrastructure, managed-identity image pulls, a manual OIDC deployment workflow and container validation. The gateway supports exact cloud hostnames, runtime secrets, platform ports and infrastructure probes while keeping local startup available. The extension pairs with HTTPS services after explicit text-sharing consent; endpoint changes require new consent and token, with redirect rejection, permission rechecks and guarded configuration writes. Updated privacy disclosures and supplied cloud, worker, browser-settings and real-engine startup tests. Linguistic rules and the v0.5 benchmark score are unchanged. See CLOUD_TEST_RESULTS.md and deploy/README.md.
+
 # 0.5.0 — real self-hosted LanguageTool integration
 
 Added a paired local grammar gateway, LanguageTool build/start/Docker configuration, trusted background-worker transport, opt-in manual/automatic full checks, masking and normalisation, stale-response checks, health/status and failure fallback. Added 70-case answer-key fixtures, 221-case live reference results, raw engine responses, gateway/worker regressions and real-engine browser checks. Existing icon and meaning guards retained.

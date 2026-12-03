@@ -2,7 +2,7 @@
 
 ## Requirements and two launch paths
 
-Run this on the same computer as Chrome/Edge. You need **either Docker with Compose**, or **Java 21, Node.js 20+ and Maven 3.9+**. The first build downloads about 245 MiB of Maven dependencies plus any runtime/container images. Java is started with a 768 MiB maximum heap; allow additional runtime overhead. After dependencies are installed, checks need no Internet or cloud account.
+For local hosting, run this on the same computer as Chrome/Edge. For Azure and other HTTPS container hosting, see [deploy/README.md](../deploy/README.md). You need **either Docker with Compose**, or **Java 21, Node.js 20+ and Maven 3.9+**. The first build downloads about 245 MiB of Maven dependencies plus any runtime/container images. Java is started with a 768 MiB maximum heap; allow additional runtime overhead. After dependencies are installed, checks need no Internet or cloud account.
 
 ### Docker Compose (configuration supplied, not executed here)
 
@@ -38,24 +38,24 @@ mvn -B -q org.apache.maven.plugins:maven-dependency-plugin:3.8.1:copy-dependenci
 node start.mjs
 ```
 
-A random token is created once in `.state/pairing-token`. Open that file locally to copy it into the installed extension. The terminal reports its path, never its value. Stop with Ctrl+C. Ports 8081 (engine) and 8765 (paired gateway) must be free. The gateway is localhost-only by default; this package does not set up Internet hosting, multi-user identity, TLS certificates or a public endpoint.
+A random token is created once in `.state/pairing-token`. Open that file locally to copy it into the installed extension. The terminal reports its path, never its value. Stop with Ctrl+C. Ports 8081 (engine) and 8765 (paired gateway) must be free. The gateway is localhost-only by default. Cloud mode uses the same supervisor with a runtime secret, exact allowed hosts, a platform port and TLS termination at the hosting ingress.
 
 ## Pair the extension
 
-Open extension Settings, enter `http://127.0.0.1:8765`, paste the local token, and tick Enable local grammar requests. Automatic checking is optional and off by default. Save and allow local-service access when prompted. Reload already-enabled website tabs. Click Check full grammar, or type and pause if automatic mode is enabled.
+Open extension Settings, enter `http://127.0.0.1:8765`, paste the local token, and tick Enable grammar requests. Automatic checking is optional and off by default. Save and allow local-service access when prompted. Reload already-enabled website tabs. Click Check full grammar, or type and pause if automatic mode is enabled.
 
-The extension supports loopback endpoints only in this release. A server on a different computer needs a separate managed deployment design; changing a URL to a public host is intentionally rejected.
+For a hosted service, enter its HTTPS origin, token and explicit text-sharing consent. Remote plain HTTP is rejected. See the cloud deployment guide for Azure resources and configuration.
 
 ## HTTP contract
 
-Every route requires `Authorization: Bearer <pairing-token>`.
+Grammar and metadata routes require `Authorization: Bearer <pairing-token>`. Minimal `/livez` and `/readyz` infrastructure probes are public and contain only a boolean.
 
 - `GET /health`: verifies the local LanguageTool instance and returns readiness, supported English variants and the character cap.
 - `POST /check`: JSON `{ "text": "She has went to the meeting.", "language": "en-GB" }`. Returns LanguageTool software metadata, matches, elapsed time and truncation status. Error responses contain generic messages without the draft.
 
-No CORS wildcard is granted. The background worker sends requests with its optional host permission; arbitrary website JavaScript cannot read the pairing token. Limits: 20,000 text characters, 100,000 request bytes, 2 concurrent checks, 90 requests/client/minute, 20-second upstream timeout, 200 returned matches. The extension refuses truncated output and reports failure.
+No CORS wildcard is granted. The background worker sends requests with its optional host permission; arbitrary website JavaScript cannot read the pairing token. Limits: 20,000 text characters, 100,000 request bytes, 2 concurrent checks, 90 authenticated requests/minute shared by the credential per replica, 20-second upstream timeout, 200 returned matches. The extension refuses truncated output and reports failure.
 
-LanguageTool's internal localhost port is not exposed by Docker. The native engine also binds locally. The gateway is not a complete shared/public service access-control system. Docker and Windows startup remain validation tasks for the target machine.
+LanguageTool's internal localhost port is not exposed by Docker. The native engine also binds locally. The gateway is not a complete shared/public service access-control system. The validation workflow builds and smoke-tests Docker. Windows startup and a live cloud subscription deployment require target-environment verification.
 
 ## Version and provenance
 
