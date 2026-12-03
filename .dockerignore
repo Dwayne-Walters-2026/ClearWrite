@@ -1,5 +1,6 @@
 **
 !service/
+service/**
 !service/pom.xml
 !service/gateway.mjs
 !service/config.mjs
