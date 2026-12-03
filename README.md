@@ -2,6 +2,10 @@
 
 ClearWrite now integrates **LanguageTool 6.6 through a paired local or hosted HTTPS gateway**, with the existing offline checks and meaning-preservation guards retained. This is a real grammar engine and dictionary, not another collection of example-specific replacement strings. The self-hosted open-source engine does **not** include LanguageTool's cloud-only AI rules or guarantee that every English error is found.
 
+## Vercel hosting
+
+See [deploy/VERCEL.md](deploy/VERCEL.md) for the root Dockerfile.vercel deployment, required secret/hostname/PORT settings, verification and Chrome/Edge connection steps. Vercel deployment has not been performed in your account.
+
 ## Azure / cloud hosting
 
 Host the **grammar engine**, with Chrome/Edge connecting over HTTPS. See [deploy/README.md](deploy/README.md) for Azure Container Apps templates, the manual GitHub deployment workflow, required secrets and another-container-host instructions. Cloud startup requires a secret and exact allowed hostname; pairing requires explicit text-sharing consent. Local hosting remains available.
