@@ -1,0 +1,21 @@
+# Dependencies and generated builds
+node_modules/
+service/target/
+playwright-report/
+test-results/
+coverage/
+
+# Local credentials and pairing state
+.env
+.env.*
+!.env.example
+**/.state/
+pairing-token
+*.pem
+*.key
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
