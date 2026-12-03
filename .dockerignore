@@ -1,0 +1,9 @@
+**
+!service/
+!service/pom.xml
+!service/gateway.mjs
+!service/config.mjs
+!service/start.mjs
+!service/server.properties
+!service/logback.xml
+!Dockerfile.vercel

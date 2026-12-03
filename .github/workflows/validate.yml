@@ -27,6 +27,13 @@ jobs:
           az bicep build --file deploy/azure/registry.bicep --outfile /tmp/registry.json
           az bicep build --file deploy/azure/main.bicep --outfile /tmp/main.json
   container:
+    strategy:
+      matrix:
+        include:
+          - dockerfile: service/Dockerfile
+            context: service
+          - dockerfile: Dockerfile.vercel
+            context: .
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -36,7 +43,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
-      - run: docker build -t clearwrite-grammar:test service
+      - run: docker build -f ${{ matrix.dockerfile }} -t clearwrite-grammar:test ${{ matrix.context }}
       - name: Start cloud-mode container and test real engine
         shell: bash
         run: |
